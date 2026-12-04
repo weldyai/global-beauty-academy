@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
-import { Cairo } from "next/font/google";
+import { Almarai } from "next/font/google";
 import "../../globals.css";
 import { ScrollProgress } from "@/components/scroll-progress";
 import { FloatingSeatsBar } from "@/components/floating-seats-bar";
 
-const cairo = Cairo({
+const almaraiHeading = Almarai({
   variable: "--font-heading",
-  subsets: ["arabic", "latin"],
-  weight: ["500", "600", "700"],
+  subsets: ["arabic"],
+  weight: ["700", "800"],
 });
 
-const cairoBody = Cairo({
+const almaraiBody = Almarai({
   variable: "--font-sans",
-  subsets: ["arabic", "latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  subsets: ["arabic"],
+  weight: ["300", "400", "700"],
 });
 
 const siteUrl = "https://www.globalbeautyacademy.ma";
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
   description:
-    "تكوين مكياج احترافي معتمد بالدار البيضاء (سيدي معروف) — 4500 درهم، 12 حصة، أستاذات خبيرات، مواكبة نحو الإدماج المهني. دورة عادية أو عطلة نهاية الأسبوع. تصفيف الشعر وفن الأظافر كخيارات إضافية.",
+    "تكوين مكياج احترافي معتمد بالدار البيضاء (سيدي معروف) — 4500 درهم، 12 حصة، أستاذات خبيرات، مواكبة نحو الإدماج المهني. دورة عادية أو عطلة نهاية الأسبوع. تصفيف الشعر كخيار إضافي.",
   alternates: {
     canonical: "/ar",
     languages: {
@@ -61,7 +61,7 @@ const jsonLd = {
   alternateName: "GBA",
   url: `${siteUrl}/ar`,
   logo: `${siteUrl}/logo.png`,
-  description: "أكاديمية تكوين احترافي في المكياج (Makeup Artist) وتصفيف الشعر وفن الأظافر بالدار البيضاء.",
+  description: "أكاديمية تكوين احترافي في المكياج (Makeup Artist) وتصفيف الشعر بالدار البيضاء.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "شارع أبو بكر القادري، بانوراما أوفيس، عمارة 3، مكتب 6",
@@ -91,10 +91,12 @@ const jsonLd = {
         },
       },
       { "@type": "Course", name: "تصفيف الشعر والستايلينغ" },
-      { "@type": "Course", name: "فن الأظافر (Nail Art)" },
     ],
   },
+  hasMap: "https://www.google.com/maps?cid=8559074135449049401",
+  telephone: "+212694863646",
   sameAs: [
+    "https://www.google.com/maps?cid=8559074135449049401",
     "https://web.facebook.com/gbaacademy/",
     "https://www.instagram.com/gbamaroc/",
     "https://www.tiktok.com/@global.beauty.academy",
@@ -106,7 +108,7 @@ export default function ArLayout({ children }: { children: React.ReactNode }) {
     <html
       lang="ar"
       dir="rtl"
-      className={`dark ${cairo.variable} ${cairoBody.variable} h-full antialiased`}
+      className={`dark ${almaraiHeading.variable} ${almaraiBody.variable} h-full antialiased`}
     >
       <head>
         <script

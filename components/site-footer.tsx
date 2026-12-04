@@ -35,8 +35,8 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           </p>
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
             {isAr
-              ? "تكوين احترافي معتمد في المكياج وتصفيف الشعر وفن الأظافر بالدار البيضاء."
-              : "Formation professionnelle certifiante en maquillage (makeup artist), coiffure et onglerie/nail art à Casablanca."}
+              ? "تكوين احترافي معتمد في المكياج وتصفيف الشعر بالدار البيضاء."
+              : "Formation professionnelle certifiante en maquillage (makeup artist) et coiffure à Casablanca."}
           </p>
         </div>
         <div className="text-sm text-muted-foreground">
@@ -58,7 +58,7 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           <p className="mb-2 font-semibold text-foreground">
             {isAr ? "تواصلي معنا" : "Contact"}
           </p>
-          <a href="https://wa.me/212666808222" className="cursor-pointer hover:text-primary">
+          <a href="https://wa.me/212694863646" className="cursor-pointer hover:text-primary">
             WhatsApp
           </a>
           <div className="mt-4 flex items-center gap-3">

@@ -15,10 +15,6 @@ const upsells = [
     title: "Coiffure & Styling",
     desc: "Coupe, coloration, chignons mariée, tendances 2026. En complément de votre formation makeup.",
   },
-  {
-    title: "Onglerie & Nail Art",
-    desc: "Pose gel/résine, nail art, techniques longue tenue. En complément de votre formation makeup.",
-  },
 ];
 
 const testimonials = [
@@ -60,7 +56,7 @@ export default function Home() {
             <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground">
               Global Beauty Academy (GBA) forme les futures makeup artists professionnelles à
               Sidi Maarouf, Casablanca — formation certifiante, plateau technique complet,
-              insertion professionnelle accompagnée. Coiffure et onglerie en option.
+              insertion professionnelle accompagnée. Coiffure en option.
             </p>
           </BlurFade>
           <BlurFade delay={0.4}>

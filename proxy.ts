@@ -13,6 +13,10 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
+  if (pathname === "/inscription" || pathname === "/ar/inscription") {
+    return NextResponse.next();
+  }
+
   if (request.cookies.has(LANG_COOKIE)) {
     return NextResponse.next();
   }

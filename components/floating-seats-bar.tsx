@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "motion/react";
 
 const content = {
@@ -32,6 +33,7 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
   const [seats, setSeats] = useState(3);
   const [justReserved, setJustReserved] = useState(false);
   const [hidden, setHidden] = useState(false);
+  const pathname = usePathname();
   const hasReserved = useRef(false);
 
   useEffect(() => {
@@ -73,12 +75,14 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
 
   const side = isAr ? "left" : "right";
 
+  if (pathname.endsWith("/inscription")) return null;
+
   return (
     <>
       <AnimatePresence>
         {!hidden && (
           <motion.a
-            href="https://wa.me/212666808222"
+            href="https://wa.me/212694863646"
             initial={{ opacity: 0, x: isAr ? -12 : 12 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: isAr ? -12 : 12, pointerEvents: "none" }}
@@ -117,7 +121,7 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
       </AnimatePresence>
 
       <a
-        href="https://wa.me/212666808222"
+        href="https://wa.me/212694863646"
         aria-label="WhatsApp"
         className="wa-float fixed z-50 flex size-14 items-center justify-center rounded-full text-white transition-transform hover:scale-110"
         style={{

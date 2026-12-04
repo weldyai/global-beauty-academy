@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Inter } from "next/font/google";
+import { Red_Hat_Display } from "next/font/google";
 import "../globals.css";
 import { ScrollProgress } from "@/components/scroll-progress";
 import { FloatingSeatsBar } from "@/components/floating-seats-bar";
 
-const playfair = Playfair_Display({
+const redHatHeading = Red_Hat_Display({
   variable: "--font-heading",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["600", "700", "800"],
 });
 
-const inter = Inter({
+const redHatBody = Red_Hat_Display({
   variable: "--font-sans",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "700"],
 });
 
 const siteUrl = "https://www.globalbeautyacademy.ma";
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Global Beauty Academy",
   },
   description:
-    "Formation Makeup Artist certifiante à Casablanca (Sidi Maarouf) — 4 500 DH, 12 séances, formatrices expertes, insertion pro accompagnée. Cours accéléré ou week-end. Coiffure et onglerie/nail art en option.",
+    "Formation Makeup Artist certifiante à Casablanca (Sidi Maarouf) — 4 500 DH, 12 séances, formatrices expertes, insertion pro accompagnée. Cours accéléré ou week-end. Coiffure en option.",
   alternates: {
     canonical: "/",
     languages: {
@@ -67,7 +67,7 @@ const jsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   description:
-    "Académie de formation professionnelle en maquillage (makeup artist), coiffure et onglerie/nail art à Casablanca.",
+    "Académie de formation professionnelle en maquillage (makeup artist) et coiffure à Casablanca.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Bd Abou Bakr El Kadiri, Panorama Offices, Immeuble 3, Bureau 6",
@@ -97,10 +97,12 @@ const jsonLd = {
         },
       },
       { "@type": "Course", name: "Coiffure & Styling" },
-      { "@type": "Course", name: "Onglerie & Nail Art" },
     ],
   },
+  hasMap: "https://www.google.com/maps?cid=8559074135449049401",
+  telephone: "+212694863646",
   sameAs: [
+    "https://www.google.com/maps?cid=8559074135449049401",
     "https://web.facebook.com/gbaacademy/",
     "https://www.instagram.com/gbamaroc/",
     "https://www.tiktok.com/@global.beauty.academy",
@@ -112,7 +114,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="fr"
       dir="ltr"
-      className={`dark ${playfair.variable} ${inter.variable} h-full antialiased`}
+      className={`dark ${redHatHeading.variable} ${redHatBody.variable} h-full antialiased`}
     >
       <head>
         <script
