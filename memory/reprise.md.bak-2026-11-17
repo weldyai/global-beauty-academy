@@ -1,0 +1,17 @@
+# Reprise — GBA (refonte Next.js)
+Source détaillée : mémoire globale `gba_project.md`.
+
+## État
+Visuels IA ✅, mobile-first ✅, réseaux sociaux + adresse Sidi Maarouf ✅. Charte officielle : navy `#141138` + or `#d4af37` + lavande `#9089e0`. Disciplines : maquillage, coiffure, onglerie (jamais « esthétique »).
+
+## Fait depuis (git, 11/08)
+Overlap `scarcity-bar` mobile corrigé ; sélecteur de langue FR/AR dans le header et détection automatique de la langue du navigateur ajoutés. Dernier commit : 11/08.
+
+## Prochaine action
+Confirmer le numéro de téléphone (le code contient 212666808222) → remplacer le contenu placeholder par le contenu réel → appliquer les enseignements SEO/GEO de Tyma (llms.txt, conversion sur clic WhatsApp).
+
+## MAJ 01/11/2026 — reels vidéo (HyperFrames)
+- Fait : 4 reels de test dans design/deliverables/ : reel_gba_test (baseline), reel_gba_pro_test (v1), reel_gba_pro_v2 (note 79 vs 62,5), reel_gba_pro_v3 (+ musique HeyGen, CTA, textes +30 %). Projets éditables dans reel_gba_*/ (SPEC.md).
+- Verdict Brahim sur la v3 : « pas top, trop basic » (une seule photo fixe, typo générique, carte finale en pile de textes).
+- En attente : décision crédits pour de vrais plans vidéo du geste (Higgsfield/Runway) : Brahim a répondu « on continue plus tard ».
+- Prochaine action : v4 = plans vidéo du geste (devis d'abord, accord requis) + direction retravaillée + transitions registre + étalonnage + typo cinétique ; sinon version 100 % gratuite. Rien publié ; numéro de téléphone GBA toujours à confirmer.
