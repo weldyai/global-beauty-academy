@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #141138; font-family: "Playfair Display", serif; }
+    #stage { position: absolute; left: 0; top: 0; width: 4096px; height: 3072px; transform-origin: 0 0; }
+    #stage img { display: block; width: 4096px; height: 3072px; }
+    #scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,17,56,0) 38%, rgba(20,17,56,.82) 78%); }
+    .ln { position: absolute; left: 90px; color: #fff; font-weight: 700; letter-spacing: -0.01em; line-height: 1.04; white-space: nowrap; }
+    .ln .w { display: inline-block; }
+    .gold { color: #d4af37; }
+    #s1 { top: 1010px; font-size: 112px; }
+    #s2a { top: 900px; font-size: 96px; } #s2b { top: 1030px; font-size: 96px; } #s2c { top: 1160px; font-size: 96px; }
+    #s3 { top: 1060px; font-size: 150px; }
+    #flood { position: absolute; inset: 0; background: #141138; border-top: 3px solid #d4af37; clip-path: inset(100% 0 0 0); }
+    #s4p { top: 760px; font-size: 170px; color: #d4af37; }
+    #s4t { top: 975px; font-size: 64px; }
+    #s4l { top: 1075px; font-family: "Inter", sans-serif; font-weight: 700; font-size: 34px; letter-spacing: .2em; color: #9089e0; text-transform: uppercase; }
+    #logo { position: absolute; left: 90px; top: 1170px; width: 330px; }
+  </style>
+  <div id="root" data-composition-id="film" data-width="1080" data-height="1920">
+    <div id="stage" data-layout-allow-overflow><img src="assets/hero_x4.png" /></div>
+    <div id="scrim"></div>
+
+    <h1 id="s1" class="ln clip" data-start="0" data-duration="2.9"><span class="w">Chaque</span> <span class="w gold">geste</span><br /><span class="w">s'apprend.</span></h1>
+
+    <p id="s2a" class="ln clip" data-start="3.4" data-duration="2.9"><span class="w">Maquillage</span></p>
+    <p id="s2b" class="ln clip" data-start="4.3" data-duration="2.0"><span class="w">Coiffure</span></p>
+    <p id="s2c" class="ln clip" data-start="5.2" data-duration="1.1"><span class="w">Nail art</span></p>
+
+    <p id="s3" class="ln clip" data-start="7.4" data-duration="2.2"><span class="w gold">12</span> <span class="w">séances</span></p>
+
+    <div id="flood"></div>
+    <p id="s4p" class="ln clip" data-start="10.6" data-duration="3.4"><span class="w">4 500 DH</span></p>
+    <p id="s4t" class="ln clip" data-start="11.0" data-duration="3.0"><span class="w">Formation maquillage</span></p>
+    <p id="s4l" class="ln clip" data-start="11.4" data-duration="2.6"><span class="w">Sidi Maarouf, Casablanca</span></p>
+    <img id="logo" class="clip" data-start="11.8" data-duration="2.2" src="assets/logo_x4.png" />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cam = (px, py, tx, ty, k) => ({ x: tx - k * px, y: ty - k * py, scale: k });
+    tl.set("#stage", cam(2080, 1520, 540, 900, 0.9));
+    tl.to("#stage", { ...cam(2080, 1520, 540, 900, 1.0), duration: 3.0, ease: "power2.inOut" }, 0);
+    tl.to("#stage", { ...cam(2960, 1000, 700, 520, 0.9), duration: 0.9, ease: "power2.inOut" }, 3.0);
+    tl.to("#stage", { ...cam(1200, 1536, 540, 960, 0.625), duration: 1.4, ease: "power2.inOut" }, 6.6);
+
+    tl.to("#stage", { ...cam(1650, 1700, 540, 380, 0.9), duration: 0.6, ease: "power2.inOut" }, 9.8);
+
+    const words = (sel, t) => tl.fromTo(sel + " .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.09, ease: "power3.out" }, t);
+    const out = (sel, t) => tl.to(sel + " .w", { opacity: 0, filter: "blur(6px)", duration: 0.2, stagger: 0.04, ease: "power3.in" }, t);
+
+    tl.fromTo("#s1 .w", { opacity: 0.6, filter: "blur(0px)" }, { opacity: 1, duration: 0.17, stagger: 0.05, ease: "power3.out" }, 0);
+    out("#s1", 2.65);
+    words("#s2a", 3.4); words("#s2b", 4.3); words("#s2c", 5.2);
+    out("#s2a", 6.05); out("#s2b", 6.05); out("#s2c", 6.05);
+    words("#s3", 7.4); out("#s3", 9.4);
+
+    tl.fromTo("#flood", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(36.5% 0 0 0)", duration: 0.4, ease: "power2.inOut" }, 9.8);
+    words("#s4p", 10.6); words("#s4t", 11.0); words("#s4l", 11.4);
+    tl.fromTo("#logo", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 11.8);
+    window.__timelines["film"] = tl;
+  </script>
+</template>

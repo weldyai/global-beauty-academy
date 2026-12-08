@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #141138; font-family: "Playfair Display", serif; text-align: center; }
+    #c-logo { position: absolute; left: 340px; top: 300px; width: 400px; }
+    #c-title { position: absolute; left: 80px; right: 80px; top: 640px; color: #fff; font-size: 96px; font-weight: 700; line-height: 1.1; }
+    #c-price { position: absolute; left: 80px; right: 80px; top: 900px; color: #d4af37; font-size: 84px; font-weight: 700; }
+    #c-price small { display: block; margin-top: 16px; font-family: "Inter", sans-serif; font-size: 40px; color: #fff; font-weight: 400; }
+    #c-place { position: absolute; left: 80px; right: 80px; top: 1170px; color: #9089e0; font-family: "Inter", sans-serif; font-size: 36px; letter-spacing: .24em; text-transform: uppercase; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <img id="c-logo" class="clip" data-start="0" data-duration="3" src="assets/logo.png" />
+    <h2 id="c-title" class="clip" data-start="0" data-duration="3">Formation<br />maquillage</h2>
+    <p id="c-price" class="clip" data-start="0" data-duration="3">4 500 DH<small>12 séances</small></p>
+    <p id="c-place" class="clip" data-start="0" data-duration="3">Sidi Maarouf · Casablanca</p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-logo", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0);
+    tl.fromTo("#c-title", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.2);
+    tl.fromTo("#c-price", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.5);
+    tl.fromTo("#c-place", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 0.9);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

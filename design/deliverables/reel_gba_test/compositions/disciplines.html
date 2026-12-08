@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #141138; font-family: "Playfair Display", serif; }
+    .d-row { position: absolute; left: 110px; right: 110px; color: #fff; font-size: 120px; font-weight: 700; border-bottom: 3px solid #d4af37; padding-bottom: 28px; }
+    .d-row small { display: block; font-family: "Inter", sans-serif; font-size: 30px; letter-spacing: .28em; color: #9089e0; text-transform: uppercase; margin-bottom: 14px; font-weight: 700; }
+    #d-1 { top: 360px; } #d-2 { top: 700px; } #d-3 { top: 1040px; }
+  </style>
+  <div id="root" data-composition-id="disciplines" data-width="1080" data-height="1920">
+    <div id="d-1" class="d-row clip" data-start="0" data-duration="3"><small>01</small>Maquillage</div>
+    <div id="d-2" class="d-row clip" data-start="0" data-duration="3"><small>02</small>Coiffure</div>
+    <div id="d-3" class="d-row clip" data-start="0" data-duration="3"><small>03</small>Nail art</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    ["#d-1", "#d-2", "#d-3"].forEach((id, i) => {
+      tl.fromTo(id, { opacity: 0, x: 80 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0.1 + i * 0.35);
+    });
+    window.__timelines["disciplines"] = tl;
+  </script>
+</template>

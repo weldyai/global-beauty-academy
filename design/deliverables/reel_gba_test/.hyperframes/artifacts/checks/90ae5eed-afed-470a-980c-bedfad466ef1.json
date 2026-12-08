@@ -1,0 +1,185 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 4
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.528,
+        "selector": "#hook-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -9.23,
+          "top": -16.42,
+          "right": 1089.23,
+          "bottom": 1936.42,
+          "width": 1098.47,
+          "height": 1952.83
+        },
+        "containerSelector": "#hook > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 9.23,
+          "right": 9.23,
+          "top": 16.42,
+          "bottom": 16.42
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hook-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": -9.23,
+          "y": -16.42,
+          "width": 1098.47,
+          "height": 1952.83
+        },
+        "firstSeen": 0.528,
+        "lastSeen": 2.639,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.528,
+          1.583,
+          2.639
+        ]
+      }
+    ],
+    "duration": 9.5,
+    "samples": [
+      0.528,
+      1.583,
+      2.639,
+      3.694,
+      4.75,
+      5.806,
+      6.861,
+      7.917,
+      8.972
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.528,
+      2.639,
+      4.75,
+      6.861,
+      8.972
+    ],
+    "checked": 16,
+    "passed": 16
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"SIDI MAAROUF · CASABLANCA\" (3 words) is on screen 1.96 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "SIDI MAAROUF · CASABLANCA",
+        "selector": "#c-place",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 158.52,
+          "y": 1170,
+          "width": 762.96,
+          "height": 44
+        },
+        "time": 7.539,
+        "words": 3,
+        "seconds": 1.965,
+        "floorSeconds": 2
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 76
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,0 +1,76 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #141138; font-family: "Playfair Display", serif; }
+    #stage { position: absolute; left: 0; top: 0; width: 4096px; height: 3072px; transform-origin: 0 0; }
+    #stage img { display: block; width: 4096px; height: 3072px; }
+    #scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,17,56,0) 30%, rgba(20,17,56,.88) 72%); }
+    .ln { position: absolute; left: 90px; color: #fff; font-weight: 700; letter-spacing: -0.01em; line-height: 1.04; white-space: nowrap; }
+    .ln .w { display: inline-block; }
+    .gold { color: #d4af37; }
+    #s1 { top: 400px; font-size: 104px; line-height: 1.02; }
+    #s2a { top: 870px; font-size: 116px; } #s2b { top: 1030px; font-size: 116px; } #s2c { top: 1190px; font-size: 116px; }
+    .rule { position: absolute; left: 90px; height: 4px; width: 0; background: #9089e0; }
+    #r2a { top: 1000px; } #r2b { top: 1160px; } #r2c { top: 1320px; }
+    #s1b { top: 190px; font-family: 'Inter', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: .12em; line-height: 1.25; color: #9089e0; text-transform: uppercase; }
+    #s3 { top: 1060px; font-size: 150px; }
+    #flood { position: absolute; inset: 0; background: #141138; border-top: 3px solid #d4af37; clip-path: inset(100% 0 0 0); }
+    #s4p { top: 870px; font-size: 150px; color: #d4af37; }
+    #s4t { top: 1035px; font-size: 68px; }
+    #s4l { top: 1122px; font-family: "Inter", sans-serif; font-weight: 700; font-size: 42px; letter-spacing: .08em; color: #9089e0; text-transform: uppercase; }
+    #logo { position: absolute; left: 90px; top: 730px; width: 380px; }
+    #s4c { top: 1195px; font-size: 64px; color: #d4af37; }
+    #s4d { top: 1272px; font-size: 44px; color: #fff; font-family: 'Inter', sans-serif; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="film" data-width="1080" data-height="1920">
+    <div id="stage" data-layout-allow-overflow><img src="assets/hero_x4.png" /></div>
+    <div id="scrim"></div>
+
+    <h1 id="s1" class="ln clip" data-start="0" data-duration="2.9"><span class="w">Chaque</span><br /><span class="w gold">geste</span><br /><span class="w">s'apprend.</span></h1>
+
+    <p id="s1b" class="ln clip" data-start="0.5" data-duration="2.3"><span class="w">Global Beauty</span><br /><span class="w">Academy</span></p>
+
+    <div id="r2a" class="rule clip" data-start="3.4" data-duration="2.9"></div><div id="r2b" class="rule clip" data-start="4.1" data-duration="2.2"></div><div id="r2c" class="rule clip" data-start="4.8" data-duration="1.5"></div>
+    <p id="s2a" class="ln clip" data-start="3.3" data-duration="3.0"><span class="w">Maquillage</span></p>
+    <p id="s2b" class="ln clip" data-start="4.0" data-duration="2.3"><span class="w">Coiffure</span></p>
+    <p id="s2c" class="ln clip" data-start="4.7" data-duration="1.6"><span class="w">Nail art</span></p>
+
+    <p id="s3" class="ln clip" data-start="7.4" data-duration="2.2"><span class="w gold">12</span> <span class="w">séances</span></p>
+
+    <div id="flood"></div>
+    <img id="logo" class="clip" data-start="10.3" data-duration="4.7" src="assets/logo_x4.png" />
+    <p id="s4p" class="ln clip" data-start="10.8" data-duration="4.2"><span class="w">4 500 DH</span></p>
+    <p id="s4t" class="ln clip" data-start="11.2" data-duration="3.8"><span class="w">Formation maquillage</span></p>
+    <p id="s4l" class="ln clip" data-start="11.6" data-duration="3.4"><span class="w">Sidi Maarouf, Casablanca</span></p>
+    <p id="s4c" class="ln clip" data-start="12.4" data-duration="2.6"><span class="w">Réserve ta place</span></p>
+    <p id="s4d" class="ln clip" data-start="12.8" data-duration="2.2"><span class="w">Lien en bio</span></p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cam = (px, py, tx, ty, k) => ({ x: tx - k * px, y: ty - k * py, scale: k });
+    tl.set("#stage", cam(2080, 1520, 540, 900, 0.9));
+    tl.to("#stage", { ...cam(2080, 1520, 540, 900, 1.0), duration: 3.0, ease: "power2.inOut" }, 0);
+    tl.to("#stage", { ...cam(2960, 1000, 700, 520, 0.9), duration: 0.9, ease: "power2.inOut" }, 3.0);
+    tl.to("#stage", { ...cam(1200, 1536, 540, 960, 0.625), duration: 1.4, ease: "power2.inOut" }, 6.6);
+
+    tl.to("#stage", { ...cam(1650, 1700, 540, 380, 0.9), duration: 0.6, ease: "power2.inOut" }, 9.8);
+
+    const words = (sel, t) => tl.fromTo(sel + " .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.09, ease: "power3.out" }, t);
+    const out = (sel, t) => tl.to(sel + " .w", { opacity: 0, filter: "blur(6px)", duration: 0.2, stagger: 0.04, ease: "power3.in" }, t);
+
+    tl.fromTo("#s1 .w", { opacity: 0.6, filter: "blur(0px)" }, { opacity: 1, duration: 0.17, stagger: 0.05, ease: "power3.out" }, 0);
+    out("#s1", 2.65);
+    tl.fromTo("#s1b .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power3.out" }, 0.5);
+    out("#s1b", 2.65);
+    words("#s2a", 3.3); words("#s2b", 4.0); words("#s2c", 4.7);
+    [["#r2a",3.5],["#r2b",4.2],["#r2c",4.9]].forEach(([id,t]) => tl.fromTo(id, { width: 0 }, { width: 220, duration: 0.45, ease: "power3.out" }, t));
+    out("#s2a", 6.05); out("#s2b", 6.05); out("#s2c", 6.05);
+    tl.to(["#r2a","#r2b","#r2c"], { opacity: 0, duration: 0.2, ease: "power3.in" }, 6.05);
+    words("#s3", 7.4); out("#s3", 9.4);
+
+    tl.fromTo("#flood", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(36.5% 0 0 0)", duration: 0.4, ease: "power2.inOut" }, 9.8);
+    tl.fromTo("#logo", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 10.3);
+    words("#s4p", 10.8); words("#s4t", 11.2); words("#s4l", 11.6); words("#s4c", 12.4);
+    words("#s4d", 12.8);
+    window.__timelines["film"] = tl;
+  </script>
+</template>
