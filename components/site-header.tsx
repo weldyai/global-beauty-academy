@@ -9,7 +9,7 @@ const nav = [
   { href: "#formations", fr: "Formations", ar: "التكوينات" },
   { href: "#sessions", fr: "Tarifs", ar: "الأسعار" },
   { href: "#pourquoi", fr: "Pourquoi GBA", ar: "لماذا GBA" },
-  { href: "#temoignages", fr: "Témoignages", ar: "آراء الخريجات" },
+  { href: "#temoignages", fr: "Avis Google", ar: "تقييمات غوغل" },
   { href: "#faq", fr: "FAQ", ar: "الأسئلة الشائعة" },
   { href: "#contact", fr: "Contact", ar: "اتصلي بنا" },
 ];

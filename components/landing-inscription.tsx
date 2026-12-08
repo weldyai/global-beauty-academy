@@ -7,6 +7,7 @@ import { Award, GraduationCap, CalendarCheck, CalendarDays, Camera, ChevronDown,
 import type { LucideIcon } from "lucide-react";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
 import { BlurFade } from "@/components/ui/blur-fade";
+import { LegalLinks } from "@/components/legal-links";
 
 const benefitIcons = [CalendarCheck, Users, Palette, Award];
 const tileIcons = [CalendarDays, CalendarCheck, Sun, Users];
@@ -38,7 +39,7 @@ const content = {
     message: "Bonjour, je souhaite réserver ma place pour la formation Makeup Artist (4 500 DH)",
     title: "Devenez Makeup Artist professionnelle en seulement 12 séances",
     subtitle:
-      "Depuis 2020, Global Beauty Academy forme des Makeup Artists à Casablanca. Formation Makeup Artist certifiante à Sidi Maarouf : pratique dès la formation, matériel professionnel inclus.",
+      "Depuis 2020, Global Beauty Academy forme des Makeup Artists à Casablanca. Formation Makeup Artist avec certificat GBA à Sidi Maarouf : pratique dès la formation, matériel professionnel inclus.",
     since: "Depuis 2020 à Casablanca",
     cta: "Réserver ma place sur WhatsApp",
     ctaNote: "Réponse directe sur WhatsApp, sans engagement.",
@@ -655,6 +656,13 @@ export function LandingInscription({ lang }: { lang: Lang }) {
           </BlurFade>
         </section>
       </main>
+
+      <footer className="px-6 pt-10 pb-28 text-center">
+        <LegalLinks lang={lang} />
+        <p className="mt-3 text-xs text-muted-foreground/70">
+          © {new Date().getFullYear()} Global Beauty Academy SARL · RC 481441 · IF 47275175 · ICE 002662626000066
+        </p>
+      </footer>
 
       <Lightbox lang={lang} index={lightbox} onChange={setLightbox} />
       <StickyCta lang={lang} show={!ctaVisible && lightbox === null} />

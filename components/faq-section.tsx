@@ -19,11 +19,11 @@ const content = {
       },
       {
         q: "Quel est le prix de la formation Makeup Artist ?",
-        a: "La formation Makeup Artist coûte 4 500 DH au lieu de 5 500 DH, pour 12 séances avec certificat à la clé. Deux formules : cours accéléré (lundi/mardi/jeudi) ou cours week-end.",
+        a: "La formation Makeup Artist coûte 4 500 DH au lieu de 5 500 DH, pour 12 séances avec certificat à la clé. Groupes de 6 élèves maximum, une session chaque mois, du lundi au vendredi (matin ou après-midi).",
       },
       {
-        q: "La formation est-elle certifiante ?",
-        a: "Oui, chaque formation débouche sur un certificat reconnu remis à la fin du cursus, attestant de la maîtrise des techniques enseignées.",
+        q: "Un certificat est-il remis à la fin ?",
+        a: "Oui, un certificat Global Beauty Academy (certificat GBA) est remis à la fin du cursus aux élèves ayant suivi la formation.",
       },
       {
         q: "Proposez-vous des cours de maquillage en ligne ?",
@@ -31,7 +31,7 @@ const content = {
       },
       {
         q: "Combien de temps dure la formation ?",
-        a: "La formation Makeup Artist se déroule sur 12 séances : en cours accéléré (3 semaines à raison de 3 séances/semaine) ou en cours week-end (6 semaines à raison de 2 séances/semaine).",
+        a: "La formation Makeup Artist se déroule sur 12 séances, du lundi au vendredi, le matin ou l'après-midi selon le groupe. Une nouvelle session démarre chaque mois.",
       },
       {
         q: "Un accompagnement vers l'emploi est-il proposé après la formation ?",
@@ -48,11 +48,11 @@ const content = {
       },
       {
         q: "كم يكلف تكوين Makeup Artist؟",
-        a: "يكلف تكوين Makeup Artist 4500 درهم بدلاً من 5500 درهم، لمدة 12 حصة مع شهادة في النهاية. صيغتان: الدورة العادية (الاثنين/الثلاثاء/الخميس) أو دورة عطلة نهاية الأسبوع.",
+        a: "يكلف تكوين Makeup Artist 4500 درهم بدلاً من 5500 درهم، لمدة 12 حصة مع شهادة في النهاية. مجموعات من 6 تلميذات كحد أقصى، ودورة كل شهر من الاثنين إلى الجمعة (صباحا أو بعد الزوال).",
       },
       {
-        q: "هل التكوين معتمد؟",
-        a: "نعم، كل تكوين يُتوَّج بشهادة معترف بها تُسلَّم في نهاية المسار، تثبت إتقان التقنيات المُدرَّسة.",
+        q: "هل تُسلَّم شهادة في النهاية؟",
+        a: "نعم، تُسلَّم شهادة أكاديمية جلوبال بيوتي (شهادة GBA) في نهاية المسار للتلميذات اللواتي تابعن التكوين.",
       },
       {
         q: "هل تقدمون دروس مكياج عن بعد؟",
@@ -60,7 +60,7 @@ const content = {
       },
       {
         q: "كم تدوم مدة التكوين؟",
-        a: "يمتد تكوين Makeup Artist على 12 حصة: في الدورة العادية (3 أسابيع بمعدل 3 حصص أسبوعيًا) أو في دورة عطلة نهاية الأسبوع (6 أسابيع بمعدل حصتين أسبوعيًا).",
+        a: "يمتد تكوين Makeup Artist على 12 حصة، من الاثنين إلى الجمعة، صباحا أو بعد الزوال حسب المجموعة. تنطلق دورة جديدة كل شهر.",
       },
       {
         q: "هل هناك مواكبة للتوظيف بعد التكوين؟",

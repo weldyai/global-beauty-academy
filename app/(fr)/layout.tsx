@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Global Beauty Academy",
   },
   description:
-    "Formation Makeup Artist certifiante à Casablanca (Sidi Maarouf) — 4 500 DH, 12 séances, formatrices expertes, insertion pro accompagnée. Cours accéléré ou week-end. Coiffure en option.",
+    "Formation Makeup Artist à Casablanca (Sidi Maarouf) — certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves. Session chaque mois, du lundi au vendredi. Coiffure en option.",
   alternates: {
     canonical: "/",
     languages: {
@@ -40,12 +40,12 @@ export const metadata: Metadata = {
     siteName: "Global Beauty Academy",
     title: "Formation Makeup Artist Casablanca | Global Beauty Academy",
     description:
-      "Devenez Makeup Artist certifiée à Casablanca — 4 500 DH, 12 séances, cours accéléré ou week-end.",
+      "Devenez Makeup Artist à Casablanca — certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves.",
     images: [
       {
         url: "/og-image.png",
-        width: 1024,
-        height: 576,
+        width: 1200,
+        height: 630,
         alt: "Global Beauty Academy — Formation Makeup Artist à Casablanca",
       },
     ],
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Formation Makeup Artist Casablanca | Global Beauty Academy",
     description:
-      "Devenez Makeup Artist certifiée à Casablanca — 4 500 DH, 12 séances, cours accéléré ou week-end.",
+      "Devenez Makeup Artist à Casablanca — certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves.",
     images: ["/og-image.png"],
   },
 };
@@ -64,6 +64,9 @@ const jsonLd = {
   "@type": "EducationalOrganization",
   name: "Global Beauty Academy",
   alternateName: "GBA",
+  legalName: "Global Beauty Academy SARL",
+  taxID: "002662626000066",
+  foundingDate: "2020",
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   description:
@@ -88,7 +91,7 @@ const jsonLd = {
       {
         "@type": "Course",
         name: "Maquillage Professionnel (Makeup Artist)",
-        description: "Formation phare, 12 séances, cours accéléré ou week-end.",
+        description: "Formation phare, 12 séances, groupes de 6 élèves, session chaque mois du lundi au vendredi, certificat GBA.",
         offers: {
           "@type": "Offer",
           price: "4500",
@@ -101,6 +104,13 @@ const jsonLd = {
   },
   hasMap: "https://www.google.com/maps?cid=8559074135449049401",
   telephone: "+212694863646",
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+212694863646",
+    contactType: "customer service",
+    areaServed: "MA",
+    availableLanguage: ["French", "Arabic"],
+  },
   sameAs: [
     "https://www.google.com/maps?cid=8559074135449049401",
     "https://web.facebook.com/gbaacademy/",

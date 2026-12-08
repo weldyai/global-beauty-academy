@@ -1,20 +1,18 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "motion/react";
 
 const content = {
   fr: {
-    live: "Session en cours",
-    left: (n: number) => `${n} place${n > 1 ? "s" : ""} disponible${n > 1 ? "s" : ""}`,
-    reserved: "Une place vient d'être réservée",
+    live: "Inscriptions ouvertes",
+    left: "Groupes de 6 élèves maximum",
     promo: "4 500 DH au lieu de 5 500 DH",
   },
   ar: {
-    live: "الدورة جارية",
-    left: (n: number) => `${n} أماكن متبقية`,
-    reserved: "تم للتو حجز مكان",
+    live: "التسجيل مفتوح",
+    left: "مجموعات من 6 تلميذات كحد أقصى",
     promo: "4500 درهم بدلاً من 5500 درهم",
   },
 };
@@ -30,28 +28,8 @@ function WhatsAppIcon() {
 export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
   const t = content[lang];
   const isAr = lang === "ar";
-  const [seats, setSeats] = useState(3);
-  const [justReserved, setJustReserved] = useState(false);
   const [hidden, setHidden] = useState(false);
   const pathname = usePathname();
-  const hasReserved = useRef(false);
-
-  useEffect(() => {
-    function onScroll() {
-      if (hasReserved.current) return;
-      const scrolled = window.scrollY;
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && scrolled / max > 0.35) {
-        hasReserved.current = true;
-        setSeats((s) => (s > 1 ? s - 1 : s));
-        setJustReserved(true);
-        setTimeout(() => setJustReserved(false), 5000);
-        window.removeEventListener("scroll", onScroll);
-      }
-    }
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   useEffect(() => {
     const targets = ["formations", "sessions"]
@@ -95,27 +73,15 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           >
             <div className="mb-1.5 flex items-center gap-1.5">
               <span className="relative flex size-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-destructive opacity-75" />
-                <span className="relative inline-flex size-2 rounded-full bg-destructive" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
+                <span className="relative inline-flex size-2 rounded-full bg-primary" />
               </span>
-              <span className="text-[10px] font-bold uppercase tracking-wide text-destructive">
+              <span className="text-[10px] font-bold uppercase tracking-wide text-primary">
                 {t.live}
               </span>
             </div>
-            <p className="text-sm font-semibold text-foreground">{t.left(seats)}</p>
+            <p className="text-sm font-semibold text-foreground">{t.left}</p>
             <p className="text-xs font-medium text-primary">{t.promo}</p>
-            <AnimatePresence>
-              {justReserved && (
-                <motion.p
-                  initial={{ opacity: 0, height: 0 }}
-                  animate={{ opacity: 1, height: "auto" }}
-                  exit={{ opacity: 0, height: 0 }}
-                  className="mt-1 text-[11px] text-accent"
-                >
-                  {t.reserved}
-                </motion.p>
-              )}
-            </AnimatePresence>
           </motion.a>
         )}
       </AnimatePresence>

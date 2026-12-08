@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 
 const siteUrl = "https://www.globalbeautyacademy.ma";
 
+const legalSlugs = ["mentions-legales", "conditions-generales", "politique-de-confidentialite"];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
@@ -34,5 +36,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
       },
     },
+      ...legalSlugs.flatMap((slug) => {
+      const languages = { "fr-MA": `${siteUrl}/${slug}`, "ar-MA": `${siteUrl}/ar/${slug}` };
+      return [
+        { url: `${siteUrl}/${slug}`, lastModified: new Date(), alternates: { languages } },
+        { url: `${siteUrl}/ar/${slug}`, lastModified: new Date(), alternates: { languages } },
+      ];
+    }),
   ];
 }

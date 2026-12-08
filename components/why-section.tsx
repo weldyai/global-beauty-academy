@@ -8,26 +8,26 @@ const content = {
     subtitle:
       "Une formation reconnue, un plateau technique professionnel et des marques partenaires utilisées par les plus grandes maisons de beauté.",
     points: [
-      { title: "Formation certifiante", desc: "Certificat reconnu, remis à chaque diplômée en fin de cursus." },
+      { title: "Certificat GBA", desc: "Certificat GBA remis à chaque élève en fin de cursus." },
       { title: "Formatrices expertes", desc: "Professionnelles en activité, plateau technique complet." },
       { title: "Insertion professionnelle", desc: "Accompagnement vers l'emploi ou le lancement en freelance." },
       { title: "Petits effectifs", desc: "Suivi personnalisé, groupes de 6 élèves maximum." },
     ],
     partnersLabel: "Marques utilisées en formation",
-    imgAlt: "Salle de formation moderne de Global Beauty Academy à Casablanca",
+    imgAlt: "Maquillage naturel réalisé par Global Beauty Academy",
   },
   ar: {
     title: "لماذا تختارين أكاديمية جلوبال بيوتي",
     subtitle:
-      "تكوين معترف به، وسائل تقنية احترافية، وماركات شريكة تستخدمها كبرى دور التجميل.",
+      "شهادة GBA، وسائل تقنية احترافية، وماركات شريكة تستخدمها كبرى دور التجميل.",
     points: [
-      { title: "تكوين معتمد", desc: "شهادة معترف بها تُسلَّم لكل خريجة في نهاية التكوين." },
+      { title: "شهادة GBA", desc: "شهادة أكاديمية جلوبال بيوتي تُسلَّم لكل تلميذة في نهاية التكوين." },
       { title: "أستاذات خبيرات", desc: "محترفات في الميدان، وسائل تقنية كاملة." },
       { title: "إدماج مهني", desc: "مواكبة نحو التوظيف أو إطلاق نشاط حر." },
       { title: "أفواج مصغرة", desc: "تتبع شخصي، 6 تلميذات فأقصى تقدير فكل مجموعة." },
     ],
     partnersLabel: "الماركات المستخدمة في التكوين",
-    imgAlt: "قاعة تكوين عصرية بأكاديمية جلوبال بيوتي بالدار البيضاء",
+    imgAlt: "مكياج طبيعي من إنجاز أكاديمية جلوبال بيوتي",
   },
 };
 
@@ -47,11 +47,11 @@ export function WhySection({ lang = "fr" }: { lang?: "fr" | "ar" }) {
         <BlurFade>
           <div className="relative h-64 overflow-hidden rounded-2xl border border-primary/15 md:h-full md:min-h-[360px]">
             <Image
-              src="/generated/classroom.png"
+              src="/photos/IMG_8977.jpg"
               alt={t.imgAlt}
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
-              className="object-cover"
+              className="object-cover object-[50%_30%]"
             />
           </div>
         </BlurFade>

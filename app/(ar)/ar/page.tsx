@@ -17,11 +17,6 @@ const upsells = [
   },
 ];
 
-const testimonials = [
-  { name: "سارة، الدار البيضاء", text: "التكوين مكّنني من إطلاق نشاطي الحر خلال 3 أشهر." },
-  { name: "إيمان، الدار البيضاء", text: "أستاذات محترفات جدا، وسائل تقنية كاملة." },
-  { name: "نور، الدار البيضاء", text: "شهادة معترف بها، تم توظيفي قبل نهاية التكوين." },
-];
 
 export default function HomeAr() {
   return (
@@ -29,44 +24,48 @@ export default function HomeAr() {
       <SiteHeader lang="ar" />
       <main className="flex-1">
         <section className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden px-6 pt-24 text-center">
-          <Image
-            src="/generated/hero.png"
-            alt="مكوّنة مكياج احترافية أثناء العمل بأكاديمية جلوبال بيوتي"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-[42%_38%] opacity-60 md:object-center md:opacity-30"
-          />
+          <div className="absolute inset-0 md:right-auto md:left-0 md:w-1/2 md:[mask-image:linear-gradient(to_left,transparent,black_45%)]">
+            <Image
+              src="/photos/IMG_1173.jpg"
+              alt="مكياج عروس من إنجاز أكاديمية جلوبال بيوتي"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-[50%_25%] opacity-60 md:opacity-40"
+            />
+          </div>
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/15 via-background/65 to-background md:from-background/40 md:via-background/80" />
           <div className="pointer-events-none absolute inset-0 animate-pulse bg-[radial-gradient(circle_at_50%_20%,rgba(212,175,55,0.12),transparent_60%)] [animation-duration:5s]" />
           <div className="pointer-events-none absolute inset-0 animate-pulse bg-[radial-gradient(circle_at_80%_70%,rgba(217,169,160,0.1),transparent_55%)] [animation-duration:7s] [animation-delay:1.5s]" />
           <BlurFade delay={0.1}>
             <div className="mb-6 inline-flex items-center rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5">
               <AnimatedShinyText className="text-sm font-medium text-accent dark:text-accent">
-                أكاديمية رائدة بالدار البيضاء منذ أكثر من 10 سنوات
+                تكوين بالدار البيضاء منذ 2020
               </AnimatedShinyText>
             </div>
           </BlurFade>
           <BlurFade delay={0.2}>
             <h1 className="max-w-3xl font-heading text-4xl font-semibold leading-tight text-balance md:text-6xl">
-              كوني <span className="text-primary">Makeup Artist معتمدة</span> بالدار البيضاء
+              كوني <span className="text-primary">Makeup Artist</span> بالدار البيضاء
             </h1>
           </BlurFade>
           <BlurFade delay={0.3}>
             <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground">
               أكاديمية جلوبال بيوتي (GBA) تكوّن خبيرات المكياج الاحترافي بسيدي معروف، الدار
-              البيضاء — تكوين معتمد، وسائل تقنية كاملة، مواكبة نحو الإدماج المهني. تصفيف
+              البيضاء — شهادة GBA، وسائل تقنية كاملة، مواكبة نحو الإدماج المهني. تصفيف
               الشعر كخيار إضافي.
             </p>
           </BlurFade>
           <BlurFade delay={0.4}>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
-              <ShimmerButton
-                background="linear-gradient(135deg, #d4af37 0%, #ca8a04 100%)"
-                className="px-8 py-4 text-base font-semibold text-[#141138]"
-              >
-                احجزي مكانك
-              </ShimmerButton>
+              <a href="https://wa.me/212694863646">
+                <ShimmerButton
+                  background="linear-gradient(135deg, #d4af37 0%, #ca8a04 100%)"
+                  className="px-8 py-4 text-base font-semibold text-[#141138]"
+                >
+                  احجزي مكانك
+                </ShimmerButton>
+              </a>
               <a
                 href="#formations"
                 className="cursor-pointer rounded-full border border-primary/30 px-8 py-4 text-base font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
@@ -77,9 +76,9 @@ export default function HomeAr() {
           </BlurFade>
           <BlurFade delay={0.5}>
             <div className="mt-16 flex flex-wrap items-center justify-center gap-10 border-t border-primary/10 pt-10">
-              <Stat value={500} suffix="+" label="خريجة مكوّنة" />
-              <Stat value={98} suffix="%" label="نسبة الإدماج المهني" />
-              <Stat value={10} suffix=" سنوات" label="من الخبرة" />
+              <Stat value={21} suffix="" label="تقييما على غوغل، بمعدل 5,0" />
+              <Stat value={6} suffix="" label="تلميذات كحد أقصى في المجموعة" />
+              <Stat value={12} suffix="" label="حصة تكوينية" />
             </div>
           </BlurFade>
         </section>
@@ -90,15 +89,15 @@ export default function HomeAr() {
               تكوين Makeup Artist
             </h2>
             <p className="mx-auto mb-14 max-w-xl text-center text-muted-foreground">
-              البرنامج الأكثر طلبًا، تؤطره أستاذات خبيرات، وسائل تقنية احترافية، شهادة معترف بها.
+              البرنامج الأكثر طلبًا، تؤطره أستاذات خبيرات، وسائل تقنية احترافية، شهادة GBA.
             </p>
           </BlurFade>
           <BlurFade>
             <div className="grid items-center gap-0 overflow-hidden rounded-3xl border border-primary/20 bg-card transition-all duration-300 hover:border-primary/40 hover:shadow-2xl hover:shadow-primary/10 md:grid-cols-2">
               <div className="relative h-48 w-full sm:h-64 md:order-2 md:h-full md:min-h-[320px]">
                 <Image
-                  src="/generated/products.png"
-                  alt="عدة مكياج احترافية تُستخدم في التكوين"
+                  src="/photos/IMG_4926.jpg"
+                  alt="مكياج سهرة من إنجاز أكاديمية جلوبال بيوتي"
                   fill
                   sizes="(min-width: 768px) 50vw, 100vw"
                   className="object-cover"
@@ -146,22 +145,23 @@ export default function HomeAr() {
 
         <SessionsSection lang="ar" />
 
-        <section id="temoignages" className="bg-card px-6 py-24">
+        <section id="temoignages" className="bg-card px-6 py-24 text-center">
           <BlurFade>
-            <h2 className="mb-14 text-center font-heading text-3xl font-semibold md:text-4xl">
-              آراء خريجاتنا
+            <h2 className="mb-4 font-heading text-3xl font-semibold md:text-4xl">
+              تقييمات حقيقية على غوغل
             </h2>
+            <p className="mb-8 text-lg text-muted-foreground">
+              <span aria-hidden className="text-primary">★★★★★</span> 5,0 من 5 على 21 تقييما على خريطة غوغل
+            </p>
+            <a
+              href="https://www.google.com/maps?cid=8559074135449049401"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block cursor-pointer rounded-full border border-primary/40 px-6 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+            >
+              اقرئي التقييمات على غوغل
+            </a>
           </BlurFade>
-          <div className="mx-auto grid max-w-6xl gap-6 md:grid-cols-3">
-            {testimonials.map((t, i) => (
-              <BlurFade key={t.name} delay={0.1 * i}>
-                <blockquote className="h-full rounded-2xl border border-primary/10 bg-background p-8 transition-all duration-300 hover:-translate-y-1 hover:border-accent/30">
-                  <p className="mb-4 text-sm italic text-foreground/90">&laquo;{t.text}&raquo;</p>
-                  <cite className="text-sm font-semibold not-italic text-accent">{t.name}</cite>
-                </blockquote>
-              </BlurFade>
-            ))}
-          </div>
         </section>
 
         <WhySection lang="ar" />

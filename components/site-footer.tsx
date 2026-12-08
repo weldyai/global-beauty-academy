@@ -1,3 +1,5 @@
+import { LegalLinks } from "@/components/legal-links";
+
 function InstagramIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="size-5">
@@ -35,8 +37,8 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           </p>
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
             {isAr
-              ? "تكوين احترافي معتمد في المكياج وتصفيف الشعر بالدار البيضاء."
-              : "Formation professionnelle certifiante en maquillage (makeup artist) et coiffure à Casablanca."}
+              ? "تكوين احترافي في المكياج وتصفيف الشعر بالدار البيضاء، بشهادة GBA."
+              : "Formation professionnelle en maquillage (makeup artist) et coiffure à Casablanca, avec certificat GBA."}
           </p>
         </div>
         <div className="text-sm text-muted-foreground">
@@ -92,9 +94,12 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           </div>
         </div>
       </div>
-      <p className="mx-auto mt-10 max-w-6xl text-xs text-muted-foreground/60">
-        © {new Date().getFullYear()} Global Beauty Academy — {isAr ? "جميع الحقوق محفوظة" : "Tous droits réservés"}
-      </p>
+      <div className="mx-auto mt-10 max-w-6xl space-y-3 text-xs text-muted-foreground/70">
+        <LegalLinks lang={lang} className="justify-start" />
+        <p>
+          © {new Date().getFullYear()} Global Beauty Academy SARL · RC 481441 · IF 47275175 · ICE 002662626000066 — {isAr ? "جميع الحقوق محفوظة" : "Tous droits réservés"}
+        </p>
+      </div>
     </footer>
   );
 }

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
   description:
-    "تكوين مكياج احترافي معتمد بالدار البيضاء (سيدي معروف) — 4500 درهم، 12 حصة، أستاذات خبيرات، مواكبة نحو الإدماج المهني. دورة عادية أو عطلة نهاية الأسبوع. تصفيف الشعر كخيار إضافي.",
+    "تكوين مكياج احترافي بالدار البيضاء (سيدي معروف) — شهادة GBA، 4500 درهم، 12 حصة، مجموعات من 6 تلميذات. دورة كل شهر، من الاثنين إلى الجمعة. تصفيف الشعر كخيار إضافي.",
   alternates: {
     canonical: "/ar",
     languages: {
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
     url: `${siteUrl}/ar`,
     siteName: "Global Beauty Academy",
     title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
-    description: "كوني Makeup Artist معتمدة بالدار البيضاء — 4500 درهم، 12 حصة.",
+    description: "كوني Makeup Artist بالدار البيضاء — شهادة GBA، 4500 درهم، 12 حصة.",
     images: [
       {
         url: "/og-image.png",
-        width: 1024,
-        height: 576,
+        width: 1200,
+        height: 630,
         alt: "أكاديمية جلوبال بيوتي — تكوين Makeup Artist بالدار البيضاء",
       },
     ],
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
-    description: "كوني Makeup Artist معتمدة بالدار البيضاء — 4500 درهم، 12 حصة.",
+    description: "كوني Makeup Artist بالدار البيضاء — شهادة GBA، 4500 درهم، 12 حصة.",
     images: ["/og-image.png"],
   },
 };
@@ -59,6 +59,9 @@ const jsonLd = {
   "@type": "EducationalOrganization",
   name: "أكاديمية جلوبال بيوتي",
   alternateName: "GBA",
+  legalName: "Global Beauty Academy SARL",
+  taxID: "002662626000066",
+  foundingDate: "2020",
   url: `${siteUrl}/ar`,
   logo: `${siteUrl}/logo.png`,
   description: "أكاديمية تكوين احترافي في المكياج (Makeup Artist) وتصفيف الشعر بالدار البيضاء.",
@@ -82,7 +85,7 @@ const jsonLd = {
       {
         "@type": "Course",
         name: "المكياج الاحترافي (Makeup Artist)",
-        description: "التكوين الرئيسي، 12 حصة، دورة عادية أو عطلة نهاية الأسبوع.",
+        description: "التكوين الرئيسي، 12 حصة، مجموعات من 6 تلميذات، دورة كل شهر من الاثنين إلى الجمعة، شهادة GBA.",
         offers: {
           "@type": "Offer",
           price: "4500",
@@ -95,6 +98,13 @@ const jsonLd = {
   },
   hasMap: "https://www.google.com/maps?cid=8559074135449049401",
   telephone: "+212694863646",
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+212694863646",
+    contactType: "customer service",
+    areaServed: "MA",
+    availableLanguage: ["French", "Arabic"],
+  },
   sameAs: [
     "https://www.google.com/maps?cid=8559074135449049401",
     "https://web.facebook.com/gbaacademy/",

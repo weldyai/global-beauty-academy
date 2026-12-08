@@ -3,41 +3,41 @@ import { BlurFade } from "@/components/ui/blur-fade";
 
 const content = {
   fr: {
-    badge: "Session en cours",
+    badge: "Inscriptions ouvertes",
     title: "Formation Makeup Artist — Formule phare",
-    subtitle: "12 séances, certificat à la clé. Deux formules selon votre disponibilité.",
+    subtitle: "12 séances, groupes de 6 élèves maximum, certificat GBA.",
     priceNow: "4 500 DH",
     priceBefore: "5 500 DH",
     sessions: [
       {
-        name: "Cours accéléré",
-        days: "Lundi, mardi et jeudi",
-        hours: "14h30 – 17h30",
+        name: "Prochaine session",
+        days: "Début de chaque mois",
+        hours: "Inscriptions ouvertes en continu",
       },
       {
-        name: "Cours week-end",
-        days: "Samedi et dimanche",
-        hours: "10h00 – 13h00",
+        name: "Jours et horaires",
+        days: "Du lundi au vendredi",
+        hours: "Matin ou après-midi, selon le groupe",
       },
     ],
     cta: "Réserver ma place",
   },
   ar: {
-    badge: "الدورة جارية حاليًا",
+    badge: "التسجيل مفتوح",
     title: "تكوين المكياج الاحترافي — البرنامج الرئيسي",
-    subtitle: "12 حصة، شهادة في النهاية. صيغتان حسب توفرك.",
+    subtitle: "12 حصة، مجموعات من 6 تلميذات كحد أقصى، شهادة GBA.",
     priceNow: "4500 درهم",
     priceBefore: "5500 درهم",
     sessions: [
       {
-        name: "الدورة العادية",
-        days: "الاثنين والثلاثاء والخميس",
-        hours: "2:30 مساءً – 5:30 مساءً",
+        name: "الدورة المقبلة",
+        days: "بداية كل شهر",
+        hours: "التسجيل مفتوح بشكل مستمر",
       },
       {
-        name: "دورة عطلة نهاية الأسبوع",
-        days: "السبت والأحد",
-        hours: "10:00 صباحًا – 1:00 ظهرًا",
+        name: "الأيام والأوقات",
+        days: "من الاثنين إلى الجمعة",
+        hours: "صباحا أو بعد الزوال، حسب المجموعة",
       },
     ],
     cta: "احجزي مكانك",
