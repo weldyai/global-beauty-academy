@@ -89,7 +89,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "الجهة الناشرة",
           p: [
-            `أكاديمية جلوبال بيوتي (Global Beauty Academy — العلامة: GBA)، شركة ذات مسؤولية محدودة (SARL) برأسمال ${company.capital}.`,
+            `أكاديمية جلوبال بيوتي (Global Beauty Academy، العلامة: GBA)، شركة ذات مسؤولية محدودة (SARL) برأسمال ${company.capital}.`,
             "المقر الاجتماعي ومكان التكوين: شارع أبو بكر القادري، بانوراما أوفيس، عمارة 3، مكتب 6، سيدي معروف، الدار البيضاء 20200، المغرب.",
             `السجل التجاري رقم ${company.rc} (الدار البيضاء) · التعريف الضريبي ${company.idFiscal} · المعرّف الموحد للمقاولة (ICE): ${company.ice}. الضريبة المهنية (الباتانتا) رقم ${company.patente}.`,
             `التواصل: واتساب وهاتف ${company.phone}.`,

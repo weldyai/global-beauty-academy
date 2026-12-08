@@ -4,12 +4,12 @@ import { BlurFade } from "@/components/ui/blur-fade";
 const content = {
   fr: {
     title: "Prête à lancer votre carrière dans la beauté ?",
-    subtitle: "Places limitées par session — réservez votre entretien d'admission dès aujourd'hui.",
+    subtitle: "Places limitées par session : réservez votre entretien d'admission dès aujourd'hui.",
     cta: "Réserver ma place",
   },
   ar: {
     title: "مستعدة لإطلاق مسارك المهني في التجميل؟",
-    subtitle: "الأماكن محدودة في كل دفعة — احجزي موعد المقابلة اليوم.",
+    subtitle: "الأماكن محدودة في كل دفعة، احجزي موعد المقابلة اليوم.",
     cta: "احجزي مكانك",
   },
 };

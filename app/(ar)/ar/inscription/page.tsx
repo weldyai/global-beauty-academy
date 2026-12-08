@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     siteName: "Global Beauty Academy",
     title: "التسجيل فتكوين Makeup Artist بالدار البيضاء",
     description: "تكوين Makeup Artist بسيدي معروف، الدار البيضاء: 12 حصة، مجموعات من 6 تلميذات، 4500 درهم بدل 5500 درهم.",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "أكاديمية جلوبال بيوتي — تكوين Makeup Artist بالدار البيضاء" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "أكاديمية جلوبال بيوتي، تكوين Makeup Artist بالدار البيضاء" }],
   },
   alternates: {
     canonical: "/ar/inscription",

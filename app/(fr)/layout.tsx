@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Global Beauty Academy",
   },
   description:
-    "Formation Makeup Artist à Casablanca (Sidi Maarouf) — certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves. Session chaque mois, du lundi au vendredi. Coiffure en option.",
+    "Formation Makeup Artist à Casablanca (Sidi Maarouf), certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves. Session chaque mois, du lundi au vendredi. Coiffure en option.",
   alternates: {
     canonical: "/",
     languages: {
@@ -40,13 +40,13 @@ export const metadata: Metadata = {
     siteName: "Global Beauty Academy",
     title: "Formation Makeup Artist Casablanca | Global Beauty Academy",
     description:
-      "Devenez Makeup Artist à Casablanca — certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves.",
+      "Devenez Makeup Artist à Casablanca, certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Global Beauty Academy — Formation Makeup Artist à Casablanca",
+        alt: "Global Beauty Academy, Formation Makeup Artist à Casablanca",
       },
     ],
   },
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Formation Makeup Artist Casablanca | Global Beauty Academy",
     description:
-      "Devenez Makeup Artist à Casablanca — certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves.",
+      "Devenez Makeup Artist à Casablanca, certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves.",
     images: ["/og-image.png"],
   },
 };

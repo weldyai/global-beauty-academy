@@ -15,7 +15,7 @@ const siteUrl = "https://www.globalbeautyacademy.ma";
 const pageUrl = `${siteUrl}/formation-maquillage-en-ligne`;
 
 export const metadata: Metadata = {
-  title: "Formation Maquillage en Ligne au Maroc — Certificat GBA, à Votre Rythme",
+  title: "Formation Maquillage en Ligne au Maroc : Certificat GBA, à Votre Rythme",
   description:
     "Formation de maquillage professionnel en ligne, accessible depuis Casablanca, Rabat, Marrakech et partout au Maroc. Modules vidéo, sessions live avec formatrice, certificat à la clé.",
   alternates: {
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     siteName: "Global Beauty Academy",
     title: "Formation Maquillage en Ligne au Maroc | Global Beauty Academy",
     description:
-      "Devenez maquilleuse professionnelle depuis chez vous, où que vous soyez au Maroc — formation en ligne avec certificat GBA, encadrée par des formatrices expertes.",
+      "Devenez maquilleuse professionnelle depuis chez vous, où que vous soyez au Maroc, formation en ligne avec certificat GBA, encadrée par des formatrices expertes.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Global Beauty Academy — Formation Maquillage en Ligne au Maroc",
+        alt: "Global Beauty Academy, Formation Maquillage en Ligne au Maroc",
       },
     ],
   },
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Formation Maquillage en Ligne au Maroc | Global Beauty Academy",
     description:
-      "Devenez maquilleuse professionnelle depuis chez vous, où que vous soyez au Maroc — formation en ligne avec certificat GBA, encadrée par des formatrices expertes.",
+      "Devenez maquilleuse professionnelle depuis chez vous, où que vous soyez au Maroc, formation en ligne avec certificat GBA, encadrée par des formatrices expertes.",
     images: ["/og-image.png"],
   },
 };
@@ -123,7 +123,7 @@ export default function FormationEnLigne() {
             <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
               Global Beauty Academy propose une formation de maquillage professionnel en ligne,
               accessible depuis Casablanca, Rabat, Marrakech et partout au Maroc. Modules vidéo à
-              votre rythme, sessions live avec formatrice, certificat à la clé — sans déplacement.
+              votre rythme, sessions live avec formatrice, certificat à la clé , sans déplacement.
             </p>
           </BlurFade>
           <BlurFade delay={0.3}>

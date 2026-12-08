@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
   description:
-    "تكوين مكياج احترافي بالدار البيضاء (سيدي معروف) — شهادة GBA، 4500 درهم، 12 حصة، مجموعات من 6 تلميذات. دورة كل شهر، من الاثنين إلى الجمعة. تصفيف الشعر كخيار إضافي.",
+    "تكوين مكياج احترافي بالدار البيضاء (سيدي معروف)، شهادة GBA، 4500 درهم، 12 حصة، مجموعات من 6 تلميذات. دورة كل شهر، من الاثنين إلى الجمعة. تصفيف الشعر كخيار إضافي.",
   alternates: {
     canonical: "/ar",
     languages: {
@@ -36,20 +36,20 @@ export const metadata: Metadata = {
     url: `${siteUrl}/ar`,
     siteName: "Global Beauty Academy",
     title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
-    description: "كوني Makeup Artist بالدار البيضاء — شهادة GBA، 4500 درهم، 12 حصة.",
+    description: "كوني Makeup Artist بالدار البيضاء، شهادة GBA، 4500 درهم، 12 حصة.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "أكاديمية جلوبال بيوتي — تكوين Makeup Artist بالدار البيضاء",
+        alt: "أكاديمية جلوبال بيوتي، تكوين Makeup Artist بالدار البيضاء",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
-    description: "كوني Makeup Artist بالدار البيضاء — شهادة GBA، 4500 درهم، 12 حصة.",
+    description: "كوني Makeup Artist بالدار البيضاء، شهادة GBA، 4500 درهم، 12 حصة.",
     images: ["/og-image.png"],
   },
 };

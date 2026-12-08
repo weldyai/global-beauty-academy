@@ -97,7 +97,7 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
       <div className="mx-auto mt-10 max-w-6xl space-y-3 text-xs text-muted-foreground/70">
         <LegalLinks lang={lang} className="justify-start" />
         <p>
-          © {new Date().getFullYear()} Global Beauty Academy SARL · RC 481441 · IF 47275175 · ICE 002662626000066 — {isAr ? "جميع الحقوق محفوظة" : "Tous droits réservés"}
+          © {new Date().getFullYear()} Global Beauty Academy SARL · RC 481441 · IF 47275175 · ICE 002662626000066 · {isAr ? "جميع الحقوق محفوظة" : "Tous droits réservés"}
         </p>
       </div>
     </footer>

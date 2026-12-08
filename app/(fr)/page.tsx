@@ -52,7 +52,7 @@ export default function Home() {
           <BlurFade delay={0.3}>
             <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground">
               Global Beauty Academy (GBA) forme les futures makeup artists professionnelles à
-              Sidi Maarouf, Casablanca — certificat GBA, plateau technique complet,
+              Sidi Maarouf, Casablanca, certificat GBA, plateau technique complet,
               insertion professionnelle accompagnée. Coiffure en option.
             </p>
           </BlurFade>
@@ -109,7 +109,7 @@ export default function Home() {
                   4 500 DH <span className="text-primary/60 line-through">5 500 DH</span>
                 </span>
                 <h3 className="mb-4 font-heading text-3xl font-semibold text-primary">
-                  Maquillage Professionnel — Makeup Artist
+                  Maquillage Professionnel : Makeup Artist
                 </h3>
                 <p className="max-w-2xl text-muted-foreground">
                   Techniques mariée, soirée et éditorial, produits professionnels, posture

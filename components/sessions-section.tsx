@@ -4,7 +4,7 @@ import { BlurFade } from "@/components/ui/blur-fade";
 const content = {
   fr: {
     badge: "Inscriptions ouvertes",
-    title: "Formation Makeup Artist — Formule phare",
+    title: "Formation Makeup Artist : Formule phare",
     subtitle: "12 séances, groupes de 6 élèves maximum, certificat GBA.",
     priceNow: "4 500 DH",
     priceBefore: "5 500 DH",
@@ -24,7 +24,7 @@ const content = {
   },
   ar: {
     badge: "التسجيل مفتوح",
-    title: "تكوين المكياج الاحترافي — البرنامج الرئيسي",
+    title: "تكوين المكياج الاحترافي: البرنامج الرئيسي",
     subtitle: "12 حصة، مجموعات من 6 تلميذات كحد أقصى، شهادة GBA.",
     priceNow: "4500 درهم",
     priceBefore: "5500 درهم",

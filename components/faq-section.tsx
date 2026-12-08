@@ -1,4 +1,3 @@
-import Link from "next/link";
 import {
   Accordion,
   AccordionContent,
@@ -7,7 +6,6 @@ import {
 } from "@/components/ui/accordion";
 import { BlurFade } from "@/components/ui/blur-fade";
 
-const onlineLink = { fr: "/formation-maquillage-en-ligne", ar: "/ar/formation-maquillage-en-ligne" };
 
 const content = {
   fr: {
@@ -88,14 +86,6 @@ export function FaqSection({ lang = "fr" }: { lang?: "fr" | "ar" }) {
               </AccordionTrigger>
               <AccordionContent className="text-sm text-muted-foreground">
                 {item.a}
-                {i === 3 && (
-                  <Link
-                    href={lang === "ar" ? onlineLink.ar : onlineLink.fr}
-                    className="ms-1 cursor-pointer text-accent underline underline-offset-2 hover:text-primary"
-                  >
-                    {lang === "ar" ? "اكتشفي التفاصيل" : "Découvrir le détail"}
-                  </Link>
-                )}
               </AccordionContent>
             </AccordionItem>
           </BlurFade>

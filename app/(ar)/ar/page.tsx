@@ -52,7 +52,7 @@ export default function HomeAr() {
           <BlurFade delay={0.3}>
             <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground">
               أكاديمية جلوبال بيوتي (GBA) تكوّن خبيرات المكياج الاحترافي بسيدي معروف، الدار
-              البيضاء — شهادة GBA، وسائل تقنية كاملة، مواكبة نحو الإدماج المهني. تصفيف
+              البيضاء، شهادة GBA، وسائل تقنية كاملة، مواكبة نحو الإدماج المهني. تصفيف
               الشعر كخيار إضافي.
             </p>
           </BlurFade>
@@ -108,7 +108,7 @@ export default function HomeAr() {
                   4500 درهم <span className="text-primary/60 line-through">5500 درهم</span>
                 </span>
                 <h3 className="mb-4 font-heading text-3xl font-semibold text-primary">
-                  المكياج الاحترافي — Makeup Artist
+                  المكياج الاحترافي: Makeup Artist
                 </h3>
                 <p className="max-w-2xl text-muted-foreground">
                   تقنيات مكياج العرائس والسهرات والتصوير، منتجات احترافية، تكوين في الجانب

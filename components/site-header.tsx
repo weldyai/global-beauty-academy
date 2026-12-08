@@ -14,7 +14,6 @@ const nav = [
   { href: "#contact", fr: "Contact", ar: "اتصلي بنا" },
 ];
 
-const onlineLink = { fr: "/formation-maquillage-en-ligne", ar: "/ar/formation-maquillage-en-ligne" };
 
 function LanguageSwitch({ lang }: { lang: "fr" | "ar" }) {
   const isAr = lang === "ar";
@@ -94,12 +93,12 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
               {isAr ? item.ar : item.fr}
             </a>
           ))}
-          <Link
-            href={isAr ? onlineLink.ar : onlineLink.fr}
-            className="cursor-pointer text-sm font-medium text-primary/90 transition-colors hover:text-primary"
-          >
+          <span aria-disabled="true" className="cursor-default select-none text-sm font-medium text-foreground/40">
             {isAr ? "تكوين عن بعد" : "Formation en ligne"}
-          </Link>
+            <span className="ms-1.5 rounded-full border border-foreground/20 px-2 py-0.5 text-[10px] uppercase tracking-wide">
+              {isAr ? "قريبًا" : "Soon"}
+            </span>
+          </span>
         </nav>
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <a
@@ -135,13 +134,12 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
               {isAr ? item.ar : item.fr}
             </a>
           ))}
-          <Link
-            href={isAr ? onlineLink.ar : onlineLink.fr}
-            onClick={() => setOpen(false)}
-            className="cursor-pointer rounded-xl px-3 py-2.5 text-sm font-medium text-primary/90 transition-colors hover:bg-primary/10 hover:text-primary"
-          >
+          <span aria-disabled="true" className="cursor-default select-none rounded-xl px-3 py-2.5 text-sm font-medium text-foreground/40">
             {isAr ? "تكوين عن بعد" : "Formation en ligne"}
-          </Link>
+            <span className="ms-1.5 rounded-full border border-foreground/20 px-2 py-0.5 text-[10px] uppercase tracking-wide">
+              {isAr ? "قريبًا" : "Soon"}
+            </span>
+          </span>
           <a
             href="https://wa.me/212694863646"
             className="mt-2 cursor-pointer rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground transition-colors hover:bg-accent"
