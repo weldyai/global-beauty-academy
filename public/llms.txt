@@ -6,6 +6,10 @@
 - [Accueil (FR)](https://www.globalbeautyacademy.ma/): présentation de l'académie, formations, sessions, contact WhatsApp
 - [Accueil (AR)](https://www.globalbeautyacademy.ma/ar): نسخة عربية من الصفحة الرئيسية
 
+## Pages formation (FR / AR)
+- [Formation maquillage professionnel à Casablanca](https://www.globalbeautyacademy.ma/formation-maquillage-casablanca): Makeup Artist, 12 séances, 4 500 DH, certificat GBA
+- [Formation chignons à Casablanca](https://www.globalbeautyacademy.ma/formation-chignons-casablanca): 10 séances, 3 000 DH, certificat GBA
+
 ## Guides (contenu éditorial, FR / AR)
 - [Guides du makeup artist](https://www.globalbeautyacademy.ma/guides): index des guides
 - [Comment devenir makeup artist au Maroc](https://www.globalbeautyacademy.ma/guides/devenir-makeup-artist-au-maroc)
@@ -13,12 +17,15 @@
 - [Bien choisir sa formation de makeup artist à Casablanca](https://www.globalbeautyacademy.ma/guides/choisir-formation-makeup-artist-casablanca)
 - [Le kit de makeup artist débutante](https://www.globalbeautyacademy.ma/guides/kit-makeup-artist-debutante)
 - [Maquillage de mariée : conseils](https://www.globalbeautyacademy.ma/guides/maquillage-mariee-conseils)
+- [Devenir spécialiste des chignons](https://www.globalbeautyacademy.ma/guides/devenir-specialiste-chignons)
+- [Chignon de mariée et d'invitée : conseils](https://www.globalbeautyacademy.ma/guides/chignon-mariee-et-invitee-conseils)
+- [Maquillage de soirée : conseils](https://www.globalbeautyacademy.ma/guides/maquillage-soiree-conseils)
 - Version arabe : même chemin préfixé par /ar (par exemple /ar/guides)
 - Texte intégral des guides : https://www.globalbeautyacademy.ma/llms-full.txt
 
 ## Formations
 - Maquillage professionnel (Makeup Artist) : formation phare, 12 séances, groupes de 6 élèves, session chaque mois du lundi au vendredi, certificat GBA, 4 500 DH
-- Hairstyle (chignons uniquement, ni coupe ni coloration), 10 séances : 3 000 DH au lieu de 4 000 DH
+- Hairstyle (chignons), 10 séances : 3 000 DH au lieu de 4 000 DH
 
 ## Faits
 - Nom : Global Beauty Academy (GBA)

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { LegalLinks } from "@/components/legal-links";
+import { intentPath } from "@/components/intent-content";
 import { company } from "@/components/legal-content";
 import {
   guideDates,
@@ -252,8 +253,13 @@ export function GuidePage({ slug, lang }: { slug: GuideSlug; lang: GuideLang }) 
               </li>
             ))}
             <li>
-              <Link href={lang === "ar" ? "/ar#formations" : "/#formations"} className="underline underline-offset-4 hover:text-primary">
+              <Link href={intentPath("formation-maquillage-casablanca", lang)} className="underline underline-offset-4 hover:text-primary">
                 {t.links.training}
+              </Link>
+            </li>
+            <li>
+              <Link href={intentPath("formation-chignons-casablanca", lang)} className="underline underline-offset-4 hover:text-primary">
+                {lang === "ar" ? "تكوين الشينيون بالدار البيضاء" : "Formation chignons à Casablanca"}
               </Link>
             </li>
           </ul>

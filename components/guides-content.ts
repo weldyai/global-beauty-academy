@@ -20,6 +20,9 @@ export const guideSlugs = [
   "choisir-formation-makeup-artist-casablanca",
   "kit-makeup-artist-debutante",
   "maquillage-mariee-conseils",
+  "devenir-specialiste-chignons",
+  "chignon-mariee-et-invitee-conseils",
+  "maquillage-soiree-conseils",
 ] as const;
 
 export type GuideSlug = (typeof guideSlugs)[number];
@@ -751,6 +754,358 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           q: "كيف أعرف أن الـ Makeup Artist موثوقة؟",
           a: "اطلعي على ملف أعمالها وآراء زبوناتها واطلبي تجربة. المحترفة توضح أثمنتها وشروطها بشكل صريح.",
+        },
+      ],
+    },
+  },
+  "devenir-specialiste-chignons": {
+    fr: {
+      title: "Devenir spécialiste des chignons au Maroc : se former et se lancer",
+      description:
+        "Comment devenir spécialiste des chignons au Maroc : les techniques à maîtriser, l'intérêt d'une formation encadrée, la pratique sur modèles et les premières clientes.",
+      summary:
+        "Devenir spécialiste des chignons demande de maîtriser la préparation des cheveux, les techniques de tenue et la finition, puis de pratiquer sur des modèles variés. À Global Beauty Academy, la formation chignons compte 10 séances à Sidi Maarouf, Casablanca, avec certificat GBA, sans niveau requis.",
+      sections: [
+        {
+          h: "1. Comprendre le métier",
+          p: [
+            "Le chignon est une coiffure d'occasion : mariages, soirées, fêtes de famille. Le métier consiste à réaliser des coiffures tenues et élégantes, adaptées à la texture des cheveux, à la tenue et au visage de la cliente. La formation de Global Beauty Academy se limite aux chignons : ni coupe, ni coloration.",
+          ],
+        },
+        {
+          h: "2. Maîtriser les bases techniques",
+          list: [
+            "Préparer les cheveux : brossage, séparation en sections, fixation des bases.",
+            "Choisir la bonne structure selon la longueur et la densité.",
+            "Fixer avec épingles et produits pour que la coiffure tienne toute la soirée.",
+            "Soigner la finition : volume, contours, accessoires.",
+          ],
+        },
+        {
+          h: "3. Pratiquer sur des modèles",
+          p: [
+            "Chaque chevelure réagit différemment. Pratiquer sur plusieurs modèles permet de gagner en rapidité et de régler les problèmes de tenue. À Global Beauty Academy, les modèles sont à la charge des élèves, qui peuvent les amener à chaque séance.",
+          ],
+        },
+        {
+          h: "4. Se former avec un encadrement",
+          p: [
+            "Le retour direct d'une formatrice corrige les gestes plus vite que des vidéos seules. La formation chignons compte 10 séances, du lundi au vendredi, en groupes de 6 élèves maximum, avec le matériel professionnel inclus et un certificat GBA à la fin.",
+          ],
+        },
+        {
+          h: "5. Trouver ses premières clientes",
+          list: [
+            "Proposez d'abord vos services à votre entourage.",
+            "Publiez vos réalisations en photos et vidéos sur Instagram et TikTok.",
+            "Travaillez avec des makeup artists, photographes et organisatrices d'événements.",
+            "Annoncez clairement vos tarifs et ce qu'ils incluent.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Faut-il savoir coiffer pour s'inscrire à la formation chignons ?",
+          a: "Non. La formation chignons de Global Beauty Academy s'adresse aux débutantes : aucun niveau n'est requis.",
+        },
+        {
+          q: "Combien coûte la formation chignons ?",
+          a: "3 000 DH pour 10 séances. Les groupes comptent 6 élèves maximum et une nouvelle session démarre chaque mois.",
+        },
+        {
+          q: "La formation inclut-elle la coupe ou la coloration ?",
+          a: "Non. La formation porte uniquement sur les chignons.",
+        },
+      ],
+    },
+    ar: {
+      title: "كيف تصبحين متخصصة في الشينيون بالمغرب: التكوين والانطلاق",
+      description:
+        "كيف تصبحين متخصصة في الشينيون بالمغرب: التقنيات الواجب إتقانها، أهمية التكوين مع مؤطرة، التطبيق على موديلات وإيجاد الزبونات الأوليات.",
+      summary:
+        "لتصبحي متخصصة في الشينيون عليك إتقان تحضير الشعر وتقنيات التثبيت والتشطيب، ثم التمرن على موديلات مختلفة. في أكاديمية جلوبال بيوتي يتكون تكوين الشينيون من 10 حصص بسيدي معروف في الدار البيضاء، مع شهادة GBA ودون مستوى مسبق.",
+      sections: [
+        {
+          h: "1. فهم المهنة",
+          p: [
+            "الشينيون تسريحة للمناسبات: أعراس وسهرات وحفلات عائلية. تقوم المهنة على إنجاز تسريحات أنيقة وثابتة تناسب نوع الشعر واللباس وملامح الزبونة. التكوين في أكاديمية جلوبال بيوتي يقتصر على الشينيون: بدون قص وبدون صباغة.",
+          ],
+        },
+        {
+          h: "2. إتقان التقنيات الأساسية",
+          list: [
+            "تحضير الشعر: تمشيط وتقسيم إلى خصل وتثبيت القواعد.",
+            "اختيار البنية المناسبة حسب الطول والكثافة.",
+            "التثبيت بالدبابيس والمنتجات لتدوم التسريحة طوال السهرة.",
+            "العناية بالتشطيب: الحجم والخطوط الخارجية والإكسسوارات.",
+          ],
+        },
+        {
+          h: "3. التطبيق على موديلات",
+          p: [
+            "كل شعر يتفاعل بشكل مختلف. التمرن على عدة موديلات يمنحك السرعة ويحل مشاكل الثبات. في أكاديمية جلوبال بيوتي تتكفل الطالبات بالموديلات ويمكنهن إحضارها في كل حصة.",
+          ],
+        },
+        {
+          h: "4. التكوين مع مؤطرة",
+          p: [
+            "ملاحظات المؤطرة المباشرة تصحح الحركات أسرع من الفيديوهات وحدها. يتكون تكوين الشينيون من 10 حصص من الاثنين إلى الجمعة، في مجموعات من 6 طالبات كحد أقصى، مع العتاد الاحترافي مشمولا وشهادة GBA في النهاية.",
+          ],
+        },
+        {
+          h: "5. إيجاد الزبونات الأوليات",
+          list: [
+            "ابدئي بعرض خدماتك على محيطك.",
+            "انشري أعمالك بالصور والفيديو على إنستغرام وتيك توك.",
+            "اشتغلي مع الـ Makeup Artists والمصورين ومنظمات الحفلات.",
+            "أعلني أثمنتك بوضوح وما تشمله.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "هل يجب أن أعرف تصفيف الشعر للتسجيل في تكوين الشينيون؟",
+          a: "لا. تكوين الشينيون في أكاديمية جلوبال بيوتي موجه للمبتدئات ولا يشترط أي مستوى.",
+        },
+        {
+          q: "كم يكلف تكوين الشينيون؟",
+          a: "3000 درهم لـ 10 حصص. المجموعات من 6 طالبات كحد أقصى وتنطلق دورة جديدة كل شهر.",
+        },
+        {
+          q: "هل يشمل التكوين القص أو الصباغة؟",
+          a: "لا. التكوين يخص الشينيون فقط.",
+        },
+      ],
+    },
+  },
+  "chignon-mariee-et-invitee-conseils": {
+    fr: {
+      title: "Chignon de mariée et d'invitée : conseils pour une coiffure qui tient",
+      description:
+        "Conseils pour réussir un chignon de mariée ou d'invitée : essai, préparation des cheveux, tenue, accessoires et choix de la coiffeuse.",
+      summary:
+        "Pour un chignon réussi le jour J, faites un essai à l'avance, préparez des cheveux propres et adaptés, choisissez une structure qui tient selon votre texture et accordez la coiffure à la tenue et au voile ou aux accessoires. Une coiffeuse spécialisée chignons peut aussi proposer des retouches rapides.",
+      sections: [
+        {
+          h: "1. Faire un essai",
+          p: [
+            "L'essai permet de valider le style, la tenue et le confort avant le grand jour. Apportez des photos de référence et la tenue ou les accessoires prévus, y compris le voile ou le bijou de tête.",
+          ],
+        },
+        {
+          h: "2. Préparer les cheveux",
+          p: [
+            "Les cheveux doivent être propres et sans excès de soin gras. Demandez conseil sur le lavage de la veille : des cheveux trop lisses tiennent parfois moins bien. Évitez toute coupe ou nouveauté capillaire juste avant l'événement.",
+          ],
+        },
+        {
+          h: "3. Choisir une coiffure adaptée à la texture",
+          p: [
+            "Un chignon bas, haut, tressé ou structuré ne rend pas pareil selon la longueur et la densité des cheveux. Une coiffeuse expérimentée adapte la technique à votre chevelure plutôt que de copier une photo à l'identique.",
+          ],
+        },
+        {
+          h: "4. Accorder chignon, tenue et accessoires",
+          list: [
+            "Tenez compte de l'encolure : un col haut ou un dos dénudé change la coiffure idéale.",
+            "Prévoyez la fixation du voile ou du bijou de tête dès l'essai.",
+            "Pensez au confort : la coiffure doit tenir plusieurs heures.",
+          ],
+        },
+        {
+          h: "5. Choisir sa coiffeuse chignons",
+          list: [
+            "Regardez son portfolio, surtout des chignons sur des cheveux proches des vôtres.",
+            "Demandez un essai et les conditions de la prestation.",
+            "Clarifiez le tarif et le lieu de la prestation avant la date.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Faut-il faire un essai avant un chignon de mariée ?",
+          a: "C'est recommandé : l'essai permet de valider le style, la tenue et la compatibilité avec la tenue et les accessoires.",
+        },
+        {
+          q: "Comment faire tenir un chignon toute la soirée ?",
+          a: "Une bonne préparation des cheveux, une structure adaptée à votre texture, des épingles et des produits de fixation bien placés.",
+        },
+        {
+          q: "Peut-on apprendre à faire des chignons soi-même ?",
+          a: "Oui. Global Beauty Academy propose à Casablanca une formation chignons de 10 séances, accessible aux débutantes.",
+        },
+      ],
+    },
+    ar: {
+      title: "شينيون العروس والمدعوة: نصائح لتسريحة تدوم",
+      description:
+        "نصائح لإنجاح شينيون العروس أو المدعوة: التجربة وتحضير الشعر والثبات والإكسسوارات واختيار المصففة.",
+      summary:
+        "لشينيون ناجح يوم المناسبة، أجري تجربة مسبقا، وحضّري شعرا نظيفا ومناسبا، واختاري بنية ثابتة تناسب نوع شعرك، وانسجي التسريحة مع اللباس والطرحة أو الإكسسوارات. ويمكن لمصففة متخصصة في الشينيون أن تقترح أيضا تعديلات سريعة.",
+      sections: [
+        {
+          h: "1. إجراء تجربة",
+          p: [
+            "التجربة تتيح التأكد من الأسلوب والثبات والراحة قبل اليوم الكبير. أحضري صورا مرجعية واللباس أو الإكسسوارات المقررة، بما فيها الطرحة أو تاج الرأس.",
+          ],
+        },
+        {
+          h: "2. تحضير الشعر",
+          p: [
+            "يجب أن يكون الشعر نظيفا وخاليا من الزيوت الزائدة. اسألي عن طريقة الغسل في اليوم السابق، فالشعر الأملس جدا قد يثبت أقل. تجنبي أي قص أو تغيير جديد في الشعر قبيل المناسبة.",
+          ],
+        },
+        {
+          h: "3. اختيار تسريحة تناسب نوع الشعر",
+          p: [
+            "الشينيون المنخفض أو العالي أو المضفور لا يظهر بنفس الشكل حسب الطول والكثافة. المصففة الخبيرة تكيّف التقنية مع شعرك بدل نسخ صورة بشكل حرفي.",
+          ],
+        },
+        {
+          h: "4. الانسجام بين الشينيون واللباس والإكسسوارات",
+          list: [
+            "انتبهي لفتحة العنق: الياقة العالية أو الظهر العاري يغيّران التسريحة المثالية.",
+            "فكري في تثبيت الطرحة أو تاج الرأس منذ التجربة.",
+            "اهتمي بالراحة: يجب أن تدوم التسريحة عدة ساعات.",
+          ],
+        },
+        {
+          h: "5. اختيار مصففة الشينيون",
+          list: [
+            "اطلعي على ملف أعمالها، خصوصا شينيون على شعر قريب من شعرك.",
+            "اطلبي تجربة واستفسري عن شروط الخدمة.",
+            "اتفقي على الثمن ومكان الخدمة قبل الموعد.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "هل يجب إجراء تجربة قبل شينيون العروس؟",
+          a: "يُنصح بذلك: التجربة تتيح التأكد من الأسلوب والثبات وملاءمته للباس والإكسسوارات.",
+        },
+        {
+          q: "كيف أجعل الشينيون يدوم طوال السهرة؟",
+          a: "بتحضير جيد للشعر وبنية تناسب نوعه ودبابيس ومنتجات تثبيت موضوعة جيدا.",
+        },
+        {
+          q: "هل يمكن تعلم الشينيون؟",
+          a: "نعم. تقترح أكاديمية جلوبال بيوتي بالدار البيضاء تكوين شينيون من 10 حصص مناسبا للمبتدئات.",
+        },
+      ],
+    },
+  },
+  "maquillage-soiree-conseils": {
+    fr: {
+      title: "Maquillage de soirée : conseils pour un résultat qui tient et se remarque",
+      description:
+        "Conseils pour réussir un maquillage de soirée : préparation de la peau, teint, yeux, lèvres, tenue et retouches pendant l'événement.",
+      summary:
+        "Un maquillage de soirée réussi repose sur une peau bien préparée, un teint unifié et durable, un point fort (yeux ou lèvres) et une bonne fixation. Prévoyez aussi quelques produits pour retoucher pendant la soirée.",
+      sections: [
+        {
+          h: "1. Préparer la peau",
+          p: [
+            "Hydratez la peau avant le maquillage et laissez le temps aux produits de pénétrer. Une base bien préparée aide le fond de teint à tenir plus longtemps et à mieux se fondre.",
+          ],
+        },
+        {
+          h: "2. Réaliser un teint unifié",
+          p: [
+            "Choisissez un fond de teint proche de votre carnation et travaillez par fines couches. En soirée, la lumière artificielle et les photos exigent un teint régulier, avec des zones lumineuses bien placées.",
+          ],
+        },
+        {
+          h: "3. Choisir un point fort",
+          p: [
+            "Pour que le maquillage soit équilibré, choisissez entre des yeux marqués ou des lèvres franches. Les yeux intenses se marient bien avec des lèvres plus discrètes, et inversement.",
+          ],
+        },
+        {
+          h: "4. Assortir couleurs et tenue",
+          list: [
+            "Tenez compte de la couleur de la tenue, des bijoux et de la coiffure.",
+            "Adaptez l'intensité au lieu et à la lumière de la soirée.",
+            "Choisissez des teintes qui vous flattent plutôt que de suivre une tendance.",
+          ],
+        },
+        {
+          h: "5. Fixer et prévoir les retouches",
+          list: [
+            "Fixez avec de la poudre et un spray adapté.",
+            "Glissez dans votre sac un rouge à lèvres, une poudre compacte et des papiers matifiants.",
+            "Évitez de retoucher en surcharge : mieux vaut peu de produit, bien placé.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Comment faire tenir un maquillage de soirée ?",
+          a: "Préparez la peau, utilisez des produits longue tenue, fixez à la poudre et au spray, et gardez quelques produits pour les retouches.",
+        },
+        {
+          q: "Faut-il choisir entre yeux et lèvres marqués ?",
+          a: "C'est une bonne règle d'équilibre : un point fort à la fois donne un résultat plus élégant.",
+        },
+        {
+          q: "Où apprendre le maquillage de soirée à Casablanca ?",
+          a: "La formation Makeup Artist de Global Beauty Academy à Sidi Maarouf couvre les techniques mariée, soirée et éditorial en 12 séances.",
+        },
+      ],
+    },
+    ar: {
+      title: "مكياج السهرة: نصائح لنتيجة تدوم وتلفت الأنظار",
+      description:
+        "نصائح لإنجاح مكياج السهرة: تحضير البشرة والتيّنت والعيون والشفاه واللباس والتعديلات خلال المناسبة.",
+      summary:
+        "يعتمد مكياج السهرة الناجح على بشرة محضّرة جيدا وتيّنت موحد وثابت ونقطة قوة واحدة (العيون أو الشفاه) وتثبيت متقن. احتفظي أيضا ببعض المنتجات للتعديل خلال السهرة.",
+      sections: [
+        {
+          h: "1. تحضير البشرة",
+          p: [
+            "رطّبي البشرة قبل المكياج واتركي للمنتجات وقتا لتتشربها. القاعدة المحضّرة جيدا تساعد الفوندوتان على الثبات لفترة أطول والاندماج أفضل.",
+          ],
+        },
+        {
+          h: "2. تحقيق تيّنت موحد",
+          p: [
+            "اختاري فوندوتان قريبا من لون بشرتك واشتغلي بطبقات رقيقة. في السهرة، الإضاءة الاصطناعية والصور تتطلب تيّنت منتظما مع مناطق إضاءة موضوعة جيدا.",
+          ],
+        },
+        {
+          h: "3. اختيار نقطة قوة",
+          p: [
+            "لتوازن المكياج، اختاري بين عيون بارزة أو شفاه واضحة. العيون القوية تنسجم مع شفاه هادئة والعكس صحيح.",
+          ],
+        },
+        {
+          h: "4. تنسيق الألوان واللباس",
+          list: [
+            "راعي لون اللباس والمجوهرات والتسريحة.",
+            "كيّفي الحدة مع مكان السهرة وإضاءتها.",
+            "اختاري درجات تناسبك بدل اتباع الموضة فقط.",
+          ],
+        },
+        {
+          h: "5. التثبيت والتحضير للتعديلات",
+          list: [
+            "ثبّتي بالبودرة وسبراي مناسب.",
+            "ضعي في حقيبتك أحمر شفاه وبودرة مضغوطة وورق ماص للدهون.",
+            "تجنبي الإفراط في التعديل: قليل من المنتج في مكانه الصحيح أفضل.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "كيف أجعل مكياج السهرة يثبت؟",
+          a: "حضّري البشرة واستعملي منتجات ثابتة وثبّتي بالبودرة والسبراي واحتفظي ببعض المنتجات للتعديل.",
+        },
+        {
+          q: "هل يجب الاختيار بين العيون والشفاه؟",
+          a: "هي قاعدة توازن جيدة: نقطة قوة واحدة تعطي نتيجة أكثر أناقة.",
+        },
+        {
+          q: "أين أتعلم مكياج السهرة بالدار البيضاء؟",
+          a: "يغطي تكوين Makeup Artist في أكاديمية جلوبال بيوتي بسيدي معروف تقنيات العروس والسهرة والإديتوريال في 12 حصة.",
         },
       ],
     },
