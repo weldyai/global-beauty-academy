@@ -53,7 +53,7 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
 
   const side = isAr ? "left" : "right";
 
-  if (pathname.endsWith("/inscription")) return null;
+  if (/\/(inscription|inscription-chignons|quiz|formation-maquillage-casablanca|formation-chignons-casablanca)$/.test(pathname)) return null;
 
   return (
     <>
