@@ -33,7 +33,7 @@ const content = {
       },
       {
         q: "Un accompagnement vers l'emploi est-il proposé après la formation ?",
-        a: "Oui, nos diplômées bénéficient d'un accompagnement vers l'insertion professionnelle, que ce soit en institut, en freelance ou en agence événementielle.",
+        a: "Oui, nos élèves bénéficient d'un accompagnement vers l'insertion professionnelle, que ce soit en institut, en freelance ou en agence événementielle.",
       },
     ],
   },
@@ -62,7 +62,7 @@ const content = {
       },
       {
         q: "هل هناك مواكبة للتوظيف بعد التكوين؟",
-        a: "نعم، تستفيد خريجاتنا من مواكبة نحو الإدماج المهني، سواء في معهد تجميل أو كنشاط حر أو في وكالة تنظيم الفعاليات.",
+        a: "نعم، تستفيد طالباتنا من مواكبة نحو الإدماج المهني، سواء في معهد تجميل أو كنشاط حر أو في وكالة تنظيم الفعاليات.",
       },
     ],
   },
