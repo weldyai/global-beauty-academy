@@ -65,7 +65,7 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: isAr ? -12 : 12, pointerEvents: "none" }}
             transition={{ duration: 0.4, ease: "easeOut" }}
-            className="fixed z-50 w-[min(220px,calc(100vw-112px))] rounded-2xl border border-primary/25 bg-background/90 px-4 py-3 shadow-2xl shadow-black/30 backdrop-blur-lg"
+            className="fixed z-50 hidden w-[220px] sm:block rounded-2xl border border-primary/25 bg-background/90 px-4 py-3 shadow-2xl shadow-black/30 backdrop-blur-lg"
             style={{
               [side]: `calc(96px + env(safe-area-inset-${side}))`,
               bottom: "calc(24px + env(safe-area-inset-bottom))",

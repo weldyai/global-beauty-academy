@@ -110,13 +110,13 @@ export default function HomeAr() {
           </BlurFade>
           <BlurFade>
             <div className="grid items-center gap-0 overflow-hidden rounded-3xl border border-primary/20 bg-card transition-all duration-300 hover:border-primary/40 hover:shadow-2xl hover:shadow-primary/10 md:grid-cols-2">
-              <div className="relative h-48 w-full sm:h-64 md:order-2 md:h-full md:min-h-[320px]">
+              <div className="relative h-64 w-full sm:h-80 md:order-2 md:h-full md:min-h-[320px]">
                 <Image
                   src="/photos/IMG_4926.jpg"
                   alt="مكياج سهرة من إنجاز أكاديمية جلوبال بيوتي"
                   fill
                   sizes="(min-width: 768px) 50vw, 100vw"
-                  className="object-cover"
+                  className="object-cover object-[50%_25%]"
                 />
               </div>
               <div className="p-8 sm:p-10 md:order-1 md:p-14">
