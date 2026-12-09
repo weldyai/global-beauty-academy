@@ -60,7 +60,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "Activité",
           p: [
-            "Formation professionnelle en maquillage (Makeup Artist) et coiffure, dispensée à Casablanca. Les inscriptions se font par échange direct avec l'académie (WhatsApp ou sur place) ; aucun paiement n'est collecté sur ce site.",
+            "Formation professionnelle en maquillage (Makeup Artist) et chignons, dispensée à Casablanca. Les inscriptions se font par échange direct avec l'académie (WhatsApp ou sur place) ; aucun paiement n'est collecté sur ce site.",
           ],
         },
         {
@@ -98,7 +98,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "النشاط",
           p: [
-            "تكوين مهني في المكياج (Makeup Artist) وتصفيف الشعر بالدار البيضاء. التسجيل يتم عبر التواصل المباشر مع الأكاديمية (واتساب أو بعين المكان)، ولا يتم أداء أي مبلغ عبر هذا الموقع.",
+            "تكوين مهني في المكياج (Makeup Artist) والشينيون بالدار البيضاء. التسجيل يتم عبر التواصل المباشر مع الأكاديمية (واتساب أو بعين المكان)، ولا يتم أداء أي مبلغ عبر هذا الموقع.",
           ],
         },
         {

@@ -1,6 +1,6 @@
 # Global Beauty Academy (GBA)
 
-> Global Beauty Academy est une académie de formation professionnelle en maquillage (makeup artist), et coiffure, située à Sidi Maarouf, Casablanca (Maroc). Site bilingue français / arabe.
+> Global Beauty Academy est une académie de formation professionnelle en maquillage (makeup artist) et chignons, située à Sidi Maarouf, Casablanca (Maroc). Site bilingue français / arabe.
 
 ## Pages
 - [Accueil (FR)](https://www.globalbeautyacademy.ma/): présentation de l'académie, formations, sessions, contact WhatsApp
@@ -18,7 +18,7 @@
 
 ## Formations
 - Maquillage professionnel (Makeup Artist) : formation phare, 12 séances, groupes de 6 élèves, session chaque mois du lundi au vendredi, certificat GBA, 4 500 DH
-- Coiffure
+- Hairstyle (chignons uniquement, ni coupe ni coloration), 10 séances : 3 000 DH au lieu de 4 000 DH
 
 ## Faits
 - Nom : Global Beauty Academy (GBA)

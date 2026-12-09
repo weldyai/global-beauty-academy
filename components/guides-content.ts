@@ -32,7 +32,7 @@ export const guidesIndex = {
     description:
       "Guides pratiques de Global Beauty Academy : devenir makeup artist au Maroc, le métier, bien choisir sa formation à Casablanca, le kit de départ et le maquillage de mariée.",
     intro:
-      "Des guides pratiques écrits par l'équipe de Global Beauty Academy, école de maquillage et de coiffure à Sidi Maarouf, Casablanca, pour comprendre le métier de makeup artist et bien démarrer.",
+      "Des guides pratiques écrits par l'équipe de Global Beauty Academy, école de maquillage et de chignons à Sidi Maarouf, Casablanca, pour comprendre le métier de makeup artist et bien démarrer.",
     back: "← Accueil",
     read: "Lire le guide",
     related: "À lire aussi",
@@ -56,7 +56,7 @@ export const guidesIndex = {
     description:
       "أدلة عملية من أكاديمية جلوبال بيوتي: كيف تصبحين Makeup Artist بالمغرب، المهنة، اختيار التكوين بالدار البيضاء، عدة البداية ومكياج العروس.",
     intro:
-      "أدلة عملية كتبها فريق أكاديمية جلوبال بيوتي، مدرسة المكياج وتصفيف الشعر بسيدي معروف بالدار البيضاء، لفهم مهنة الـ Makeup Artist والانطلاق بشكل سليم.",
+      "أدلة عملية كتبها فريق أكاديمية جلوبال بيوتي، مدرسة المكياج والشينيون بسيدي معروف بالدار البيضاء، لفهم مهنة الـ Makeup Artist والانطلاق بشكل سليم.",
     back: "← الرئيسية",
     read: "قراءة الدليل",
     related: "اقرئي أيضا",

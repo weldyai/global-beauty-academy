@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Global Beauty Academy",
   },
   description:
-    "Formation Makeup Artist à Casablanca (Sidi Maarouf), certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves. Session chaque mois, du lundi au vendredi. Coiffure en option.",
+    "Formation Makeup Artist à Casablanca (Sidi Maarouf), certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves. Session chaque mois, du lundi au vendredi. Chignons en option.",
   alternates: {
     canonical: "/",
     languages: {
@@ -71,7 +71,7 @@ const jsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   description:
-    "Académie de formation professionnelle en maquillage (makeup artist) et coiffure à Casablanca.",
+    "Académie de formation professionnelle en maquillage (makeup artist) et chignons à Casablanca.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Bd Abou Bakr El Kadiri, Panorama Offices, Immeuble 3, Bureau 6",
@@ -100,7 +100,17 @@ const jsonLd = {
           availability: "https://schema.org/LimitedAvailability",
         },
       },
-      { "@type": "Course", name: "Coiffure & Styling" },
+      {
+        "@type": "Course",
+        name: "Hairstyle : chignons",
+        description: "Formation chignons, 10 séances, chignons uniquement (ni coupe ni coloration).",
+        offers: {
+          "@type": "Offer",
+          price: "3000",
+          priceCurrency: "MAD",
+          availability: "https://schema.org/LimitedAvailability",
+        },
+      },
     ],
   },
   hasMap: "https://www.google.com/maps?cid=8559074135449049401",

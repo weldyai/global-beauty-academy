@@ -13,7 +13,7 @@ const content = {
     items: [
       {
         q: "Faut-il un diplôme pour intégrer Global Beauty Academy ?",
-        a: "Non, nos formations en maquillage et coiffure sont ouvertes aux débutantes comme aux personnes en reconversion professionnelle, sans prérequis scolaire.",
+        a: "Non, nos formations en maquillage et chignons sont ouvertes aux débutantes comme aux personnes en reconversion professionnelle, sans prérequis scolaire.",
       },
       {
         q: "Quel est le prix de la formation Makeup Artist ?",
@@ -42,7 +42,7 @@ const content = {
     items: [
       {
         q: "هل يشترط دبلوم سابق للالتحاق بأكاديمية جلوبال بيوتي؟",
-        a: "لا، تكويناتنا في المكياج وتصفيف الشعر مفتوحة للمبتدئات وكذلك لمن يرغبن في تغيير المسار المهني، دون شرط دراسي مسبق.",
+        a: "لا، تكويناتنا في المكياج والشينيون مفتوحة للمبتدئات وكذلك لمن يرغبن في تغيير المسار المهني، دون شرط دراسي مسبق.",
       },
       {
         q: "كم يكلف تكوين Makeup Artist؟",

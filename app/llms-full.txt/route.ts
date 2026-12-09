@@ -18,6 +18,6 @@ function render(lang: GuideLang): string {
 }
 
 export function GET() {
-  const body = `# Global Beauty Academy (GBA), texte intégral des guides\n\n> Académie de maquillage (makeup artist) et coiffure, Sidi Maarouf, Casablanca. Contact WhatsApp +212 6 94 86 36 46.\n\n${render("fr")}\n\n===\n\n${render("ar")}\n`;
+  const body = `# Global Beauty Academy (GBA), texte intégral des guides\n\n> Académie de maquillage (makeup artist) et chignons, Sidi Maarouf, Casablanca. Contact WhatsApp +212 6 94 86 36 46.\n\n${render("fr")}\n\n===\n\n${render("ar")}\n`;
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

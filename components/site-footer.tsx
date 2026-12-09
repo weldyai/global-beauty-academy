@@ -38,8 +38,8 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           </p>
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
             {isAr
-              ? "تكوين احترافي في المكياج وتصفيف الشعر بالدار البيضاء، بشهادة GBA."
-              : "Formation professionnelle en maquillage (makeup artist) et coiffure à Casablanca, avec certificat GBA."}
+              ? "تكوين احترافي في المكياج والشينيون بالدار البيضاء، بشهادة GBA."
+              : "Formation professionnelle en maquillage (makeup artist) et chignons à Casablanca, avec certificat GBA."}
           </p>
         </div>
         <div className="text-sm text-muted-foreground">

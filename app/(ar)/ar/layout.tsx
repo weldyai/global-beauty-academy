@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
   description:
-    "تكوين مكياج احترافي بالدار البيضاء (سيدي معروف)، شهادة GBA، 4500 درهم، 12 حصة، مجموعات من 6 تلميذات. دورة كل شهر، من الاثنين إلى الجمعة. تصفيف الشعر كخيار إضافي.",
+    "تكوين مكياج احترافي بالدار البيضاء (سيدي معروف)، شهادة GBA، 4500 درهم، 12 حصة، مجموعات من 6 تلميذات. دورة كل شهر، من الاثنين إلى الجمعة. الشينيون كخيار إضافي.",
   alternates: {
     canonical: "/ar",
     languages: {
@@ -65,7 +65,7 @@ const jsonLd = {
   foundingDate: "2020",
   url: `${siteUrl}/ar`,
   logo: `${siteUrl}/logo.png`,
-  description: "أكاديمية تكوين احترافي في المكياج (Makeup Artist) وتصفيف الشعر بالدار البيضاء.",
+  description: "أكاديمية تكوين احترافي في المكياج (Makeup Artist) والشينيون بالدار البيضاء.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "شارع أبو بكر القادري، بانوراما أوفيس، عمارة 3، مكتب 6",
@@ -94,7 +94,17 @@ const jsonLd = {
           availability: "https://schema.org/LimitedAvailability",
         },
       },
-      { "@type": "Course", name: "تصفيف الشعر والستايلينغ" },
+      {
+        "@type": "Course",
+        name: "الهيرستايل: الشينيون",
+        description: "تكوين الشينيون، 10 حصص، الشينيون غير (بلا قص وبلا صباغة).",
+        offers: {
+          "@type": "Offer",
+          price: "3000",
+          priceCurrency: "MAD",
+          availability: "https://schema.org/LimitedAvailability",
+        },
+      },
     ],
   },
   hasMap: "https://www.google.com/maps?cid=8559074135449049401",

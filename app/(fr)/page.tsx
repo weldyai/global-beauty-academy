@@ -13,8 +13,8 @@ import { FinalCta } from "@/components/final-cta";
 
 const upsells = [
   {
-    title: "Coiffure & Styling",
-    desc: "Coupe, coloration, chignons mariée, tendances 2026. En complément de votre formation makeup.",
+    title: "Hairstyle : chignons",
+    desc: "Formation chignons, 10 séances, 3 000 DH au lieu de 4 000 DH. En complément de votre formation makeup.",
   },
 ];
 
@@ -54,7 +54,7 @@ export default function Home() {
             <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground">
               Global Beauty Academy (GBA) forme les futures makeup artists professionnelles à
               Sidi Maarouf, Casablanca, certificat GBA, plateau technique complet,
-              insertion professionnelle accompagnée. Coiffure en option.
+              insertion professionnelle accompagnée. Chignons en option.
             </p>
           </BlurFade>
           <BlurFade delay={0.4}>

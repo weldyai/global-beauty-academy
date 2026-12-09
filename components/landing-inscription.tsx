@@ -182,6 +182,83 @@ const content = {
   },
 };
 
+const chignonsContent = {
+  fr: {
+    code: "LP-CH-FR",
+    message: "Bonjour, je souhaite réserver ma place pour la formation chignons (3 000 DH)",
+    title: "Devenez spécialiste des chignons en seulement 10 séances",
+    subtitle:
+      "Depuis 2020, Global Beauty Academy forme à Casablanca. Formation chignons / hairstyle avec certificat GBA à Sidi Maarouf : pratique dès la formation, matériel professionnel inclus. Chignons uniquement, ni coupe ni coloration.",
+    facts: [
+      { value: "3 000 DH", label: "au lieu de 4 000 DH" },
+      { value: "Certificat", label: "Global Beauty Academy" },
+      { value: "10 séances", label: "soit 300 DH par séance" },
+    ],
+    methodTitle: "Notre méthode",
+    methodIntro: "",
+    method: [
+      { title: "Les astuces de pro", desc: "Les gestes et les repères qui font gagner du temps et du résultat." },
+      { title: "L'organisation", desc: "Préparer son matériel, gérer son temps et enchaîner les étapes comme sur une vraie prestation." },
+      { title: "La pratique, étape par étape", desc: "Chaque technique est travaillée pas à pas." },
+    ],
+    faq: [
+      { q: "Combien coûte la formation ?", a: "3 000 DH au lieu de 4 000 DH pour la prochaine session, 10 séances." },
+      { q: "La formation couvre-t-elle la coupe ou la coloration ?", a: "Non, la formation porte uniquement sur les chignons (hairstyle)." },
+      { q: "Qui fournit les modèles ?", a: "Les modèles sont à la charge des élèves. L'école vous autorise à les amener à chaque séance." },
+      { q: "Faut-il un niveau pour s'inscrire ?", a: "Non, la formation s'adresse aux débutantes : aucun niveau n'est requis." },
+      { q: "Quand et où ont lieu les cours ?", a: "Du lundi au vendredi, en session du matin ou de l'après-midi ; les horaires s'adaptent au groupe. Prochaine session : {debut}, inscriptions en cours. À Sidi Maarouf, Casablanca." },
+      { q: "Y a-t-il un certificat ?", a: "Oui, un certificat Global Beauty Academy est remis à la fin de la formation." },
+      { q: "Comment réserver ma place ?", a: "Écrivez-nous sur WhatsApp : nous répondons directement, sans engagement. Les groupes sont de 6 élèves maximum : une fois le groupe complet, vous passez à la session du mois suivant." },
+    ],
+    benefits: [
+      { title: "10 séances", desc: "Un programme complet de chignons, étape par étape. Ni coupe ni coloration." },
+      { title: "Pratique dès la formation", desc: "Vous pratiquez dès la formation, pas seulement en théorie." },
+      { title: "Matériel professionnel inclus", desc: "Vous apprenez avec les produits et les outils utilisés par les professionnelles." },
+      { title: "Certificat Global Beauty Academy", desc: "Remis à la fin de la formation pour lancer votre activité." },
+    ],
+    priceNow: "3 000 DH",
+    priceBefore: "4 000 DH",
+    perSession: "soit 300 DH par séance",
+  },
+  ar: {
+    code: "LP-CH-AR",
+    message: "السلام، بغيت نحجز بلاصتي فتكوين الشينيون (3000 درهم)",
+    title: "ولّي متخصصة فالشينيون فـ 10 حصص فقط",
+    subtitle:
+      "من 2020، Global Beauty Academy كتكوّن فالدار البيضاء. تكوين الشينيون / الهيرستايل بشهادة فسيدي معروف: تطبيق من نهار التكوين والأدوات الاحترافية مشمولة. الشينيون غير، بلا قص وبلا صباغة.",
+    facts: [
+      { value: "3000 درهم", label: "عوض 4000 درهم" },
+      { value: "شهادة", label: "Global Beauty Academy" },
+      { value: "10 حصص", label: "يعني 300 درهم للحصة" },
+    ],
+    methodTitle: "طريقتنا",
+    methodIntro: "",
+    method: [
+      { title: "حيل المحترفين", desc: "الحركات والمقاييس اللي كتربح ليك الوقت والنتيجة." },
+      { title: "التنظيم", desc: "كيفاش تجهزي الأدوات ديالك، تسيري وقتك وتدوزي المراحل بحال فخدمة حقيقية." },
+      { title: "التطبيق خطوة بخطوة", desc: "كل تقنية كتخدميها مرحلة بمرحلة." },
+    ],
+    faq: [
+      { q: "شحال ثمن التكوين؟", a: "3000 درهم عوض 4000 درهم للدورة الجاية، 10 حصص." },
+      { q: "واش التكوين فيه القص ولا الصباغة؟", a: "لا، التكوين غير فالشينيون (الهيرستايل)." },
+      { q: "شكون كيجيب الموديلات؟", a: "الموديلات على حساب التلميذات. المدرسة كتسمح ليك تجيبيهم فكل حصة." },
+      { q: "واش خاصني مستوى باش نسجل؟", a: "لا، التكوين موجه للمبتدئات: ما كاين حتى مستوى مطلوب." },
+      { q: "فوقاش وفين كتكون الحصص؟", a: "من الاثنين للجمعة، دورة الصباح ولا دورة العشية، والوقت كيتكيف مع المجموعة. الدورة الجاية: {debut}، التسجيل مفتوح. فسيدي معروف، الدار البيضاء." },
+      { q: "واش كاينة شهادة؟", a: "إيه، كتتسلمي شهادة Global Beauty Academy فآخر التكوين." },
+      { q: "كيفاش نحجز بلاصتي؟", a: "كتبي لينا فواتساب: كنجاوبو مباشرة، بلا التزام. المجموعات فيها 6 تلميذات فأقصى تقدير: ملي كتكمل، كتدوزي للدورة د الشهر اللي من بعد." },
+    ],
+    benefits: [
+      { title: "10 حصص", desc: "برنامج كامل فالشينيون، خطوة بخطوة. بلا قص وبلا صباغة." },
+      { title: "تطبيق من نهار التكوين", desc: "كتطبقي من نهار التكوين، ماشي غير نظري." },
+      { title: "أدوات احترافية مشمولة", desc: "كتتعلمي بنفس المنتوجات والأدوات اللي كتخدم بيها المحترفات." },
+      { title: "شهادة Global Beauty Academy", desc: "كتتسلميها فآخر التكوين باش تبداي خدمتك." },
+    ],
+    priceNow: "3000 درهم",
+    priceBefore: "4000 درهم",
+    perSession: "يعني 300 درهم للحصة",
+  },
+};
+
 declare global {
   interface Window {
     fbq?: (...args: unknown[]) => void;
@@ -217,9 +294,8 @@ function WhatsAppIcon({ className = "" }: { className?: string }) {
   );
 }
 
-function CtaButton({ lang, label, className = "" }: { lang: Lang; label: string; className?: string }) {
-  const t = content[lang];
-  const href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${t.message} (${t.code})`)}`;
+function CtaButton({ lang, label, className = "", message, code }: { lang: Lang; label: string; className?: string; message: string; code: string }) {
+  const href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${message} (${code})`)}`;
   return (
     <span
       className={`relative mx-auto flex overflow-hidden rounded-full p-[3px] shadow-[0_0_26px_rgba(37,211,102,0.55)] ${className.includes("w-full") ? "w-full max-w-md" : "w-fit"}`}
@@ -233,11 +309,11 @@ function CtaButton({ lang, label, className = "" }: { lang: Lang; label: string;
       onClick={() => {
         try {
           if (!sessionStorage.getItem("gba_lead_sent")) {
-            window.fbq?.("track", "Lead", { content_name: t.code });
+            window.fbq?.("track", "Lead", { content_name: code });
             sessionStorage.setItem("gba_lead_sent", "1");
           }
         } catch {
-          window.fbq?.("track", "Lead", { content_name: t.code });
+          window.fbq?.("track", "Lead", { content_name: code });
         }
         setTimeout(() => window.location.assign(href), 200);
       }}
@@ -316,7 +392,7 @@ function Lightbox({ lang, index, onChange }: { lang: Lang; index: number | null;
   );
 }
 
-function StickyCta({ lang, show }: { lang: Lang; show: boolean }) {
+function StickyCta({ lang, show, message, code }: { lang: Lang; show: boolean; message: string; code: string }) {
   const t = content[lang];
   return (
     <div
@@ -324,14 +400,15 @@ function StickyCta({ lang, show }: { lang: Lang; show: boolean }) {
       className={`fixed inset-x-0 bottom-0 z-40 border-t border-primary/20 bg-background/95 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur transition-transform duration-300 ${show ? "translate-y-0" : "translate-y-full"}`}
     >
       <div className={show ? "" : "pointer-events-none invisible"}>
-        <CtaButton lang={lang} label={t.cta} className="w-full max-w-md py-3" />
+        <CtaButton lang={lang} label={t.cta} message={message} code={code} className="w-full max-w-md py-3" />
       </div>
     </div>
   );
 }
 
-export function LandingInscription({ lang }: { lang: Lang }) {
-  const base = content[lang];
+export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang; formation?: "makeup" | "chignons" }) {
+  const isChignons = formation === "chignons";
+  const base = isChignons ? { ...content[lang], ...chignonsContent[lang] } : content[lang];
   const month = useSyncExternalStore(
     () => () => {},
     () => (new Date().getMonth() + 1) % 12,
@@ -420,13 +497,13 @@ export function LandingInscription({ lang }: { lang: Lang }) {
                 <span className="font-heading text-4xl font-bold text-primary">{t.priceNow}</span>
                 <span className="whitespace-nowrap text-lg text-muted-foreground line-through">{t.priceBefore}</span>
               </div>
-              <p className="mt-1 text-sm font-medium text-primary/90">{t.perSession}</p>
+              {t.perSession && <p className="mt-1 text-sm font-medium text-primary/90">{t.perSession}</p>}
               <div ref={heroCtaRef} className="mt-6">
-                <CtaButton lang={lang} label={t.cta} />
+                <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
               </div>
               <p className="mt-3 text-xs text-muted-foreground">{t.ctaNote}</p>
             </BlurFade>
-            <BlurFade delay={0.35} className="w-full max-w-xl">
+            {!isChignons && <BlurFade delay={0.35} className="w-full max-w-xl">
               <div className="relative mt-10 aspect-[4/3] w-full overflow-hidden rounded-2xl border border-primary/10">
                 <Image
                   src="/photos/IMG_1173.jpg"
@@ -437,7 +514,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
                   className="object-cover object-[50%_22%]"
                 />
               </div>
-            </BlurFade>
+            </BlurFade>}
           </div>
         </section>
 
@@ -462,7 +539,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
           </p>
         </section>
 
-        <section className="mx-auto max-w-4xl px-6 pb-16">
+        {!isChignons && <><section className="mx-auto max-w-4xl px-6 pb-16">
           <BlurFade>
             <h2 className="mb-8 text-center font-heading text-2xl font-semibold md:text-3xl">{t.galleryTitle}</h2>
           </BlurFade>
@@ -498,7 +575,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <p className="mx-auto -mt-8 mb-12 max-w-4xl px-6 text-center text-xs text-muted-foreground">{t.resultsNote}</p>
+        <p className="mx-auto -mt-8 mb-12 max-w-4xl px-6 text-center text-xs text-muted-foreground">{t.resultsNote}</p></>}
 
         <section className="bg-card/40 px-6 py-14">
         <div className="mx-auto max-w-4xl">
@@ -545,7 +622,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <section className="bg-card px-6 py-14">
+        {!isChignons && <section className="bg-card px-6 py-14">
           <BlurFade>
             <div className="mx-auto max-w-2xl text-center">
               <span className="mx-auto mb-4 flex size-14 items-center justify-center rounded-full bg-primary/15 text-primary">
@@ -583,7 +660,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
               <p className="mt-4 text-xs text-muted-foreground">{t.roiNote}</p>
             </div>
           </BlurFade>
-        </section>
+        </section>}
 
         <section className="mx-auto max-w-4xl px-6 py-16">
           <BlurFade>
@@ -591,7 +668,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
           </BlurFade>
           <IconCards items={t.benefits} icons={benefitIcons} cols="sm:grid-cols-4" />
           <div ref={midCtaRef} className="mt-10 flex justify-center">
-            <CtaButton lang={lang} label={t.cta} />
+            <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
           </div>
         </section>
 
@@ -651,7 +728,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
             <h2 className="font-heading text-2xl font-semibold md:text-3xl">{t.finalTitle}</h2>
             <p className="mx-auto mt-3 max-w-md text-muted-foreground">{t.finalText}</p>
             <div ref={finalCtaRef} className="mt-8">
-              <CtaButton lang={lang} label={t.cta} />
+              <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
             </div>
           </BlurFade>
         </section>
@@ -665,7 +742,7 @@ export function LandingInscription({ lang }: { lang: Lang }) {
       </footer>
 
       <Lightbox lang={lang} index={lightbox} onChange={setLightbox} />
-      <StickyCta lang={lang} show={!ctaVisible && lightbox === null} />
+      <StickyCta lang={lang} show={!ctaVisible && lightbox === null} message={t.message} code={t.code} />
     </>
   );
 }
