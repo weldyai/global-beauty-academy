@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
@@ -82,6 +83,20 @@ export default function Home() {
               <Stat value={12} suffix="" label="Séances de formation" />
             </div>
           </BlurFade>
+        </section>
+
+        <section aria-label="En bref" className="mx-auto max-w-3xl px-6 pt-4 pb-2 text-center">
+          <p className="leading-relaxed text-foreground/90">
+            Global Beauty Academy est une école de maquillage et de chignons à Sidi Maarouf, Casablanca, ouverte depuis 2020. La formation Makeup Artist compte 12 séances à 4 500 DH, la formation chignons 10 séances à 3 000 DH, en groupes de 6 élèves maximum, sans niveau requis, avec certificat GBA.
+          </p>
+          <p className="mt-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
+            <Link href="/formation-maquillage-casablanca" className="underline underline-offset-4 hover:text-primary">
+              Formation maquillage à Casablanca
+            </Link>
+            <Link href="/formation-chignons-casablanca" className="underline underline-offset-4 hover:text-primary">
+              Formation chignons à Casablanca
+            </Link>
+          </p>
         </section>
 
         <section id="formations" className="mx-auto max-w-6xl px-6 py-24">

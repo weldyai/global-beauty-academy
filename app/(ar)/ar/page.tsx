@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
@@ -82,6 +83,20 @@ export default function HomeAr() {
               <Stat value={12} suffix="" label="حصة تكوينية" />
             </div>
           </BlurFade>
+        </section>
+
+        <section aria-label="باختصار" className="mx-auto max-w-3xl px-6 pt-4 pb-2 text-center">
+          <p className="leading-relaxed text-foreground/90">
+            أكاديمية جلوبال بيوتي مدرسة للمكياج والشينيون بسيدي معروف في الدار البيضاء، تعمل منذ 2020. تكوين Makeup Artist من 12 حصة بثمن 4500 درهم، وتكوين الشينيون من 10 حصص بثمن 3000 درهم، في مجموعات من 6 طالبات كحد أقصى، دون مستوى مسبق، مع شهادة GBA.
+          </p>
+          <p className="mt-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
+            <Link href="/ar/formation-maquillage-casablanca" className="underline underline-offset-4 hover:text-primary">
+              تكوين المكياج بالدار البيضاء
+            </Link>
+            <Link href="/ar/formation-chignons-casablanca" className="underline underline-offset-4 hover:text-primary">
+              تكوين الشينيون بالدار البيضاء
+            </Link>
+          </p>
         </section>
 
         <section id="formations" className="mx-auto max-w-6xl px-6 py-24">
