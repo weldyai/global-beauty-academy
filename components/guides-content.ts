@@ -769,7 +769,7 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           h: "1. Comprendre le métier",
           p: [
-            "Le chignon est une coiffure d'occasion : mariages, soirées, fêtes de famille. Le métier consiste à réaliser des coiffures tenues et élégantes, adaptées à la texture des cheveux, à la tenue et au visage de la cliente. La formation de Global Beauty Academy se limite aux chignons : ni coupe, ni coloration.",
+            "Le chignon est une coiffure d'occasion : mariages, soirées, fêtes de famille. Le métier consiste à réaliser des coiffures tenues et élégantes, adaptées à la texture des cheveux, à la tenue et au visage de la cliente.",
           ],
         },
         {
@@ -812,10 +812,6 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
           q: "Combien coûte la formation chignons ?",
           a: "3 000 DH pour 10 séances. Les groupes comptent 6 élèves maximum et une nouvelle session démarre chaque mois.",
         },
-        {
-          q: "La formation inclut-elle la coupe ou la coloration ?",
-          a: "Non. La formation porte uniquement sur les chignons.",
-        },
       ],
     },
     ar: {
@@ -828,7 +824,7 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           h: "1. فهم المهنة",
           p: [
-            "الشينيون تسريحة للمناسبات: أعراس وسهرات وحفلات عائلية. تقوم المهنة على إنجاز تسريحات أنيقة وثابتة تناسب نوع الشعر واللباس وملامح الزبونة. التكوين في أكاديمية جلوبال بيوتي يقتصر على الشينيون: بدون قص وبدون صباغة.",
+            "الشينيون تسريحة للمناسبات: أعراس وسهرات وحفلات عائلية. تقوم المهنة على إنجاز تسريحات أنيقة وثابتة تناسب نوع الشعر واللباس وملامح الزبونة.",
           ],
         },
         {
@@ -870,10 +866,6 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           q: "كم يكلف تكوين الشينيون؟",
           a: "3000 درهم لـ 10 حصص. المجموعات من 6 طالبات كحد أقصى وتنطلق دورة جديدة كل شهر.",
-        },
-        {
-          q: "هل يشمل التكوين القص أو الصباغة؟",
-          a: "لا. التكوين يخص الشينيون فقط.",
         },
       ],
     },

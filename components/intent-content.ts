@@ -179,10 +179,10 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         "Formation chignons (hairstyle) à Sidi Maarouf, Casablanca : 10 séances, groupes de 6 élèves, 3 000 DH, certificat GBA. Aucun niveau requis.",
       h1: "Formation chignons à Casablanca",
       answer:
-        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation chignons de 10 séances à 3 000 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel professionnel est inclus et un certificat GBA est remis à la fin. La formation porte uniquement sur les chignons : ni coupe ni coloration.",
+        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation chignons de 10 séances à 3 000 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel professionnel est inclus et un certificat GBA est remis à la fin.",
       courseName: "Hairstyle : chignons",
       courseDescription:
-        "Formation chignons en 10 séances : techniques de chignon étape par étape, pratique dès la formation et certificat Global Beauty Academy. Ni coupe ni coloration.",
+        "Formation chignons en 10 séances : techniques de chignon étape par étape, pratique dès la formation et certificat Global Beauty Academy.",
       price: "3000",
       facts: [
         { label: "Prix", value: "3 000 DH" },
@@ -192,7 +192,6 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { label: "Lieu", value: "Sidi Maarouf, Casablanca" },
         { label: "Certificat", value: "Certificat Global Beauty Academy" },
         { label: "Niveau requis", value: "Aucun, débutantes acceptées" },
-        { label: "Périmètre", value: "Chignons uniquement, ni coupe ni coloration" },
       ],
       sections: [
         {
@@ -225,7 +224,6 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
       faq: [
         { q: "Combien coûte la formation chignons à Casablanca ?", a: "3 000 DH pour 10 séances." },
         { q: "Faut-il savoir coiffer pour s'inscrire ?", a: "Non, la formation s'adresse aux débutantes : aucun niveau n'est requis." },
-        { q: "La formation inclut-elle la coupe ou la coloration ?", a: "Non, elle porte uniquement sur les chignons." },
         { q: "Y a-t-il un certificat ?", a: "Oui, un certificat Global Beauty Academy est remis à la fin de la formation." },
         { q: "Où ont lieu les cours ?", a: "À Sidi Maarouf, Casablanca, du lundi au vendredi, en session du matin ou de l'après-midi." },
       ],
@@ -246,10 +244,10 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         "تكوين الشينيون (هيرستايل) بسيدي معروف، الدار البيضاء: 10 حصص، مجموعات من 6 طالبات، 3000 درهم، شهادة GBA. دون مستوى مسبق.",
       h1: "تكوين الشينيون بالدار البيضاء",
       answer:
-        "تقترح أكاديمية جلوبال بيوتي بسيدي معروف في الدار البيضاء تكوين شينيون من 10 حصص بثمن 3000 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة. لا يُشترط أي مستوى والعتاد الاحترافي مشمول وتُسلَّم شهادة GBA في النهاية. التكوين يخص الشينيون فقط: بدون قص وبدون صباغة.",
+        "تقترح أكاديمية جلوبال بيوتي بسيدي معروف في الدار البيضاء تكوين شينيون من 10 حصص بثمن 3000 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة. لا يُشترط أي مستوى والعتاد الاحترافي مشمول وتُسلَّم شهادة GBA في النهاية.",
       courseName: "هيرستايل: الشينيون",
       courseDescription:
-        "تكوين الشينيون في 10 حصص: تقنيات الشينيون خطوة بخطوة، مع التطبيق منذ بداية التكوين وشهادة أكاديمية جلوبال بيوتي. بدون قص وبدون صباغة.",
+        "تكوين الشينيون في 10 حصص: تقنيات الشينيون خطوة بخطوة، مع التطبيق منذ بداية التكوين وشهادة أكاديمية جلوبال بيوتي.",
       price: "3000",
       facts: [
         { label: "الثمن", value: "3000 درهم" },
@@ -259,7 +257,6 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { label: "المكان", value: "سيدي معروف، الدار البيضاء" },
         { label: "الشهادة", value: "شهادة أكاديمية جلوبال بيوتي" },
         { label: "المستوى المطلوب", value: "لا شيء، المبتدئات مقبولات" },
-        { label: "النطاق", value: "الشينيون فقط، بدون قص وبدون صباغة" },
       ],
       sections: [
         {
@@ -290,7 +287,6 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
       faq: [
         { q: "كم يكلف تكوين الشينيون بالدار البيضاء؟", a: "3000 درهم لـ 10 حصص." },
         { q: "هل يجب أن أعرف تصفيف الشعر للتسجيل؟", a: "لا، التكوين موجه للمبتدئات ولا يشترط أي مستوى." },
-        { q: "هل يشمل التكوين القص أو الصباغة؟", a: "لا، التكوين يخص الشينيون فقط." },
         { q: "هل توجد شهادة؟", a: "نعم، تُسلَّم شهادة أكاديمية جلوبال بيوتي في نهاية التكوين." },
         { q: "أين تُقام الدروس؟", a: "بسيدي معروف في الدار البيضاء، من الاثنين إلى الجمعة، صباحا أو بعد الظهر." },
       ],

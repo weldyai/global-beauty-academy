@@ -51,7 +51,7 @@ const content = {
       },
       chignons: {
         title: "Formation chignons",
-        text: "10 séances à 3 000 DH, groupes de 6 élèves maximum, certificat Global Beauty Academy, à Sidi Maarouf, Casablanca. Aucun niveau requis. Chignons uniquement : ni coupe ni coloration.",
+        text: "10 séances à 3 000 DH, groupes de 6 élèves maximum, certificat Global Beauty Academy, à Sidi Maarouf, Casablanca. Aucun niveau requis.",
         formation: "la formation chignons (3 000 DH, 10 séances)",
       },
       both: {
@@ -108,7 +108,7 @@ const content = {
       },
       chignons: {
         title: "تكوين الشينيون",
-        text: "10 حصص بثمن 3000 درهم، مجموعات من 6 طالبات كحد أقصى، شهادة أكاديمية جلوبال بيوتي، بسيدي معروف في الدار البيضاء. لا يُشترط أي مستوى. الشينيون فقط: بدون قص وبدون صباغة.",
+        text: "10 حصص بثمن 3000 درهم، مجموعات من 6 طالبات كحد أقصى، شهادة أكاديمية جلوبال بيوتي، بسيدي معروف في الدار البيضاء. لا يُشترط أي مستوى.",
         formation: "تكوين الشينيون (3000 درهم، 10 حصص)",
       },
       both: {
