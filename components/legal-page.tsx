@@ -12,7 +12,7 @@ export function legalMetadata(slug: LegalSlug, lang: LegalLang): Metadata {
     description: doc.description,
     alternates: {
       canonical: legalPath(slug, lang),
-      languages: { "fr-MA": legalPath(slug, "fr"), "ar-MA": legalPath(slug, "ar") },
+      languages: { "fr-MA": legalPath(slug, "fr"), "ar-MA": legalPath(slug, "ar"), "x-default": legalPath(slug, "fr") },
     },
     openGraph: { type: "website", url: `${siteUrl}${legalPath(slug, lang)}`, title: doc.title, description: doc.description, siteName: company.name },
   };

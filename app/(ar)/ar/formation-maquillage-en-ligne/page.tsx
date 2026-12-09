@@ -15,6 +15,7 @@ const siteUrl = "https://www.globalbeautyacademy.ma";
 const pageUrl = `${siteUrl}/ar/formation-maquillage-en-ligne`;
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "تكوين مكياج عن بعد بالمغرب، بشهادة GBA وبالوتيرة التي تناسبك",
   description:
     "تكوين احترافي في المكياج عن بعد، متاح من الدار البيضاء والرباط ومراكش وجميع أنحاء المغرب. دروس فيديو، حصص مباشرة مع أستاذة، وشهادة في النهاية.",

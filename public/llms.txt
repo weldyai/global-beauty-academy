@@ -5,8 +5,16 @@
 ## Pages
 - [Accueil (FR)](https://www.globalbeautyacademy.ma/): présentation de l'académie, formations, sessions, contact WhatsApp
 - [Accueil (AR)](https://www.globalbeautyacademy.ma/ar): نسخة عربية من الصفحة الرئيسية
-- [Formation maquillage en ligne (FR)](https://www.globalbeautyacademy.ma/formation-maquillage-en-ligne): formation maquillage professionnel
-- [Formation maquillage en ligne (AR)](https://www.globalbeautyacademy.ma/ar/formation-maquillage-en-ligne): نسخة عربية
+
+## Guides (contenu éditorial, FR / AR)
+- [Guides du makeup artist](https://www.globalbeautyacademy.ma/guides): index des guides
+- [Comment devenir makeup artist au Maroc](https://www.globalbeautyacademy.ma/guides/devenir-makeup-artist-au-maroc)
+- [Le métier de makeup artist](https://www.globalbeautyacademy.ma/guides/metier-makeup-artist)
+- [Bien choisir sa formation de makeup artist à Casablanca](https://www.globalbeautyacademy.ma/guides/choisir-formation-makeup-artist-casablanca)
+- [Le kit de makeup artist débutante](https://www.globalbeautyacademy.ma/guides/kit-makeup-artist-debutante)
+- [Maquillage de mariée : conseils](https://www.globalbeautyacademy.ma/guides/maquillage-mariee-conseils)
+- Version arabe : même chemin préfixé par /ar (par exemple /ar/guides)
+- Texte intégral des guides : https://www.globalbeautyacademy.ma/llms-full.txt
 
 ## Formations
 - Maquillage professionnel (Makeup Artist) : formation phare, 12 séances, groupes de 6 élèves, session chaque mois du lundi au vendredi, certificat GBA, 4 500 DH

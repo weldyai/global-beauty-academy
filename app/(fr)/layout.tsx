@@ -31,6 +31,7 @@ export const metadata: Metadata = {
     languages: {
       "fr-MA": "/",
       "ar-MA": "/ar",
+      "x-default": "/",
     },
   },
   openGraph: {
@@ -103,6 +104,12 @@ const jsonLd = {
     ],
   },
   hasMap: "https://www.google.com/maps?cid=8559074135449049401",
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "5.0",
+    bestRating: "5",
+    ratingCount: "21",
+  },
   telephone: "+212694863646",
   contactPoint: {
     "@type": "ContactPoint",

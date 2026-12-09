@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { LegalLinks } from "@/components/legal-links";
 
 function InstagramIcon() {
@@ -95,6 +96,11 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
         </div>
       </div>
       <div className="mx-auto mt-10 max-w-6xl space-y-3 text-xs text-muted-foreground/70">
+        <nav aria-label={isAr ? "الأدلة" : "Guides"}>
+          <Link href={isAr ? "/ar/guides" : "/guides"} className="cursor-pointer underline-offset-4 hover:text-primary hover:underline">
+            {isAr ? "أدلة الـ Makeup Artist" : "Guides du makeup artist"}
+          </Link>
+        </nav>
         <LegalLinks lang={lang} className="justify-start" />
         <p>
           © {new Date().getFullYear()} Global Beauty Academy SARL · RC 481441 · IF 47275175 · ICE 002662626000066 · {isAr ? "جميع الحقوق محفوظة" : "Tous droits réservés"}

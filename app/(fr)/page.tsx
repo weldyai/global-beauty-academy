@@ -7,6 +7,7 @@ import { AnimatedShinyText } from "@/components/ui/animated-shiny-text";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { WhySection } from "@/components/why-section";
 import { SessionsSection } from "@/components/sessions-section";
+import { GuidesSection } from "@/components/guides-section";
 import { FaqSection, faqJsonLd } from "@/components/faq-section";
 import { FinalCta } from "@/components/final-cta";
 
@@ -166,6 +167,7 @@ export default function Home() {
         </section>
 
         <WhySection lang="fr" />
+        <GuidesSection lang="fr" />
         <FaqSection lang="fr" />
         <FinalCta lang="fr" />
       </main>

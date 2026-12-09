@@ -15,6 +15,7 @@ const siteUrl = "https://www.globalbeautyacademy.ma";
 const pageUrl = `${siteUrl}/formation-maquillage-en-ligne`;
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Formation Maquillage en Ligne au Maroc : Certificat GBA, à Votre Rythme",
   description:
     "Formation de maquillage professionnel en ligne, accessible depuis Casablanca, Rabat, Marrakech et partout au Maroc. Modules vidéo, sessions live avec formatrice, certificat à la clé.",

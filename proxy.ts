@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const LANG_COOKIE = "gba-lang";
+const CRAWLER_PATTERN = /bot|crawl|spider|slurp|facebookexternalhit|whatsapp|bingpreview|perplexity|claude|chatgpt|oai-searchbot|google/i;
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -22,6 +23,10 @@ export function proxy(request: NextRequest) {
   }
 
   const acceptLanguage = request.headers.get("accept-language") ?? "";
+  const userAgent = request.headers.get("user-agent") ?? "";
+  if (!acceptLanguage || CRAWLER_PATTERN.test(userAgent)) {
+    return NextResponse.next();
+  }
   const preferred = acceptLanguage.split(",")[0]?.trim().toLowerCase() ?? "";
   const wantsArabic = preferred.startsWith("ar");
 
