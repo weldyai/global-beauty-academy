@@ -4,7 +4,7 @@ export type IntentSlug = "formation-maquillage-casablanca" | "formation-chignons
 
 export const intentSlugs: IntentSlug[] = ["formation-maquillage-casablanca", "formation-chignons-casablanca"];
 
-export const intentDates = { modified: "2026-12-09" };
+export const intentDates = { modified: "2026-12-10" };
 
 export function intentPath(slug: IntentSlug, lang: GuideLang): string {
   return lang === "ar" ? `/ar/${slug}` : `/${slug}`;
@@ -79,6 +79,24 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
           ],
         },
         {
+          h: "Pourquoi se former chez Global Beauty Academy",
+          p: [
+            "Global Beauty Academy forme des makeup artists à Casablanca depuis 2020. L'académie est installée à Sidi Maarouf et limite chaque groupe à 6 élèves, pour que chaque élève soit vue et corrigée pendant la pratique. Sur Google, l'académie est notée 5,0 sur 5 d'après 21 avis.",
+          ],
+        },
+        {
+          h: "Comment choisir une école de maquillage à Casablanca",
+          p: [
+            "Avant de choisir, vérifiez le nombre d'élèves par groupe, la pratique sur modèles, le matériel inclus et le certificat remis. Chez GBA : 6 élèves maximum, pratique sur modèles dès la formation, matériel professionnel inclus et certificat GBA.",
+          ],
+        },
+        {
+          h: "Maquillage seul ou avec les chignons",
+          p: [
+            "La formation maquillage dure 12 séances et coûte 4 500 DH. Les chignons sont proposés en option, dans une formation distincte de 10 séances à 3 000 DH.",
+          ],
+        },
+        {
           h: "Comment s'inscrire",
           p: [
             "Écrivez-nous sur WhatsApp : nous répondons directement, sans engagement. L'inscription se fait par échange avec l'académie ; aucun paiement n'est collecté sur ce site.",
@@ -91,6 +109,12 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "Y a-t-il un certificat ?", a: "Oui, un certificat Global Beauty Academy est remis à la fin de la formation." },
         { q: "Qui fournit les modèles ?", a: "Les modèles sont à la charge des élèves, qui peuvent les amener à chaque séance." },
         { q: "Où ont lieu les cours ?", a: "À Sidi Maarouf, Casablanca, du lundi au vendredi, en session du matin ou de l'après-midi." },
+        { q: "Le matériel est-il fourni ?", a: "Oui, le matériel professionnel est inclus." },
+        { q: "Combien d'élèves y a-t-il par groupe ?", a: "6 élèves maximum." },
+        { q: "Quand commence la prochaine session ?", a: "Une nouvelle session démarre chaque mois. Écrivez-nous sur WhatsApp pour connaître la date et les places disponibles." },
+        { q: "Comment réserver ma place ?", a: "Par WhatsApp : l'inscription se fait par échange avec l'académie et aucun paiement n'est collecté sur ce site." },
+        { q: "Peut-on aussi apprendre les chignons ?", a: "Oui, une formation chignons distincte de 10 séances à 3 000 DH est proposée." },
+        { q: "Depuis quand l'académie forme-t-elle des élèves ?", a: "Depuis 2020, à Casablanca." },
       ],
       guides: ["devenir-makeup-artist-au-maroc", "choisir-formation-makeup-artist-casablanca", "kit-makeup-artist-debutante"],
       cta: "Réserver ma place sur WhatsApp",
@@ -100,7 +124,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         faqLabel: "Questions fréquentes",
         guidesLabel: "Guides pour aller plus loin",
         otherLabel: "Voir aussi : formation chignons à Casablanca",
-        updated: "Mis à jour le 9 décembre 2026",
+        updated: "Mis à jour le 10 décembre 2026",
       },
     },
     ar: {
@@ -147,6 +171,24 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
           ],
         },
         {
+          h: "لماذا أكاديمية جلوبال بيوتي",
+          p: [
+            "تكوّن أكاديمية جلوبال بيوتي مكياجيات محترفات بالدار البيضاء منذ سنة 2020. توجد الأكاديمية بسيدي معروف وتحدد كل مجموعة في 6 طالبات كحد أقصى، ليتم تتبع كل طالبة وتصحيحها أثناء التطبيق. وعلى غوغل، تحمل الأكاديمية تقييم 5,0 من 5 حسب 21 تقييما.",
+          ],
+        },
+        {
+          h: "كيف تختارين مدرسة المكياج بالدار البيضاء",
+          p: [
+            "قبل الاختيار، تحققي من عدد الطالبات في المجموعة، ومن التطبيق على موديلات، ومن العتاد المشمول، ومن الشهادة المسلَّمة. في أكاديمية جلوبال بيوتي: 6 طالبات كحد أقصى، تطبيق على موديلات منذ بداية التكوين، عتاد احترافي مشمول وشهادة GBA.",
+          ],
+        },
+        {
+          h: "المكياج وحده أو مع الشينيون",
+          p: [
+            "يمتد تكوين المكياج على 12 حصة بثمن 4500 درهم. أما الشينيون فيُقترح كخيار إضافي في تكوين مستقل من 10 حصص بثمن 3000 درهم.",
+          ],
+        },
+        {
           h: "كيف تسجلين",
           p: [
             "راسلينا على واتساب: نجيب مباشرة وبدون التزام. يتم التسجيل بالتواصل مع الأكاديمية، ولا يتم أي أداء عبر هذا الموقع.",
@@ -159,6 +201,12 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "هل توجد شهادة؟", a: "نعم، تُسلَّم شهادة أكاديمية جلوبال بيوتي في نهاية التكوين." },
         { q: "من يوفر الموديلات؟", a: "الموديلات على عاتق الطالبات اللواتي يمكنهن إحضارها في كل حصة." },
         { q: "أين تُقام الدروس؟", a: "بسيدي معروف في الدار البيضاء، من الاثنين إلى الجمعة، صباحا أو بعد الظهر." },
+        { q: "هل العتاد مشمول؟", a: "نعم، العتاد الاحترافي مشمول." },
+        { q: "كم عدد الطالبات في المجموعة؟", a: "6 طالبات كحد أقصى." },
+        { q: "متى تنطلق الدورة المقبلة؟", a: "تنطلق دورة جديدة كل شهر. راسلينا على واتساب لمعرفة التاريخ والأماكن المتاحة." },
+        { q: "كيف أحجز مكاني؟", a: "عبر واتساب: يتم التسجيل بالتواصل مع الأكاديمية ولا يتم أي أداء عبر هذا الموقع." },
+        { q: "هل يمكنني تعلم الشينيون أيضا؟", a: "نعم، يوجد تكوين شينيون مستقل من 10 حصص بثمن 3000 درهم." },
+        { q: "منذ متى تكوّن الأكاديمية؟", a: "منذ سنة 2020 بالدار البيضاء." },
       ],
       guides: ["devenir-makeup-artist-au-maroc", "choisir-formation-makeup-artist-casablanca", "kit-makeup-artist-debutante"],
       cta: "احجزي مكانك على واتساب",
@@ -168,7 +216,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         faqLabel: "الأسئلة الشائعة",
         guidesLabel: "أدلة للتعمق أكثر",
         otherLabel: "اطلعي أيضا على: تكوين الشينيون بالدار البيضاء",
-        updated: "آخر تحديث: 9 دجنبر 2026",
+        updated: "آخر تحديث: 10 دجنبر 2026",
       },
     },
   },
@@ -215,6 +263,24 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
           ],
         },
         {
+          h: "Pourquoi se former chez Global Beauty Academy",
+          p: [
+            "Global Beauty Academy forme à Casablanca depuis 2020. L'académie est installée à Sidi Maarouf et limite chaque groupe à 6 élèves, pour que chaque élève soit vue et corrigée pendant la pratique. Sur Google, l'académie est notée 5,0 sur 5 d'après 21 avis.",
+          ],
+        },
+        {
+          h: "Comment choisir une formation chignons",
+          p: [
+            "Avant de choisir, vérifiez le nombre d'élèves par groupe, la pratique sur modèles, le matériel inclus et le certificat remis. Chez GBA : 6 élèves maximum, pratique sur modèles dès la formation, matériel professionnel inclus et certificat GBA.",
+          ],
+        },
+        {
+          h: "Chignons et maquillage",
+          p: [
+            "La formation chignons dure 10 séances et coûte 3 000 DH. Le maquillage fait l'objet d'une formation distincte de 12 séances à 4 500 DH.",
+          ],
+        },
+        {
           h: "Comment s'inscrire",
           p: [
             "Écrivez-nous sur WhatsApp : nous répondons directement, sans engagement. Aucun paiement n'est collecté sur ce site.",
@@ -226,6 +292,11 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "Faut-il savoir coiffer pour s'inscrire ?", a: "Non, la formation s'adresse aux débutantes : aucun niveau n'est requis." },
         { q: "Y a-t-il un certificat ?", a: "Oui, un certificat Global Beauty Academy est remis à la fin de la formation." },
         { q: "Où ont lieu les cours ?", a: "À Sidi Maarouf, Casablanca, du lundi au vendredi, en session du matin ou de l'après-midi." },
+        { q: "Le matériel est-il fourni ?", a: "Oui, le matériel professionnel est inclus." },
+        { q: "Combien d'élèves y a-t-il par groupe ?", a: "6 élèves maximum." },
+        { q: "Comment réserver ma place ?", a: "Par WhatsApp : l'inscription se fait par échange avec l'académie et aucun paiement n'est collecté sur ce site." },
+        { q: "Peut-on aussi apprendre le maquillage ?", a: "Oui, une formation maquillage distincte de 12 séances à 4 500 DH est proposée." },
+        { q: "Depuis quand l'académie forme-t-elle des élèves ?", a: "Depuis 2020, à Casablanca." },
       ],
       guides: ["devenir-specialiste-chignons", "chignon-mariee-et-invitee-conseils"],
       cta: "Réserver ma place sur WhatsApp",
@@ -235,7 +306,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         faqLabel: "Questions fréquentes",
         guidesLabel: "Guides pour aller plus loin",
         otherLabel: "Voir aussi : formation maquillage à Casablanca",
-        updated: "Mis à jour le 9 décembre 2026",
+        updated: "Mis à jour le 10 décembre 2026",
       },
     },
     ar: {
@@ -280,6 +351,24 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
           ],
         },
         {
+          h: "لماذا أكاديمية جلوبال بيوتي",
+          p: [
+            "تكوّن أكاديمية جلوبال بيوتي بالدار البيضاء منذ سنة 2020. توجد الأكاديمية بسيدي معروف وتحدد كل مجموعة في 6 طالبات كحد أقصى، ليتم تتبع كل طالبة وتصحيحها أثناء التطبيق. وعلى غوغل، تحمل الأكاديمية تقييم 5,0 من 5 حسب 21 تقييما.",
+          ],
+        },
+        {
+          h: "كيف تختارين تكوين الشينيون",
+          p: [
+            "قبل الاختيار، تحققي من عدد الطالبات في المجموعة، ومن التطبيق على موديلات، ومن العتاد المشمول، ومن الشهادة المسلَّمة. في أكاديمية جلوبال بيوتي: 6 طالبات كحد أقصى، تطبيق على موديلات منذ بداية التكوين، عتاد احترافي مشمول وشهادة GBA.",
+          ],
+        },
+        {
+          h: "الشينيون والمكياج",
+          p: [
+            "يمتد تكوين الشينيون على 10 حصص بثمن 3000 درهم. أما المكياج فهو تكوين مستقل من 12 حصة بثمن 4500 درهم.",
+          ],
+        },
+        {
           h: "كيف تسجلين",
           p: ["راسلينا على واتساب: نجيب مباشرة وبدون التزام. لا يتم أي أداء عبر هذا الموقع."],
         },
@@ -289,6 +378,11 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "هل يجب أن أعرف تصفيف الشعر للتسجيل؟", a: "لا، التكوين موجه للمبتدئات ولا يشترط أي مستوى." },
         { q: "هل توجد شهادة؟", a: "نعم، تُسلَّم شهادة أكاديمية جلوبال بيوتي في نهاية التكوين." },
         { q: "أين تُقام الدروس؟", a: "بسيدي معروف في الدار البيضاء، من الاثنين إلى الجمعة، صباحا أو بعد الظهر." },
+        { q: "هل العتاد مشمول؟", a: "نعم، العتاد الاحترافي مشمول." },
+        { q: "كم عدد الطالبات في المجموعة؟", a: "6 طالبات كحد أقصى." },
+        { q: "كيف أحجز مكاني؟", a: "عبر واتساب: يتم التسجيل بالتواصل مع الأكاديمية ولا يتم أي أداء عبر هذا الموقع." },
+        { q: "هل يمكنني تعلم المكياج أيضا؟", a: "نعم، يوجد تكوين مكياج مستقل من 12 حصة بثمن 4500 درهم." },
+        { q: "منذ متى تكوّن الأكاديمية؟", a: "منذ سنة 2020 بالدار البيضاء." },
       ],
       guides: ["devenir-specialiste-chignons", "chignon-mariee-et-invitee-conseils"],
       cta: "احجزي مكانك على واتساب",
@@ -298,7 +392,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         faqLabel: "الأسئلة الشائعة",
         guidesLabel: "أدلة للتعمق أكثر",
         otherLabel: "اطلعي أيضا على: تكوين المكياج بالدار البيضاء",
-        updated: "آخر تحديث: 9 دجنبر 2026",
+        updated: "آخر تحديث: 10 دجنبر 2026",
       },
     },
   },
