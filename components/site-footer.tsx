@@ -96,7 +96,13 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
         </div>
       </div>
       <div className="mx-auto mt-10 max-w-6xl space-y-3 text-xs text-muted-foreground/70">
-        <nav aria-label={isAr ? "الأدلة" : "Guides"}>
+        <nav aria-label={isAr ? "التكوينات والأدلة" : "Formations et guides"} className="flex flex-wrap gap-x-4 gap-y-1">
+          <Link href={isAr ? "/ar/formation-maquillage-casablanca" : "/formation-maquillage-casablanca"} className="cursor-pointer underline-offset-4 hover:text-primary hover:underline">
+            {isAr ? "تكوين المكياج بالدار البيضاء" : "Formation maquillage Casablanca"}
+          </Link>
+          <Link href={isAr ? "/ar/formation-chignons-casablanca" : "/formation-chignons-casablanca"} className="cursor-pointer underline-offset-4 hover:text-primary hover:underline">
+            {isAr ? "تكوين الشينيون بالدار البيضاء" : "Formation chignons Casablanca"}
+          </Link>
           <Link href={isAr ? "/ar/guides" : "/guides"} className="cursor-pointer underline-offset-4 hover:text-primary hover:underline">
             {isAr ? "أدلة الـ Makeup Artist" : "Guides du makeup artist"}
           </Link>

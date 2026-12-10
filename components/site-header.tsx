@@ -6,14 +6,18 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 const nav = [
-  { href: "#formations", fr: "Formations", ar: "التكوينات" },
+  { href: "/formation-maquillage-casablanca", fr: "Maquillage", ar: "المكياج" },
   { href: "#sessions", fr: "Tarifs", ar: "الأسعار" },
-  { href: "#pourquoi", fr: "Pourquoi GBA", ar: "لماذا GBA" },
-  { href: "#temoignages", fr: "Avis Google", ar: "تقييمات غوغل" },
+  { href: "/formation-chignons-casablanca", fr: "Chignons", ar: "الشينيون" },
+  { href: "/guides", fr: "Guides", ar: "الأدلة" },
   { href: "#faq", fr: "FAQ", ar: "الأسئلة الشائعة" },
   { href: "#contact", fr: "Contact", ar: "اتصلي بنا" },
 ];
 
+function navHref(href: string, isAr: boolean): string {
+  if (href.startsWith("/")) return isAr ? `/ar${href}` : href;
+  return isAr ? `/ar${href}` : `/${href}`;
+}
 
 function LanguageSwitch({ lang }: { lang: "fr" | "ar" }) {
   const isAr = lang === "ar";
@@ -87,7 +91,7 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           {nav.map((item) => (
             <a
               key={item.href}
-              href={isAr ? `/ar${item.href}` : `/${item.href}`}
+              href={navHref(item.href, isAr)}
               className="cursor-pointer text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
             >
               {isAr ? item.ar : item.fr}
@@ -127,7 +131,7 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           {nav.map((item) => (
             <a
               key={item.href}
-              href={isAr ? `/ar${item.href}` : `/${item.href}`}
+              href={navHref(item.href, isAr)}
               onClick={() => setOpen(false)}
               className="cursor-pointer rounded-xl px-3 py-2.5 text-sm font-medium text-foreground/80 transition-colors hover:bg-primary/10 hover:text-primary"
             >

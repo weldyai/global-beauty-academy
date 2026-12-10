@@ -55,6 +55,15 @@ export const metadata: Metadata = {
   },
 };
 
+const webSiteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Global Beauty Academy",
+  alternateName: ["GBA", "أكاديمية جلوبال بيوتي"],
+  url: siteUrl,
+  inLanguage: ["fr-MA", "ar-MA"],
+};
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
@@ -97,7 +106,7 @@ const jsonLd = {
       {
         "@type": "Course",
         name: "الهيرستايل: الشينيون",
-        description: "تكوين الشينيون، 10 حصص، الشينيون غير (بلا قص وبلا صباغة).",
+        description: "تكوين الشينيون، 10 حصص.",
         offers: {
           "@type": "Offer",
           price: "3000",
@@ -141,6 +150,10 @@ export default function ArLayout({ children }: { children: React.ReactNode }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteLd) }}
         />
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground">

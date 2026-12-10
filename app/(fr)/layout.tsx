@@ -60,6 +60,15 @@ export const metadata: Metadata = {
   },
 };
 
+const webSiteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Global Beauty Academy",
+  alternateName: ["GBA", "أكاديمية جلوبال بيوتي"],
+  url: siteUrl,
+  inLanguage: ["fr-MA", "ar-MA"],
+};
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
@@ -103,7 +112,7 @@ const jsonLd = {
       {
         "@type": "Course",
         name: "Hairstyle : chignons",
-        description: "Formation chignons, 10 séances, chignons uniquement (ni coupe ni coloration).",
+        description: "Formation chignons, 10 séances.",
         offers: {
           "@type": "Offer",
           price: "3000",
@@ -147,6 +156,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteLd) }}
         />
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground">
