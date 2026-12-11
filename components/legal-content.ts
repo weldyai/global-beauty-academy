@@ -39,6 +39,7 @@ export const company = {
 };
 
 const updated = { fr: "Dernière mise à jour : 8 décembre 2026", ar: "آخر تحديث: 8 دجنبر 2026" };
+const updatedPrivacy = { fr: "Dernière mise à jour : 11 décembre 2026", ar: "آخر تحديث: 11 دجنبر 2026" };
 
 export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
   "mentions-legales": {
@@ -46,7 +47,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
       title: "Mentions légales",
       description:
         "Identité de l'éditeur du site Global Beauty Academy : société, siège à Sidi Maarouf (Casablanca), ICE, contact et hébergeur.",
-      updated: updated.fr,
+      updated: updatedPrivacy.fr,
       sections: [
         {
           h: "Éditeur du site",
@@ -84,7 +85,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
     ar: {
       title: "الإشعارات القانونية",
       description: "هوية الجهة الناشرة لموقع أكاديمية جلوبال بيوتي: الشركة، المقر بسيدي معروف (الدار البيضاء)، ICE، التواصل والاستضافة.",
-      updated: updated.ar,
+      updated: updatedPrivacy.ar,
       sections: [
         {
           h: "الجهة الناشرة",
@@ -271,7 +272,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
     fr: {
       title: "Politique de confidentialité",
       description:
-        "Comment Global Beauty Academy traite vos données personnelles (WhatsApp, cookies, Meta Pixel), conformément à la loi marocaine 09-08.",
+        "Comment Global Beauty Academy traite vos données personnelles (WhatsApp, cookies, Meta Pixel, TikTok Pixel), conformément à la loi marocaine 09-08.",
       updated: updated.fr,
       sections: [
         {
@@ -284,7 +285,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
           h: "Données collectées",
           p: [
             "Le site ne comporte aucun formulaire ni compte utilisateur. Les seules données que nous recevons sont celles que vous nous envoyez volontairement par WhatsApp (nom, numéro de téléphone, contenu de vos messages).",
-            "Le site mémorise votre langue (cookie « gba-lang », 12 mois) pour vous afficher la bonne version.",
+            "Le site mémorise votre langue (cookie « gba-lang », 12 mois) pour vous afficher la bonne version, et votre choix sur les cookies publicitaires (stockage local « gba-consent »).",
           ],
         },
         {
@@ -294,9 +295,10 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
           ],
         },
         {
-          h: "Mesure publicitaire (Meta Pixel)",
+          h: "Mesure publicitaire (Meta Pixel, TikTok Pixel, Google Tag Manager)",
           p: [
-            "La page d'inscription utilise le Meta Pixel (Meta Platforms) pour mesurer l'efficacité de nos annonces Facebook et Instagram (visites de page, clics sur le bouton WhatsApp). Meta peut déposer des cookies et traiter des données de navigation selon sa propre politique. Vous pouvez refuser ces cookies depuis les réglages de votre navigateur ou de votre compte Meta.",
+            "Le site utilise Google Tag Manager pour charger le Meta Pixel (Meta Platforms) et le TikTok Pixel (TikTok) afin de mesurer l'efficacité de nos annonces Facebook, Instagram et TikTok (visites de page, clics sur le bouton WhatsApp). Ces outils ne sont activés qu'après votre accord : à votre première visite, un bandeau vous permet d'accepter ou de refuser ces cookies publicitaires. En cas de refus, aucun pixel publicitaire n'est chargé.",
+            "Si vous acceptez, Meta et TikTok peuvent déposer des cookies et traiter des données de navigation selon leur propre politique. Pour modifier votre choix, effacez les données du site dans les réglages de votre navigateur : le bandeau s'affichera de nouveau. Vous pouvez aussi gérer ces cookies depuis votre compte Meta ou TikTok.",
           ],
         },
         {
@@ -313,7 +315,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
     },
     ar: {
       title: "سياسة الخصوصية",
-      description: "كيف تعالج أكاديمية جلوبال بيوتي معطياتك الشخصية (واتساب، الكوكيز، Meta Pixel) وفق القانون المغربي 09-08.",
+      description: "كيف تعالج أكاديمية جلوبال بيوتي معطياتك الشخصية (واتساب، الكوكيز، Meta Pixel، TikTok Pixel) وفق القانون المغربي 09-08.",
       updated: updated.ar,
       sections: [
         {
@@ -326,7 +328,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
           h: "المعطيات التي نجمعها",
           p: [
             "الموقع لا يتضمن أي استمارة ولا حسابات مستخدمين. المعطيات الوحيدة التي نتوصل بها هي التي ترسلينها لنا طوعا عبر واتساب (الاسم، رقم الهاتف، محتوى الرسائل).",
-            "يحفظ الموقع لغتك (كوكي « gba-lang »، لمدة 12 شهرا) لعرض النسخة المناسبة.",
+            "يحفظ الموقع لغتك (كوكي « gba-lang »، لمدة 12 شهرا) لعرض النسخة المناسبة، وكذلك اختيارك بخصوص الكوكيز الإشهارية (تخزين محلي « gba-consent »).",
           ],
         },
         {
@@ -336,7 +338,8 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "القياس الإشهاري (Meta Pixel)",
           p: [
-            "تستعمل صفحة التسجيل Meta Pixel (شركة Meta Platforms) لقياس فعالية إعلاناتنا على فيسبوك وإنستغرام (زيارات الصفحة، النقر على زر واتساب). قد تضع Meta كوكيز وتعالج معطيات التصفح وفق سياستها الخاصة. يمكنك رفض هذه الكوكيز من إعدادات متصفحك أو حسابك في Meta.",
+            "يستعمل الموقع Google Tag Manager لتحميل Meta Pixel (شركة Meta Platforms) وTikTok Pixel (شركة TikTok) بهدف قياس فعالية إعلاناتنا على فيسبوك وإنستغرام وتيك توك (زيارات الصفحة، النقر على زر واتساب). لا تُفعَّل هذه الأدوات إلا بعد موافقتك: عند أول زيارة يتيح لك شريط الكوكيز قبول هذه الكوكيز الإشهارية أو رفضها. في حالة الرفض لا يتم تحميل أي بيكسل إشهاري.",
+            "إذا قبلتِ، قد تضع Meta وTikTok كوكيز وتعالجان معطيات التصفح وفق سياستهما الخاصة. لتغيير اختيارك، امسحي بيانات الموقع من إعدادات متصفحك وسيظهر الشريط من جديد. يمكنك أيضا إدارة هذه الكوكيز من حسابك في Meta أو TikTok.",
           ],
         },
         {
