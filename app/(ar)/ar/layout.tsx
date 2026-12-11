@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Almarai } from "next/font/google";
 import "../../globals.css";
 import { ScrollProgress } from "@/components/scroll-progress";
+import { ConsentGtm } from "@/components/consent-gtm";
 import { FloatingSeatsBar } from "@/components/floating-seats-bar";
 
 const almaraiHeading = Almarai({
@@ -157,6 +158,7 @@ export default function ArLayout({ children }: { children: React.ReactNode }) {
         />
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground">
+        <ConsentGtm lang="ar" />
         <ScrollProgress />
         <FloatingSeatsBar lang="ar" />
         {children}

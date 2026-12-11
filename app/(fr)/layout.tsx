@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Red_Hat_Display } from "next/font/google";
 import "../globals.css";
 import { ScrollProgress } from "@/components/scroll-progress";
+import { ConsentGtm } from "@/components/consent-gtm";
 import { FloatingSeatsBar } from "@/components/floating-seats-bar";
 
 const redHatHeading = Red_Hat_Display({
@@ -163,6 +164,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground">
+        <ConsentGtm lang="fr" />
         <ScrollProgress />
         <FloatingSeatsBar lang="fr" />
         {children}
