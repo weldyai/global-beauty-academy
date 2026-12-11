@@ -124,7 +124,7 @@ export default function FormationEnLigneAr() {
             </p>
           </BlurFade>
           <BlurFade delay={0.3}>
-            <a href="https://wa.me/212694863646" className="mt-10 inline-block">
+            <a href="https://wa.me/212708276986" className="mt-10 inline-block">
               <ShimmerButton
                 background="linear-gradient(135deg, #d4af37 0%, #ca8a04 100%)"
                 className="px-8 py-4 text-base font-semibold text-[#141138]"

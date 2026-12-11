@@ -35,7 +35,7 @@ export const company = {
   idFiscal: "47275175",
   patente: "36104090",
   phone: "+212 6 94 86 36 46",
-  whatsapp: "https://wa.me/212694863646",
+  whatsapp: "https://wa.me/212708276986",
 };
 
 const updated = { fr: "Dernière mise à jour : 8 décembre 2026", ar: "آخر تحديث: 8 دجنبر 2026" };

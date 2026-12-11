@@ -106,7 +106,7 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
         </nav>
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <a
-            href="https://wa.me/212694863646"
+            href="https://wa.me/212708276986"
             className="hidden cursor-pointer rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-accent sm:inline-block"
           >
             {isAr ? "احجزي مكانك" : "Réserver ma place"}
@@ -145,7 +145,7 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
             </span>
           </span>
           <a
-            href="https://wa.me/212694863646"
+            href="https://wa.me/212708276986"
             className="mt-2 cursor-pointer rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground transition-colors hover:bg-accent"
           >
             {isAr ? "احجزي مكانك" : "Réserver ma place"}

@@ -60,7 +60,7 @@ export default function Home() {
           </BlurFade>
           <BlurFade delay={0.4}>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
-              <a href="https://wa.me/212694863646">
+              <a href="https://wa.me/212708276986">
                 <ShimmerButton
                   background="linear-gradient(135deg, #d4af37 0%, #ca8a04 100%)"
                   className="px-8 py-4 text-base font-semibold text-[#141138]"

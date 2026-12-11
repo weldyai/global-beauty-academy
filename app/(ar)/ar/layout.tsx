@@ -123,10 +123,10 @@ const jsonLd = {
     bestRating: "5",
     ratingCount: "21",
   },
-  telephone: "+212694863646",
+  telephone: "+212708276986",
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+212694863646",
+    telephone: "+212708276986",
     contactType: "customer service",
     areaServed: "MA",
     availableLanguage: ["French", "Arabic"],

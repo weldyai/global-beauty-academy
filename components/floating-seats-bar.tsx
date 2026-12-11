@@ -60,7 +60,7 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
       <AnimatePresence>
         {!hidden && (
           <motion.a
-            href="https://wa.me/212694863646"
+            href="https://wa.me/212708276986"
             initial={{ opacity: 0, x: isAr ? -12 : 12 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: isAr ? -12 : 12, pointerEvents: "none" }}
@@ -87,7 +87,7 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
       </AnimatePresence>
 
       <a
-        href="https://wa.me/212694863646"
+        href="https://wa.me/212708276986"
         aria-label="WhatsApp"
         className="wa-float fixed z-50 flex size-14 items-center justify-center rounded-full text-white transition-transform hover:scale-110"
         style={{
