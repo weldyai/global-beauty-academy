@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CookieSettingsLink } from "@/components/cookie-settings-link";
 import { legalLabels, legalPath, legalSlugs, type LegalLang } from "@/components/legal-content";
 
 export function LegalLinks({ lang = "fr", className = "" }: { lang?: LegalLang; className?: string }) {
@@ -12,6 +13,7 @@ export function LegalLinks({ lang = "fr", className = "" }: { lang?: LegalLang; 
           {legalLabels[slug][lang]}
         </Link>
       ))}
+      <CookieSettingsLink lang={lang} />
     </nav>
   );
 }

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Script from "next/script";
+import { OPEN_CONSENT_EVENT } from "@/components/cookie-settings-link";
 
 const GTM_ID = "GTM-5LSGQPSB";
 const STORAGE_KEY = "gba-consent";
@@ -41,6 +42,12 @@ export function ConsentGtm({ lang = "fr" }: { lang?: Lang }) {
     } catch {
       setVisible(true);
     }
+  }, []);
+
+  useEffect(() => {
+    const open = () => setVisible(true);
+    window.addEventListener(OPEN_CONSENT_EVENT, open);
+    return () => window.removeEventListener(OPEN_CONSENT_EVENT, open);
   }, []);
 
   function choose(value: "granted" | "denied") {

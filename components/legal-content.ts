@@ -298,7 +298,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
           h: "Mesure publicitaire (Meta Pixel, TikTok Pixel, Google Tag Manager)",
           p: [
             "Le site utilise Google Tag Manager pour charger le Meta Pixel (Meta Platforms) et le TikTok Pixel (TikTok) afin de mesurer l'efficacité de nos annonces Facebook, Instagram et TikTok (visites de page, clics sur le bouton WhatsApp). Ces outils ne sont activés qu'après votre accord : à votre première visite, un bandeau vous permet d'accepter ou de refuser ces cookies publicitaires. En cas de refus, aucun pixel publicitaire n'est chargé.",
-            "Si vous acceptez, Meta et TikTok peuvent déposer des cookies et traiter des données de navigation selon leur propre politique. Pour modifier votre choix, effacez les données du site dans les réglages de votre navigateur : le bandeau s'affichera de nouveau. Vous pouvez aussi gérer ces cookies depuis votre compte Meta ou TikTok.",
+            "Si vous acceptez, Meta et TikTok peuvent déposer des cookies et traiter des données de navigation selon leur propre politique. Pour modifier votre choix à tout moment, cliquez sur « Gérer mes cookies » en bas de page : le bandeau s'affichera de nouveau. Vous pouvez aussi gérer ces cookies depuis votre compte Meta ou TikTok.",
           ],
         },
         {
@@ -339,7 +339,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
           h: "القياس الإشهاري (Meta Pixel)",
           p: [
             "يستعمل الموقع Google Tag Manager لتحميل Meta Pixel (شركة Meta Platforms) وTikTok Pixel (شركة TikTok) بهدف قياس فعالية إعلاناتنا على فيسبوك وإنستغرام وتيك توك (زيارات الصفحة، النقر على زر واتساب). لا تُفعَّل هذه الأدوات إلا بعد موافقتك: عند أول زيارة يتيح لك شريط الكوكيز قبول هذه الكوكيز الإشهارية أو رفضها. في حالة الرفض لا يتم تحميل أي بيكسل إشهاري.",
-            "إذا قبلتِ، قد تضع Meta وTikTok كوكيز وتعالجان معطيات التصفح وفق سياستهما الخاصة. لتغيير اختيارك، امسحي بيانات الموقع من إعدادات متصفحك وسيظهر الشريط من جديد. يمكنك أيضا إدارة هذه الكوكيز من حسابك في Meta أو TikTok.",
+            "إذا قبلتِ، قد تضع Meta وTikTok كوكيز وتعالجان معطيات التصفح وفق سياستهما الخاصة. لتغيير اختيارك في أي وقت، اضغطي على « إدارة الكوكيز » أسفل الصفحة وسيظهر الشريط من جديد. يمكنك أيضا إدارة هذه الكوكيز من حسابك في Meta أو TikTok.",
           ],
         },
         {
