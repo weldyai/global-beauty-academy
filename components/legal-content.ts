@@ -34,7 +34,7 @@ export const company = {
   rc: "481441",
   idFiscal: "47275175",
   patente: "36104090",
-  phone: "+212 6 94 86 36 46",
+  phone: "+212 7 08 27 69 86",
   whatsapp: "https://wa.me/212708276986",
 };
 

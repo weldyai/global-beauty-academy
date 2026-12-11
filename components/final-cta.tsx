@@ -1,3 +1,4 @@
+import { whatsappHref } from "@/lib/whatsapp";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
 import { BlurFade } from "@/components/ui/blur-fade";
 
@@ -23,7 +24,7 @@ export function FinalCta({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           {t.title}
         </h2>
         <p className="mx-auto mt-4 max-w-md text-muted-foreground">{t.subtitle}</p>
-        <a href="https://wa.me/212708276986" className="mt-8 inline-block">
+        <a href={whatsappHref(lang, "FINAL")} className="mt-8 inline-block">
           <ShimmerButton
             background="linear-gradient(135deg, #d4af37 0%, #ca8a04 100%)"
             className="px-8 py-4 text-base font-semibold text-[#141138]"

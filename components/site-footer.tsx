@@ -1,3 +1,4 @@
+import { whatsappHref } from "@/lib/whatsapp";
 import Link from "next/link";
 import { LegalLinks } from "@/components/legal-links";
 
@@ -61,7 +62,7 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           <p className="mb-2 font-semibold text-foreground">
             {isAr ? "تواصلي معنا" : "Contact"}
           </p>
-          <a href="https://wa.me/212708276986" className="cursor-pointer hover:text-primary">
+          <a href={whatsappHref(isAr ? "ar" : "fr", "FOOTER")} className="cursor-pointer hover:text-primary">
             WhatsApp
           </a>
           <div className="mt-4 flex items-center gap-3">
