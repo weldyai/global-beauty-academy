@@ -41,7 +41,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         "Formation Makeup Artist à Sidi Maarouf, Casablanca : 12 séances, groupes de 6 élèves, 4 500 DH, certificat GBA. Aucun niveau requis, nouvelle session chaque mois.",
       h1: "Formation de maquillage professionnel à Casablanca",
       answer:
-        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation Makeup Artist de 12 séances à 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel professionnel est inclus et un certificat GBA est remis à la fin. Une nouvelle session démarre chaque mois.",
+        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation Makeup Artist de 12 séances à 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel et les produits sont disponibles à l'académie et un certificat GBA est remis à la fin. Une nouvelle session démarre chaque mois.",
       courseName: "Maquillage professionnel (Makeup Artist)",
       courseDescription:
         "Formation Makeup Artist en 12 séances : du teint au maquillage de mariée, de soirée et éditorial, avec pratique dès la formation et certificat Global Beauty Academy.",
@@ -87,7 +87,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         {
           h: "Comment choisir une école de maquillage à Casablanca",
           p: [
-            "Avant de choisir, vérifiez le nombre d'élèves par groupe, la pratique sur modèles, le matériel inclus et le certificat remis. Chez GBA : 6 élèves maximum, pratique sur modèles dès la formation, matériel professionnel inclus et certificat GBA.",
+            "Avant de choisir, vérifiez le nombre d'élèves par groupe, la pratique sur modèles, le matériel disponible et le certificat remis. Chez GBA : 6 élèves maximum, pratique sur modèles dès la formation, matériel et produits disponibles à l'académie et certificat GBA.",
           ],
         },
         {
@@ -109,7 +109,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "Y a-t-il un certificat ?", a: "Oui, un certificat Global Beauty Academy est remis à la fin de la formation." },
         { q: "Qui fournit les modèles ?", a: "Les modèles sont à la charge des élèves, qui peuvent les amener à chaque séance." },
         { q: "Où ont lieu les cours ?", a: "À Sidi Maarouf, Casablanca, du lundi au vendredi, en session du matin ou de l'après-midi." },
-        { q: "Le matériel est-il fourni ?", a: "Oui, le matériel professionnel est inclus." },
+        { q: "Le matériel est-il disponible à l'académie ?", a: "Oui, le matériel et les produits sont disponibles à l'académie." },
         { q: "Combien d'élèves y a-t-il par groupe ?", a: "6 élèves maximum." },
         { q: "Quand commence la prochaine session ?", a: "Une nouvelle session démarre chaque mois. Écrivez-nous sur WhatsApp pour connaître la date et les places disponibles." },
         { q: "Comment réserver ma place ?", a: "Par WhatsApp : l'inscription se fait par échange avec l'académie et aucun paiement n'est collecté sur ce site." },
@@ -133,7 +133,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         "تكوين Makeup Artist بسيدي معروف، الدار البيضاء: 12 حصة، مجموعات من 6 طالبات، 4500 درهم، شهادة GBA. دون مستوى مسبق ودورة جديدة كل شهر.",
       h1: "تكوين المكياج الاحترافي بالدار البيضاء",
       answer:
-        "تقترح أكاديمية جلوبال بيوتي بسيدي معروف في الدار البيضاء تكوين Makeup Artist من 12 حصة بثمن 4500 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة. لا يُشترط أي مستوى والعتاد الاحترافي مشمول وتُسلَّم شهادة GBA في النهاية. وتنطلق دورة جديدة كل شهر.",
+        "تقترح أكاديمية جلوبال بيوتي بسيدي معروف في الدار البيضاء تكوين Makeup Artist من 12 حصة بثمن 4500 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة. لا يُشترط أي مستوى والعتاد والمنتجات متوفرة في الأكاديمية وتُسلَّم شهادة GBA في النهاية. وتنطلق دورة جديدة كل شهر.",
       courseName: "المكياج الاحترافي (Makeup Artist)",
       courseDescription:
         "تكوين Makeup Artist في 12 حصة: من التيّنت إلى مكياج العروس والسهرة والإديتوريال، مع التطبيق منذ بداية التكوين وشهادة أكاديمية جلوبال بيوتي.",
@@ -179,7 +179,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         {
           h: "كيف تختارين مدرسة المكياج بالدار البيضاء",
           p: [
-            "قبل الاختيار، تحققي من عدد الطالبات في المجموعة، ومن التطبيق على موديلات، ومن العتاد المشمول، ومن الشهادة المسلَّمة. في أكاديمية جلوبال بيوتي: 6 طالبات كحد أقصى، تطبيق على موديلات منذ بداية التكوين، عتاد احترافي مشمول وشهادة GBA.",
+            "قبل الاختيار، تحققي من عدد الطالبات في المجموعة، ومن التطبيق على موديلات، ومن العتاد المتوفر، ومن الشهادة المسلَّمة. في أكاديمية جلوبال بيوتي: 6 طالبات كحد أقصى، تطبيق على موديلات منذ بداية التكوين، عتاد ومنتجات متوفرة في الأكاديمية وشهادة GBA.",
           ],
         },
         {
@@ -201,7 +201,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "هل توجد شهادة؟", a: "نعم، تُسلَّم شهادة أكاديمية جلوبال بيوتي في نهاية التكوين." },
         { q: "من يوفر الموديلات؟", a: "الموديلات على عاتق الطالبات اللواتي يمكنهن إحضارها في كل حصة." },
         { q: "أين تُقام الدروس؟", a: "بسيدي معروف في الدار البيضاء، من الاثنين إلى الجمعة، صباحا أو بعد الظهر." },
-        { q: "هل العتاد مشمول؟", a: "نعم، العتاد الاحترافي مشمول." },
+        { q: "هل العتاد متوفر في الأكاديمية؟", a: "نعم، العتاد والمنتجات متوفرة في الأكاديمية." },
         { q: "كم عدد الطالبات في المجموعة؟", a: "6 طالبات كحد أقصى." },
         { q: "متى تنطلق الدورة المقبلة؟", a: "تنطلق دورة جديدة كل شهر. راسلينا على واتساب لمعرفة التاريخ والأماكن المتاحة." },
         { q: "كيف أحجز مكاني؟", a: "عبر واتساب: يتم التسجيل بالتواصل مع الأكاديمية ولا يتم أي أداء عبر هذا الموقع." },
@@ -227,7 +227,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         "Formation chignons (hairstyle) à Sidi Maarouf, Casablanca : 10 séances, groupes de 6 élèves, 3 000 DH, certificat GBA. Aucun niveau requis.",
       h1: "Formation chignons à Casablanca",
       answer:
-        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation chignons de 10 séances à 3 000 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel professionnel est inclus et un certificat GBA est remis à la fin.",
+        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation chignons de 10 séances à 3 000 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel et les produits sont disponibles à l'académie et un certificat GBA est remis à la fin.",
       courseName: "Hairstyle : chignons",
       courseDescription:
         "Formation chignons en 10 séances : techniques de chignon étape par étape, pratique dès la formation et certificat Global Beauty Academy.",
@@ -271,7 +271,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         {
           h: "Comment choisir une formation chignons",
           p: [
-            "Avant de choisir, vérifiez le nombre d'élèves par groupe, la pratique sur modèles, le matériel inclus et le certificat remis. Chez GBA : 6 élèves maximum, pratique sur modèles dès la formation, matériel professionnel inclus et certificat GBA.",
+            "Avant de choisir, vérifiez le nombre d'élèves par groupe, la pratique sur modèles, le matériel disponible et le certificat remis. Chez GBA : 6 élèves maximum, pratique sur modèles dès la formation, matériel et produits disponibles à l'académie et certificat GBA.",
           ],
         },
         {
@@ -292,7 +292,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "Faut-il savoir coiffer pour s'inscrire ?", a: "Non, la formation s'adresse aux débutantes : aucun niveau n'est requis." },
         { q: "Y a-t-il un certificat ?", a: "Oui, un certificat Global Beauty Academy est remis à la fin de la formation." },
         { q: "Où ont lieu les cours ?", a: "À Sidi Maarouf, Casablanca, du lundi au vendredi, en session du matin ou de l'après-midi." },
-        { q: "Le matériel est-il fourni ?", a: "Oui, le matériel professionnel est inclus." },
+        { q: "Le matériel est-il disponible à l'académie ?", a: "Oui, le matériel et les produits sont disponibles à l'académie." },
         { q: "Combien d'élèves y a-t-il par groupe ?", a: "6 élèves maximum." },
         { q: "Comment réserver ma place ?", a: "Par WhatsApp : l'inscription se fait par échange avec l'académie et aucun paiement n'est collecté sur ce site." },
         { q: "Peut-on aussi apprendre le maquillage ?", a: "Oui, une formation maquillage distincte de 12 séances à 4 500 DH est proposée." },
@@ -315,7 +315,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         "تكوين الشينيون (هيرستايل) بسيدي معروف، الدار البيضاء: 10 حصص، مجموعات من 6 طالبات، 3000 درهم، شهادة GBA. دون مستوى مسبق.",
       h1: "تكوين الشينيون بالدار البيضاء",
       answer:
-        "تقترح أكاديمية جلوبال بيوتي بسيدي معروف في الدار البيضاء تكوين شينيون من 10 حصص بثمن 3000 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة. لا يُشترط أي مستوى والعتاد الاحترافي مشمول وتُسلَّم شهادة GBA في النهاية.",
+        "تقترح أكاديمية جلوبال بيوتي بسيدي معروف في الدار البيضاء تكوين شينيون من 10 حصص بثمن 3000 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة. لا يُشترط أي مستوى والعتاد والمنتجات متوفرة في الأكاديمية وتُسلَّم شهادة GBA في النهاية.",
       courseName: "هيرستايل: الشينيون",
       courseDescription:
         "تكوين الشينيون في 10 حصص: تقنيات الشينيون خطوة بخطوة، مع التطبيق منذ بداية التكوين وشهادة أكاديمية جلوبال بيوتي.",
@@ -359,7 +359,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         {
           h: "كيف تختارين تكوين الشينيون",
           p: [
-            "قبل الاختيار، تحققي من عدد الطالبات في المجموعة، ومن التطبيق على موديلات، ومن العتاد المشمول، ومن الشهادة المسلَّمة. في أكاديمية جلوبال بيوتي: 6 طالبات كحد أقصى، تطبيق على موديلات منذ بداية التكوين، عتاد احترافي مشمول وشهادة GBA.",
+            "قبل الاختيار، تحققي من عدد الطالبات في المجموعة، ومن التطبيق على موديلات، ومن العتاد المتوفر، ومن الشهادة المسلَّمة. في أكاديمية جلوبال بيوتي: 6 طالبات كحد أقصى، تطبيق على موديلات منذ بداية التكوين، عتاد ومنتجات متوفرة في الأكاديمية وشهادة GBA.",
           ],
         },
         {
@@ -378,7 +378,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         { q: "هل يجب أن أعرف تصفيف الشعر للتسجيل؟", a: "لا، التكوين موجه للمبتدئات ولا يشترط أي مستوى." },
         { q: "هل توجد شهادة؟", a: "نعم، تُسلَّم شهادة أكاديمية جلوبال بيوتي في نهاية التكوين." },
         { q: "أين تُقام الدروس؟", a: "بسيدي معروف في الدار البيضاء، من الاثنين إلى الجمعة، صباحا أو بعد الظهر." },
-        { q: "هل العتاد مشمول؟", a: "نعم، العتاد الاحترافي مشمول." },
+        { q: "هل العتاد متوفر في الأكاديمية؟", a: "نعم، العتاد والمنتجات متوفرة في الأكاديمية." },
         { q: "كم عدد الطالبات في المجموعة؟", a: "6 طالبات كحد أقصى." },
         { q: "كيف أحجز مكاني؟", a: "عبر واتساب: يتم التسجيل بالتواصل مع الأكاديمية ولا يتم أي أداء عبر هذا الموقع." },
         { q: "هل يمكنني تعلم المكياج أيضا؟", a: "نعم، يوجد تكوين مكياج مستقل من 12 حصة بثمن 4500 درهم." },

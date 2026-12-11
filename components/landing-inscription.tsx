@@ -37,7 +37,7 @@ const content = {
     message: "Bonjour, je souhaite réserver ma place pour la formation Makeup Artist (4 500 DH)",
     title: "Devenez Makeup Artist professionnelle en seulement 12 séances",
     subtitle:
-      "Depuis 2020, Global Beauty Academy forme des Makeup Artists à Casablanca. Formation Makeup Artist avec certificat GBA à Sidi Maarouf : pratique dès la formation, matériel professionnel inclus.",
+      "Depuis 2020, Global Beauty Academy forme des Makeup Artists à Casablanca. Formation Makeup Artist avec certificat GBA à Sidi Maarouf : méthode de professionnels, formation 100 % pratique, matériel et produits disponibles à l'académie.",
     since: "Depuis 2020 à Casablanca",
     cta: "Réserver ma place sur WhatsApp",
     ctaNote: "Réponse directe sur WhatsApp, sans engagement.",
@@ -85,8 +85,8 @@ const content = {
     benefitsTitle: "Ce que vous obtenez",
     benefits: [
       { title: "12 séances", desc: "Un programme complet de maquillage professionnel, du teint au maquillage mariée." },
-      { title: "Pratique dès la formation", desc: "Vous pratiquez dès la formation, pas seulement en théorie." },
-      { title: "Matériel professionnel inclus", desc: "Vous apprenez avec les produits et les outils utilisés par les professionnelles." },
+      { title: "Formation 100 % pratique", desc: "Vous pratiquez dès la formation, pas seulement en théorie." },
+      { title: "Matériel et produits disponibles", desc: "Vous apprenez avec les produits et les outils utilisés par les professionnelles." },
       { title: "Certificat Global Beauty Academy", desc: "Remis à la fin de la formation pour lancer votre activité." },
     ],
     sessionsTitle: "Prochaine session",
@@ -110,7 +110,7 @@ const content = {
     message: "السلام، بغيت نحجز بلاصتي فتكوين Makeup Artist (4500 درهم)",
     title: "ولّي Makeup Artist محترفة فـ 12 حصة فقط",
     subtitle:
-      "من 2020، Global Beauty Academy كتكوّن الـ Makeup Artists فالدار البيضاء. تكوين Makeup Artist بشهادة فسيدي معروف: تطبيق من نهار التكوين والأدوات الاحترافية مشمولة.",
+      "من 2020، Global Beauty Academy كتكوّن الـ Makeup Artists فالدار البيضاء. تكوين Makeup Artist بشهادة فسيدي معروف: منهجية ديال المحترفين، تكوين تطبيقي 100%، والأدوات والمنتوجات كاينين فالأكاديمية.",
     since: "من 2020 فالدار البيضاء",
     cta: "احجزي بلاصتك فواتساب",
     ctaNote: "جواب مباشر فواتساب، بلا التزام.",
@@ -158,8 +158,8 @@ const content = {
     benefitsTitle: "شنو غادي تاخدي",
     benefits: [
       { title: "12 حصة", desc: "برنامج كامل فالماكياج الاحترافي، من تحضير البشرة حتى ماكياج العروسة." },
-      { title: "تطبيق من نهار التكوين", desc: "كتطبقي من نهار التكوين، ماشي غير نظري." },
-      { title: "أدوات احترافية مشمولة", desc: "كتتعلمي بنفس المنتوجات والأدوات اللي كتخدم بيها المحترفات." },
+      { title: "تكوين تطبيقي 100%", desc: "كتطبقي من نهار التكوين، ماشي غير نظري." },
+      { title: "الأدوات والمنتوجات كاينين فالأكاديمية", desc: "كتتعلمي بنفس المنتوجات والأدوات اللي كتخدم بيها المحترفات." },
       { title: "شهادة Global Beauty Academy", desc: "كتتسلميها فآخر التكوين باش تبداي خدمتك." },
     ],
     sessionsTitle: "الدورة الجاية",
@@ -186,7 +186,7 @@ const chignonsContent = {
     message: "Bonjour, je souhaite réserver ma place pour la formation chignons (3 000 DH)",
     title: "Devenez spécialiste des chignons en seulement 10 séances",
     subtitle:
-      "Depuis 2020, Global Beauty Academy forme à Casablanca. Formation chignons / hairstyle avec certificat GBA à Sidi Maarouf : pratique dès la formation, matériel professionnel inclus.",
+      "Depuis 2020, Global Beauty Academy forme à Casablanca. Formation chignons / hairstyle avec certificat GBA à Sidi Maarouf : pratique dès la formation, matériel et produits disponibles à l'académie.",
     facts: [
       { value: "3 000 DH", label: "au lieu de 4 000 DH" },
       { value: "Certificat", label: "Global Beauty Academy" },
@@ -210,7 +210,7 @@ const chignonsContent = {
     benefits: [
       { title: "10 séances", desc: "Un programme complet de chignons, étape par étape." },
       { title: "Pratique dès la formation", desc: "Vous pratiquez dès la formation, pas seulement en théorie." },
-      { title: "Matériel professionnel inclus", desc: "Vous apprenez avec les produits et les outils utilisés par les professionnelles." },
+      { title: "Matériel et produits disponibles", desc: "Vous apprenez avec les produits et les outils utilisés par les professionnelles." },
       { title: "Certificat Global Beauty Academy", desc: "Remis à la fin de la formation pour lancer votre activité." },
     ],
     priceNow: "3 000 DH",
@@ -222,7 +222,7 @@ const chignonsContent = {
     message: "السلام، بغيت نحجز بلاصتي فتكوين الشينيون (3000 درهم)",
     title: "ولّي متخصصة فالشينيون فـ 10 حصص فقط",
     subtitle:
-      "من 2020، Global Beauty Academy كتكوّن فالدار البيضاء. تكوين الشينيون / الهيرستايل بشهادة فسيدي معروف: تطبيق من نهار التكوين والأدوات الاحترافية مشمولة.",
+      "من 2020، Global Beauty Academy كتكوّن فالدار البيضاء. تكوين الشينيون / الهيرستايل بشهادة فسيدي معروف: تطبيق من نهار التكوين والأدوات والمنتوجات كاينين فالأكاديمية.",
     facts: [
       { value: "3000 درهم", label: "عوض 4000 درهم" },
       { value: "شهادة", label: "Global Beauty Academy" },
@@ -246,7 +246,7 @@ const chignonsContent = {
     benefits: [
       { title: "10 حصص", desc: "برنامج كامل فالشينيون، خطوة بخطوة." },
       { title: "تطبيق من نهار التكوين", desc: "كتطبقي من نهار التكوين، ماشي غير نظري." },
-      { title: "أدوات احترافية مشمولة", desc: "كتتعلمي بنفس المنتوجات والأدوات اللي كتخدم بيها المحترفات." },
+      { title: "الأدوات والمنتوجات كاينين فالأكاديمية", desc: "كتتعلمي بنفس المنتوجات والأدوات اللي كتخدم بيها المحترفات." },
       { title: "شهادة Global Beauty Academy", desc: "كتتسلميها فآخر التكوين باش تبداي خدمتك." },
     ],
     priceNow: "3000 درهم",

@@ -790,7 +790,7 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           h: "4. Se former avec un encadrement",
           p: [
-            "Le retour direct d'une formatrice corrige les gestes plus vite que des vidéos seules. La formation chignons compte 10 séances, du lundi au vendredi, en groupes de 6 élèves maximum, avec le matériel professionnel inclus et un certificat GBA à la fin.",
+            "Le retour direct d'une formatrice corrige les gestes plus vite que des vidéos seules. La formation chignons compte 10 séances, du lundi au vendredi, en groupes de 6 élèves maximum, avec le matériel et les produits disponibles à l'académie et un certificat GBA à la fin.",
           ],
         },
         {
@@ -845,7 +845,7 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           h: "4. التكوين مع مؤطرة",
           p: [
-            "ملاحظات المؤطرة المباشرة تصحح الحركات أسرع من الفيديوهات وحدها. يتكون تكوين الشينيون من 10 حصص من الاثنين إلى الجمعة، في مجموعات من 6 طالبات كحد أقصى، مع العتاد الاحترافي مشمولا وشهادة GBA في النهاية.",
+            "ملاحظات المؤطرة المباشرة تصحح الحركات أسرع من الفيديوهات وحدها. يتكون تكوين الشينيون من 10 حصص من الاثنين إلى الجمعة، في مجموعات من 6 طالبات كحد أقصى، مع العتاد والمنتجات المتوفرة في الأكاديمية وشهادة GBA في النهاية.",
           ],
         },
         {
