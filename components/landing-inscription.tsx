@@ -729,7 +729,7 @@ export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang;
       <footer className="px-6 pt-10 pb-28 text-center">
         <LegalLinks lang={lang} />
         <p className="mt-3 text-xs text-muted-foreground/70">
-          © {new Date().getFullYear()} Global Beauty Academy SARL · RC 481441 · IF 47275175 · ICE 002662626000066
+          © {new Date().getFullYear()} Global Beauty Academy SARL
         </p>
       </footer>
 

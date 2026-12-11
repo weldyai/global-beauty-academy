@@ -109,7 +109,7 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
         </nav>
         <LegalLinks lang={lang} className="justify-start" />
         <p>
-          © {new Date().getFullYear()} Global Beauty Academy SARL · RC 481441 · IF 47275175 · ICE 002662626000066 · {isAr ? "جميع الحقوق محفوظة" : "Tous droits réservés"}
+          © {new Date().getFullYear()} Global Beauty Academy SARL · {isAr ? "جميع الحقوق محفوظة" : "Tous droits réservés"}
         </p>
       </div>
     </footer>
