@@ -1,15 +1,20 @@
 # Reprise — GBA (refonte Next.js)
-> dormant depuis le 2026-11-17 : non modifié depuis plus de 14 jours, état possiblement périmé.
 Source détaillée : mémoire globale `gba_project.md`.
 
+## ÉTAT COURANT (aligné 11/12/2026)
+- En ligne : www.globalbeautyacademy.ma ; pixels Meta + TikTok sur landings ; WhatsApp Business +212 708276986 ; contact@ (Cloudflare). Poussé : 7c090b7 (numéro + pixel TikTok). Local non poussé : commits mémoire/design uniquement (push sélectif sur « go »).
+- Goal coordonnées (memory/goal.md) : site, FB, fiche Google, IG faits ; reste profil WhatsApp Business (Brahim), vidéo TikTok ancien numéro.
+- Chemin critique lancement : horaires/date session (Brahim) → profil WhatsApp Business collé → budget Meta validé → vérif pixels → décisions site-contenu (prix barré, inclus, témoignages) → lancement test A/B FR vs darija.
+- Bloqués côté Brahim : partenariats (choix vague 1), site-contenu (4 décisions), reels (crédits), budget Meta.
+
 ## État
-Visuels IA ✅, mobile-first ✅, réseaux sociaux + adresse Sidi Maarouf ✅. Charte officielle : navy `#141138` + or `#d4af37` + lavande `#9089e0`. Disciplines : maquillage, coiffure, onglerie (jamais « esthétique »).
+Visuels IA ✅, mobile-first ✅, réseaux sociaux + adresse Sidi Maarouf ✅. Charte officielle : navy `#141138` + or `#d4af37` + lavande `#9089e0`. Disciplines : maquillage, coiffure (chignons) ; onglerie retirée pour le moment, 09/12/2026 (jamais « esthétique »).
 
 ## Fait depuis (git, 11/08)
 Overlap `scarcity-bar` mobile corrigé ; sélecteur de langue FR/AR dans le header et détection automatique de la langue du navigateur ajoutés. Dernier commit : 11/08.
 
-## Prochaine action
-Confirmer le numéro de téléphone (le code contient 212666808222) → remplacer le contenu placeholder par le contenu réel → appliquer les enseignements SEO/GEO de Tyma (llms.txt, conversion sur clic WhatsApp).
+## Prochaine action (périmée, voir « ÉTAT COURANT » ci-dessous)
+Historique ancien ; l'état à jour est dans memory/sujets/PILOTAGE.md.
 
 ## MAJ 01/11/2026 — reels vidéo (HyperFrames)
 - Fait : 4 reels de test dans design/deliverables/ : reel_gba_test (baseline), reel_gba_pro_test (v1), reel_gba_pro_v2 (note 79 vs 62,5), reel_gba_pro_v3 (+ musique HeyGen, CTA, textes +30 %). Projets éditables dans reel_gba_*/ (SPEC.md).
@@ -170,3 +175,168 @@ Confirmer le numéro de téléphone (le code contient 212666808222) → remplace
 - 08/12/2026 (soir) : « certifiante/معتمد » remplacé par « certificat GBA » partout ; remboursement au prorata des séances non suivies (pratique réelle, Dropbox) ; RC 481441 + IF 47275175 (Google Keep, note GBA) ajoutés ; accueil/FAQ/sessions/meta/llms alignés sur la landing (plus d'accéléré/week-end). Témoignages accueil (Nour) à vérifier : texte « certification reconnue ». Rien commité.
 - 08/12/2026 (soir) : accueil FR/AR : faux témoignages retirés → bloc « Avis réels sur Google » (5,0/21, lien fiche) ; stats inventées (500+, 98 %, 10 ans) → 21 avis / 6 élèves / 12 séances ; badge « depuis 2020 » ; images IA du site → photos réelles de la landing (1173 hero, 4926 formation, 8977 why) ; barre flottante : faux compteur de places retiré ; bouton hero → WhatsApp. og-image.png reste générée. Rien commité.
 - 08/12/2026 (soir) : og-image.png refaite (1200x630, photo réelle IMG_1173 + 4 500 DH/12 séances/groupes de 6), dimensions metadata mises à jour. Rien commité.
+
+## Bilan session 08/12/2026
+- Fait : pages légales FR/AR (RC 481441, IF 47275175, ICE, remboursement au prorata) ; « certificat GBA » partout ; faux témoignages/chiffres/compteur de places retirés ; photos réelles + og-image refaite ; accueil aligné sur la landing ; dossier partenariats (`campagnes/partenariats/dossier-contact.md`). Tout commité en local (8555ae9 site, 534ea75 mémoire, 02f8d03 design), RIEN poussé ni déployé.
+- En cours : Brahim doit relire les pages légales (localhost:3123) et valider la clause remboursement ; domaine non acheté ; lien « Formation en ligne » (offre non sourcée) à trancher.
+- Prochaine action : Brahim dit « pousse le site » → pousser uniquement 8555ae9 (pas design/) ; acheter globalbeautyacademy.ma ; chantier partenariats-accreditation (`reprise partenariats-accreditation`) ; vérifier l'autorisation loi 13-00.
+
+## Bilan session 08/12/2026 (chantier partenariats-accréditation)
+- Fait : addendum CIBTAC/ITEC/IMA/CIDESCO/VIBA Beyrouth dans `campagnes/partenariats/dossier-contact.md` ; site IMA lu (5 écoles listées, aucun critère/frais publiés, contact par formulaire) ; `campagnes/partenariats/classement-certifications.md` livré (3 vagues). Vague 1 : statut loi 13-00, L'Oréal École Partenaire (coiffure), CIBTAC (maquillage/nails). Rien envoyé ni dépensé.
+- En cours : Brahim doit choisir les pistes à lancer ; organisme néerlandais « NCA » non identifié (Brahim a un souvenir flou).
+- Prochaine action : sur « go » de Brahim, préparer les messages de demande d'information (L'Oréal, CIBTAC ; ITEC sur devis) ; retrouver l'autorisation loi 13-00 (prérequis de tout logo/« diplôme »).
+
+## Bilan session 08/12/2026 (fin : push, tirets, Formation en ligne)
+- Fait : `8555ae9` (site) poussé sur origin/main (Brahim : « go, pousse 8555ae9 seulement ») ; `534ea75` (mémoire) et `02f8d03` (design/) restent en local. Tirets longs/demi-cadratins retirés de tous les textes FR/AR (app/, components/, llms.txt) ; règle de Brahim : tiret de séparation = signe de texte IA, à ne jamais générer. Lien « Formation en ligne » : grisé, non cliquable, badge « Soon / قريبًا » dans le header (desktop + mobile), lien retiré de la FAQ. Commit `426636a` (app + components), non poussé.
+- En cours : pages `/formation-maquillage-en-ligne` (FR/AR) toujours accessibles et dans le sitemap ; passage en noindex + retrait du sitemap proposé, pas décidé. `.md` de memory/ et campagnes/ non balayés pour les tirets.
+- Prochaine action : Brahim décide noindex/sitemap pour la formation en ligne ; dire « pousse le site » pour pousser `426636a` ; relire pages légales ; chantier partenariats-accreditation. (Domaine : voir lignes 09/12 ci-dessous.)
+- 09/12/2026 : domaine globalbeautyacademy.ma acheté (Genious), en attente validation .ma ; gbacademy.ma non acheté. Prochaine action : DNS → Vercel une fois Actif. Détail : memory/sujets/domaine-deploiement.md
+- 09/12/2026 : domaine Actif ; NS Cloudflare posés chez Genious, A/CNAME créés, domaine + www ajoutés dans Vercel. Attente propagation NS puis vérif site/redirection www. Détail : memory/sujets/domaine-deploiement.md
+- Prochaine action (09/12/2026) : attendre mail Cloudflare (zone Active, ≤24 h) puis « reprise domaine-deploiement » : vérifier DNS/SSL Vercel, régler redirection www→apex (Vercel > Settings > Domains), tester https://globalbeautyacademy.ma, puis canonical/hreflang/sitemap FR/AR. Ensuite : site web sur fiche Google, liens profils, pixel.
+
+## Bilan session 09/12/2026 (SEO/GEO, guides, push)
+- Fait : poussé sur origin/main `25a09f5` (tirets, Formation en ligne « Soon ») et `6ee3772` (GEO). GEO : 5 guides makeup artist FR/AR (`/guides`, `/ar/guides`, contenu dans `components/guides-content.ts`, rendu `components/guide-page.tsx`), section guides sur l'accueil, lien footer, `llms.txt` + `llms-full.txt`, sitemap, JSON-LD Article/FAQPage/BreadcrumbList, `x-default`, `aggregateRating` 5,0/21, `/formation-maquillage-en-ligne` en noindex et hors sitemap. Correctif `proxy.ts` : robots et requêtes sans Accept-Language ne sont plus redirigés de `/ar` vers le FR. Brouillons de messages partenaires (L'Oréal, CIBTAC, ITEC) dans `campagnes/partenariats/messages-demande-info.md`, rien envoyé. Domaine globalbeautyacademy.ma acheté (Actif), NS Cloudflare en propagation.
+- Local seulement : `534ea75` (mémoire) et `02f8d03` (design, gros binaires) non poussés par choix ; `git pull --rebase` dédoublonnera `426636a`. `.claude/scripts/` non suivi, non touché.
+- En cours : redirection Vercel apex vers www (le code force www) ; relecture AR des guides par un arabophone ; FAQ du site dit encore « nos diplômées » (contraire à « certificat GBA », non corrigé).
+- Prochaine action : mot de la fondatrice Tyma makeup artist (accueil FR/AR + `Person` JSON-LD + autrice des guides) : attendre de Brahim son texte, une photo réelle, nom exact, rôle, liens (Tyma, Instagram). Puis valider les pistes partenariats (vague 1), retrouver l'autorisation loi 13-00, relancer `npm run build` avant déploiement.
+- 09/12/2026 (pilotage transverse) : gabarit de statut YAML posé sur les 7 hubs ; `.claude/scripts/pilotage_sync.py` (rapport, --ecrire, --notifier) + `memory/sujets/_inbox/` + `reprise` global étape 3b ; architecture (Cloudflare, Vercel Pro, Workspace, GTM ; VOD reportée) consignée dans PILOTAGE.md. NS Cloudflare propagés, HTTPS pas encore joignable. Prochaine action : relancer le script en début de session pilotage ; redirection apex→www dans Vercel ; hub seo-geo à créer avec le gabarit. Rien commité.
+- 09/12/2026 (soir) : zone Cloudflare Active (« protected by Cloudflare »), NS Cloudflare visibles ; globalbeautyacademy.ma ne résout pas encore depuis le Mac/Chrome (cache DNS négatif probable). Reste : retester, SSL Vercel, redirection www→apex, canonical/hreflang/sitemap.
+- 09/12/2026 (fin) : hook SessionStart du projet (`.claude/settings.json`) lance `pilotage_sync.py` en rapport seul à chaque session. Prochaine action : `/clear`, puis à la reprise lire le rapport ; vérifier SSL Vercel + redirection apex→www (HTTPS KO, NS Cloudflare propagés) ; créer le hub `seo-geo` avec le gabarit de statut ; Brahim : validation textes légaux, « go » push (5 commits locaux), contrat paiement bancaire (VOD), choix vague 1 partenariats. Rien commité.
+- 09/12/2026 (soir) : SITE EN LIGNE sur https://globalbeautyacademy.ma (200, SSL OK, apex et www répondent 200 sans redirection). Canonical/hreflang/sitemap/robots du code pointent sur **www.**globalbeautyacademy.ma (pas l'apex) : décision à prendre = redirection apex→www dans Vercel (aucun changement de code) ou passage du code à l'apex. Ensuite : Search Console, fiche Google, profils, pixel.
+- 09/12/2026 (soir) : redirection apex→www 308 configurée dans Vercel (API via CLI). Canonical www cohérent. Prochaine action : Search Console (sitemap www), site web sur fiche Google, liens profils, pixel.
+- Prochaine action (09/12/2026) : Search Console (propriété www + sitemap https://www.globalbeautyacademy.ma/sitemap.xml) ; puis site web sur fiche Google, liens profils IG/FB, pixel/GTM, mail Workspace (MX/SPF/DKIM/DMARC dans Cloudflare).
+- 09/12/2026 (session site, fin) : FAQ « diplômées » → « élèves » / « طالباتنا » (poussé seul, `98533e4` sur origin/main ; `a444333` local en doublon, `534ea75`/`02f8d03` restent locaux). Contrôle prod OK : 308 apex→www, canonical, hreflang, lang/dir, sitemap, robots. `/inscription` absente du sitemap (à confirmer). Chrome : Cloudflare connecté, Vercel connecté le 09/12 (aucun mot de passe saisi). Prochaine action : Search Console (propriété www + sitemap), fiche Google, profils, pixel ; puis mot de la fondatrice Tyma.
+
+## MAJ 09/12/2026 (chignons : prix et landing)
+- Fait (non commité) : offre = Makeup Artist (4 500 DH, 12 séances) + chignons/hairstyle uniquement, ni coupe ni coloration (3 000 DH au lieu de 4 000 DH, 10 séances, soit 300 DH/séance). Propagé : accueil FR/AR, JSON-LD, llms.txt, fiche Google (en examen). Landings `/inscription-chignons` et `/ar/inscription-chignons` créées via `LandingInscription formation="chignons"` (noindex, hors sitemap, CTA WhatsApp LP-CH-FR/AR) ; galerie, photo d'en-tête et bloc ROI masqués (pas de photos chignons réelles).
+- Prochaine action : ajouter « 10 séances » partout où figure le prix chignons ; reformuler les mentions « coiffure » restantes (FAQ, footer, guides, layouts) en « chignons » ; description de la fiche Google ; photos chignons réelles à fournir. Hub : `memory/sujets/fiche-google.md`.
+
+## MAJ 09/12/2026 (fin : harmonisation chignons)
+- Fait (non commité) : « 10 séances » ajouté (accueil FR/AR, JSON-LD, llms.txt) ; « coiffure » → « chignons » (layouts, footer, FAQ, mentions légales, guides intro, llms/llms-full) ; CLAUDE.md : coiffure = chignons uniquement, chignons 3 000 DH / 10 séances. Guides mariée (« coiffure » du maquillage) laissés.
+- Prochaine action : description de la fiche Google (« coiffure », « Pratique sur modèles ») sur accord de Brahim ; photos chignons réelles pour la landing ; commit/push par Brahim (commits code seulement) ; revérifier fiche Google sous 24-48 h.
+
+## MAJ 09/12/2026 (alignement des chantiers)
+- Fait : statuts des 8 hubs alignés sur la réalité (domaine-deploiement = fait : www 200 + SSL, apex→www 308, canonical/hreflang/sitemap sur www). Dépendances domaine levées (fiche-google, profils-sociaux, campagnes, reels-video). Hub `seo-geo.md` créé. `PILOTAGE.md` régénéré (`pilotage_sync.py --ecrire`), 0 écart. Sonde NS « pas chez Cloudflare » = fausse alerte (dig OK).
+- En cours : rien commité ni poussé (5 commits locaux : 534ea75, 02f8d03, 426636a, d01de80, a444333).
+- Prochaine action : Brahim = « go » push, décisions contenu (prix barré, inclus, témoignages), budget Meta, vague 1 partenariats, texte/photo fondatrice Tyma. Claude : site web sur fiche Google, liens Tyma des profils, Search Console, GTM/pixel, build avant déploiement.
+- 09/12/2026 (Search Console fait) : propriété Domaine validée + sitemap www envoyé (20 pages), compte amdouy.brahim@gmail.com. Prochaine action : indexation accueil FR/AR (Inspection d'URL), fiche Google, profils, pixel.
+- 09/12/2026 (indexation faite) : accueil FR et /ar déjà indexés (Inspection d'URL), aucune demande nécessaire. Règle de session : Claude clique sur Save/Envoyer dans Cloudflare seulement si le classifieur l'autorise ; sinon Brahim clique (cas du TXT Search Console). Prochaine action : inspecter l'indexation des guides FR/AR dans quelques jours ; fiche Google (site web), liens profils IG/FB, pixel/GTM ; puis mot de la fondatrice Tyma. Non commité/poussé : 534ea75, 02f8d03, 426636a, d01de80, a444333 (+ modifs locales d'une autre session : « chignons » dans la FAQ, layouts, pages, llms-full, CLAUDE.md).
+
+- 09/12/2026 (nuit) : règle Brahim : « ni coupe ni coloration » = consigne interne seulement ; ne jamais l'afficher dans les textes publics (site, fiche Google, posts, pubs). Retiré partout.
+
+- 09/12/2026 (SEO/GEO étape 1) : onglerie retirée de CLAUDE.md. 3 guides FR/AR ajoutés dans `components/guides-content.ts` (devenir-specialiste-chignons, chignon-mariee-et-invitee-conseils, maquillage-soiree-conseils) → 9 guides ; tsc OK, non commité. Relecture AR par un arabophone à faire. Prochaine action : pages d'intention (/formation-maquillage-casablanca, chignons), schémas Course/HowTo/Person, GEO (réponses courtes), growth (quiz WhatsApp).
+- 09/12/2026 (SEO/GEO étape 2) : pages d'intention FR/AR `/formation-maquillage-casablanca` et `/formation-chignons-casablanca` (components/intent-content.ts + intent-page.tsx ; JSON-LD Course/FAQPage/Breadcrumb ; sitemap, llms.txt, liens depuis les guides). Vérifié en dev : 200, canonical, hreflang, RTL ; tsc OK ; build OK via `npm run build` (= `next build --webpack` ; `next build` seul, donc Turbopack, échoue sur next/font/google : bug Turbopack, pas le sandbox). Non commité. À arbitrer par Brahim : prix barré (5 500/4 000 DH) non repris sur ces pages.
+- 09/12/2026 (SEO/GEO étape 3) : quiz `/quiz` et `/ar/quiz` (components/quiz.tsx, noindex, hors sitemap, message WhatsApp pré-rempli, aucune donnée stockée) ; sitemap : `lastmod` fixes au lieu de `new Date()`. tsc OK, rendu dev OK. Non commité. Bloqué côté Brahim : schéma `Person` (nom, photo, texte fondatrice Tyma) et `VideoObject` (aucune vidéo hébergée publiquement). Prochaine action : lien du quiz dans les bios IG/TikTok/FB et les annonces ; GEO (réponses courtes sur l'accueil) ; fiche Google.
+- 09/12/2026 : correctif mobile : barre flottante (Inscriptions ouvertes + WhatsApp) masquée sur pages d'intention et quiz (components/floating-seats-bar.tsx) ; elle recouvrait le contenu et affichait le prix barré maquillage sur la page chignons. Non commité.
+- 09/12/2026 : réponse courte GEO (52 mots) + liens vers les 2 pages formation sur l'accueil FR/AR, poussé. Build webpack OK.
+- 09/12/2026 : correctifs mobile accueil FR/AR : photo du bloc formation recadrée sur le visage (object-[50%_25%], h-64), pastille « Inscriptions ouvertes » masquée sous 640 px (bouton WhatsApp conservé). Non commité.
+
+## MAJ 09/12/2026 (fin de session SEO/GEO)
+- Fait et poussé (origin/main = cd845cc) : 3 guides FR/AR (9 au total), pages d'intention FR/AR `/formation-maquillage-casablanca` et `/formation-chignons-casablanca`, quiz `/quiz` et `/ar/quiz` (noindex), réponse courte GEO + liens sur l'accueil, `lastmod` fixes, correctifs mobile (barre flottante masquée sur pages d'intention/quiz, pastille « Inscriptions ouvertes » masquée sous 640 px mais gardée sur ordinateur, photo du bloc formation recadrée sur le visage). Build : `npm run build` (webpack) OK ; `next build` seul échoue (bug Turbopack next/font/google, pas le sandbox).
+- Correction (non commitée, À POUSSER) : retrait de « ni coupe ni coloration » (+ FAQ coupe/coloration, fait « Périmètre ») de `intent-content.ts`, `quiz.tsx`, `guides-content.ts` ; ces mentions avaient été poussées en contradiction avec la règle de Brahim (consigne interne, jamais affichée publiquement).
+- Décisions : onglerie retirée de l'offre (CLAUDE.md mis à jour) ; fondatrice Tyma / schéma Person en stand-by ; pastille « Inscriptions ouvertes » : ordinateur seulement.
+- Prochaine action : pousser la correction « coupe/coloration » (cherry-pick sur origin/main) ; Brahim = trancher le prix barré (5 500/4 000 DH, encore sur pastille ordinateur et accueil), faire relire l'arabe, mettre `/quiz` dans bios et annonces, demander l'indexation des pages d'intention dans Search Console après déploiement. VideoObject bloqué (aucune vidéo publique).
+- 09/12/2026 (à traiter plus tard, décision Brahim) : sauvegarde hors dépôt site de `memory/` + `design/` + `.claude/` (2 commits locaux non poussés : c3f0fba mémoire 35 fichiers, eaa5bef design 179 fichiers). Piste : dépôt privé séparé ou Drive. Ne pas pousser vers le dépôt du site. Correction « ni coupe ni coloration » poussée (12afdb2).
+
+## MAJ 10/12/2026 (fin de session fiche-google)
+- Fait : fiche Google = description (maquillage + chignons, 10/12 séances, prix), service Hairstyle (chignons) 3 000 MAD, 6 posts « Actualité » FR + darija (Makeup 4 500 DH, chignons 3 000 DH, présentation), tous en examen Google ; « ni coupe ni coloration » retiré partout (consigne interne). Réponses sur avis : pas de filtrage Google possible (sollicitation sélective interdite), page d'avis Massinart = code maison Shopify, non un outil tiers.
+- À commiter en session site (non commité) : `components/landing-inscription.tsx`, `app/(fr)/layout.tsx`, `app/(ar)/ar/layout.tsx`, `public/llms.txt`, `CLAUDE.md` (détail dans `memory/sujets/site-contenu.md`). Règle Brahim : un commit site se fait dans le chantier site.
+- Prochaine action : revérifier fiche Google (description, service, 6 posts, site web) sous 24-48 h ; photos réelles pour les posts ; lien d'avis Google envoyé à TOUTES les élèves (message FR/darija à rédiger) ; décider des anciens posts 2023 (prix périmé) ; éventuelle page `/avis` du site (témoignages réels avec accord).
+
+## MAJ 10/12/2026 (session connexion Meta Ads, chantier campagnes)
+- Fait : serveur MCP officiel Meta découvert (Business Manager tymabeauty > Paramètres > Intégrations > serveur MCP publicités ; URL `https://mcp.facebook.com/ads`). CM factory (530350684416382) passé en **lecture seule** côté Meta (7 actions sur 7 bloquées, « Changes saved ») ; Tymabeauty (2203770939673871) inchangé (7/7 autorisées). Serveur `meta-ads` ajouté en config locale Claude Code (projet GBA), statut « Needs authentication ».
+- Non fait : authentification OAuth (Brahim : `/mcp` > meta-ads > Authenticate après relance `claude --continue`) ; connexion Higgsfield Meta non faite (inutile si MCP Meta OK). Repli si Meta exige une app développeur : jeton utilisateur système rôle Employé (`ads_mcp_management` + `ads_read`), généré par Brahim, jamais saisi par Claude.
+- Prochaine action : relancer la session, authentifier meta-ads, puis analyser les 66 campagnes CM factory (dépense, coût/conversation, ciblage, campagnes d'inscription GBA). Pour lancer une campagne : Brahim rallume « Effectuer des actions » sur CM factory ; budget validé requis.
+
+## MAJ 10/12/2026 (fin de session MCP Meta : analyse CM factory)
+- Fait : `meta-ads` authentifié (OAuth, login Brahim) ; CM factory (530350684416382) lue en lecture seule, écriture bloquée côté Meta. Facturation saine (solde dû 0,53 $, Visa ····4028 en prélèvement auto, plafond Meta 199,86 $/j, 8 255,50 $ dépensés sur limite 1 M $). Pas de restriction sur CM factory ; le compte « Lissage » (Maison du Lissage, autre portefeuille) est lui désactivé.
+- Constats (USD, période maximum) : 18 campagnes avec dépense, ~7 731 $ lus ; campagne messages 03/08/2023 (id 23857161315920640) = 5 797 $, 12 359 conversations à 0,47 $, 6,6 M impressions = 75 % de la dépense. Depuis : test messages 20/07/2024 (68 $, 306 conv à 0,22 $), 07/08/2025 (61 $, clics seulement), boosts Instagram Tyma. Compte à 0 $ de dépense depuis le 31/10/2026 (octobre : 500,71 $).
+- 13 campagnes « ACTIVE » = faux positif : tous leurs ensembles sont « completed » (fin 2021 à 31/10/2026), rien ne peut diffuser. 25 ensembles « with_issues » (restes 2020-2021, sans dépense) : nettoyage possible sur accord. Brouillon unique : « Nouvelle campagne de Notoriété » (20/12/2025, sans budget ni ensemble). Ne pas cliquer « Vérifier et publier » dans Ads Manager.
+- Prochaine action : lire par l'API les ensembles de publicités + créas de la campagne gagnante 03/08/2023 (ciblage, placements, optimisation, message d'accueil WhatsApp) pour bâtir le lancement ; rien ne se lance sans budget validé par Brahim (alors seulement : rallumer « Effectuer des actions » sur CM factory dans Business Manager > serveur MCP publicités). Bloqueurs lancement inchangés : domaine/landing en ligne, pixel actif, budget.
+
+## MAJ 10/12/2026 (lecture campagne gagnante 03/08/2023, lecture seule)
+- Ensemble unique 23857161315910640 : 29 $/j, CONVERSATIONS, WhatsApp + Instagram Direct, Highest volume, femmes 18-65, Casablanca +40 km (home + recent), Advantage audience, placements automatiques, 1d_view_7d_click, fréquence 4,06, 6,6 M impressions. 12 357 conv. à 0,47 $ pour 5 797 $.
+- Annonces : « lassitude » (créa 120203556029070641) 7 774 conv. à 0,42 $, CTR 1,37 % ; « Publicité » (créa 120208060427250641) 4 585 conv. à 0,55 $, CTR 1,30 %. Même texte ; seule l'image change. Texte à reprendre/adapter : onglerie et microblading y figurent (hors offre) ; pas de prix.
+- Prochaine action : proposer un plan de lancement (maquillage 4 500 DH, créa darija/FR, même structure 1 ensemble, budget à proposer) à Brahim ; rien n'est lancé sans budget validé. Bloqueurs : budget, pixel/GTM.
+
+## MAJ 10/12/2026 (fin de session : plan de lancement et numéro dédié)
+- Fait : campagne gagnante 03/08/2023 lue en lecture seule (1 ensemble, 29 $/j, conversations WhatsApp, femmes Casablanca +40 km ; annonces « lassitude » 7 774 conv. à 0,42 $ et « Publicité » 4 585 à 0,55 $). Plan de lancement rédigé : `campagnes/plan-lancement.md` (qualification : prix affiché, ice breakers, quiz, audios, étiquettes ; mesure ; 4 tests ; section 10 numéro dédié + outil).
+- Décisions Brahim : WhatsApp reste le canal, qualifié au maximum ; réponses audio (la cible les aime) ; automatisation maximale ; nouveau numéro GBA utilisé depuis ordinateur uniquement (le numéro +212 694863646 reste à son épouse pour ses prestations de makeup artist) ; appels à router.
+- Recommandation Claude (non tranchée) : SIM/eSIM marocaine dédiée + renvoi d'appel ; API WhatsApp + boîte web Wati (~39 $–59 €/mois) ou Respond.io (~79 $/mois) après essai gratuit ; numéros virtuels +212 non confirmés.
+- Non commité : `campagnes/plan-lancement.md` et mises à jour mémoire. Rien lancé côté Meta.
+- Prochaine action : Brahim = numéro/opérateur, essais Wati et Respond.io, adresse/horaires/certificat/paiement/inclus, budget. Claude : bascule du numéro (site FR/AR, fiche Google, profils, annonces) après achat, vérifier ice breakers dans Ads Manager, pixel/GTM.
+
+## MAJ 10/12/2026 (soir : numéro GBA acheté, choix de l'outil)
+- Fait : numéro GBA dédié acheté, eSIM installée sur le téléphone de Brahim : 07 08 27 69 86 (+212 708276986). WhatsApp pas encore activé dessus. Comparaison Wati / Respond.io faite sur les pages de prix (Wati : essai 7 j, Growth 55 $/mois facturé par trimestre, Pro 109 $ = liaison comptes pub ; Respond.io : Starter 79 $, Growth 159 $, essai sans carte). Aide Wati lue : coexistence (app WhatsApp Business + API sur un même numéro) possible si le numéro est d'abord inscrit dans l'app ; éligibilité Maroc NON vérifiée.
+- Décision Brahim : trouve Wati cher au démarrage. Plan retenu : démarrer gratuitement avec WhatsApp Business (app) sur le nouveau numéro, ajouter Wati plus tard par coexistence quand le volume le justifie. Ne PAS lancer l'essai Wati 7 j avant d'avoir du trafic. Ne jamais supprimer le numéro de l'app avant l'API (perte d'historique). Pérennité : compte WhatsApp Business dans un Business Manager choisi volontairement (historique pub = compte CM factory, pixel dans tymabeauty).
+- Chrome : page d'inscription Wati ouverte (rien rempli, aucun compte créé).
+- Prochaine action : Brahim = installer WhatsApp Business avec ce numéro (code SMS sur l'eSIM), confirmer si son app peut gérer un 2e compte, budget. Claude : après confirmation « WhatsApp actif », remplacer le numéro partout dans le site FR/AR (14 fichiers, sans commit), puis fiche Google, profils, annonces.
+
+## MAJ 10/12/2026 (SEO/GEO : audit + plan)
+- Fait : commit header/footer/JSON-LD WebSite poussé sur origin/main (0910d9a, cherry-pick seul ; d58461f reste local en doublon). Search Console (sc-domain vérifié, sitemap 30 URL) : indexation demandée pour /formation-maquillage-casablanca, /formation-chignons-casablanca, /guides ; accueil, /ar, pages AR, 3 guides FR testés déjà indexés. Audit SEO/GEO fait (technique OK, site âgé de 1 jour, marque rang 3 derrière Facebook et theglobalbeautyacademy.com, concurrence locale faible).
+- En cours (non commité) : pages d'intention FR/AR étoffées dans `components/intent-content.ts` (3 sections + 4-6 FAQ, faits publiés uniquement ; build OK ; FR 686/571 mots).
+- Prochaine action : Brahim valide le commit de `intent-content.ts` ; déploie ; puis ré-indexation de l'accueil dans GSC. À fournir par Brahim : programme séance par séance, avis nominatifs, photos (pour 800-1 000 mots) ; fiche Google + profils/Telecontact au nom « Global Beauty Academy » ; demande d'avis Google. Relecture AR toujours à faire.
+
+## MAJ 10/12/2026 (fin de session : déploiement et ré-indexation)
+- Fait : 8d06cc9 (pages d'intention étoffées, cherry-pick seul) poussé ; Brahim a déployé ; header + JSON-LD WebSite vérifiés en ligne ; ré-indexation de l'accueil demandée dans GSC (confirmée). Commits locaux dd40a6a et d58461f en doublon des commits poussés ; c3f0fba et eaa5bef (mémoire/design) toujours non poussés.
+- Prochaine action : relevé GSC hebdo (impressions, positions, sitelinks attendus dans 3-6 semaines, vers fin janvier 2027) ; Brahim : fiche Google et profils au nom « Global Beauty Academy », avis Google, programme séance par séance + photos pour passer les pages à 800-1 000 mots ; relecture AR.
+
+## MAJ 11/12/2026 (activation WhatsApp du numéro GBA, benchmarks)
+- Benchmarks (lecture seule, Chrome) : massinart.ma = Shopify + Klaviyo + pixel Facebook + GTM + Clarity ; WhatsApp = simple lien flottant `api.whatsapp.com/send?phone=…&text=` avec message pré-rempli contenant l'URL de la page, aucun script de messagerie visible. Écoles de formation maquillage au Maroc : aucun site officiel trouvé (Sassane Academy, Jamila Academy, Makeup Session), Instagram + WhatsApp + formulaires Tally gratuits (session datée, « 3 places max », prix envoyé après formulaire). Échantillon mince. Non encore consigné dans `campagnes/benchmark-concurrents.md` (proposé, en attente de Brahim).
+- Plan pro/pérenne en 9 étapes proposé (profil complet, messages types FR/darija avec prix 4 500 DH, étiquettes, liens wa.me pré-remplis par source/langue, un seul CTA, ice breakers, qualification en 3 questions, Wati par coexistence plus tard). Pas encore écrit dans `plan-lancement.md` §10.
+- Blocage activation : iPhone de Brahim a WhatsApp (verte) + WhatsApp Business (compte « SS », +212 666-808222, quasi vide, « pas grand chose » utilisé). Pas de « Ajouter un compte » dans WhatsApp Business (écrans vus). Recherche : multi-compte iPhone déployé en 2026 (mars/juin selon sources) dans WhatsApp (verte), appui long sur l'onglet « Vous » ; non confirmé officiellement ; compte alors perso, conversion en Business à vérifier.
+- Options restantes : (1) mise à jour WhatsApp + appui long « Vous » ; (2) « Modifier le numéro » du compte Business « SS » vers +212 708276986 (sauvegarde avant ; 666-808222 libéré) ; (3) 2e téléphone. Wati : ne PAS lancer l'essai 7 j avant trafic. Page d'inscription Wati vue, rien rempli.
+- Prochaine action : Brahim = tester l'option 1, sinon option 2 ; confirmer « WhatsApp actif ». Claude : remplacer le numéro dans le site FR/AR (14 fichiers, sans commit), écrire plan pro §10 + messages types FR/darija, consigner benchmarks.
+
+## MAJ 11/12/2026 (soir)
+- WhatsApp (verte) activé sur le numéro GBA +212 708276986. Numéro remplacé dans le site FR/AR (app/, components/, JSON-LD, `.claude/rules/campagnes.md`), sans commit. Ancien +212 694863646 retiré.
+- Prochaine action : fiche Google, profils sociaux, annonces à basculer sur le nouveau numéro ; plan pro §10 + messages types FR/darija ; benchmarks à consigner.
+
+## MAJ 11/12/2026 (fin)
+- WhatsApp Business actif sur +212 708276986 (confirmé Brahim). Profil, messages d'accueil/absence/prix FR+darija, étiquettes, ice breakers : `campagnes/plan-lancement.md` §11 (brouillon, horaires et date de session à fournir).
+- Prochaine action : Brahim colle le profil dans l'app et donne horaires/session ; Claude : bascule fiche Google + profils sociaux (guidage), benchmarks à consigner.
+- 11/12/2026 : Page Facebook gbaacademy : numéro principal WhatsApp = +212 708276986, téléphone mis à jour. Reste : supprimer l'ancien numéro WhatsApp de la Page (accord requis), lien du site (tymabeautyacademy.com), post « À la une » 2021, fiche Google, Instagram.
+- 11/12/2026 : e-mail pro : contact@globalbeautyacademy.ma via Cloudflare Email Routing (redirection vers cmfactory.ma@gmail.com), en cours (validation mail + règle). Page Facebook : ancien numéro WhatsApp supprimé, site = www.globalbeautyacademy.ma.
+- 11/12/2026 : contact@globalbeautyacademy.ma actif (redirection vers cmfactory.ma@gmail.com), test d'envoi à faire par Brahim.
+
+## MAJ 11/12/2026 (clôture session : coordonnées + TikTok)
+- Fait : numéro +212 708276986 et e-mail contact@globalbeautyacademy.ma (Cloudflare Email Routing → cmfactory.ma@gmail.com, testé OK) ; Page Facebook (tél, WhatsApp principal, e-mail, site) ; fiche Google (tél + lien chat, en attente de validation) ; bio Instagram ; TikTok bio sans coordonnées ; pixel TikTok « GBA site » DCE1CHBC77UDL63HBC4G sur landings inscription (Ads Manager aadvid 7256840758659989506, autorisation sans messages/publication) ; build vert ; poussé 7c090b7 sur origin/main (cherry-pick).
+- En cours / à ta charge (mobile) : profil WhatsApp Business, contacts Instagram (e-mail/tél/lien).
+- Prochaine action : relire la fiche Google après validation ; vérifier le pixel avec TikTok Pixel Helper après déploiement ; vidéo TikTok avec ancien numéro dans l'image (à masquer par Brahim) ; Instagram/TikTok mentionnent onglerie/microblading (hors périmètre, décision Brahim) ; goal détaillé : memory/goal.md.
+
+## MAJ 11/12/2026 (vérification pixels)
+- Fait : pixels Meta + TikTok vérifiés sur /inscription, /ar/inscription, /inscription-chignons, /ar/inscription-chignons (chargement, PageView, Lead/Contact au clic WhatsApp, codes LP-*). Meta : dataset actif, pas d'API conversions, matching automatique désactivé. TikTok : 3 événements reçus, pastille jaune non lue, proposition AAM refusée (« Not now »).
+- À ta charge : Meta Events Manager > Test events (confirmer PageView/Lead), ouvrir la pastille jaune TikTok.
+- Prochaine action : GTM + consentement, consigner benchmarks ; lancement toujours bloqué par budget + horaires/session. Détail : memory/sujets/campagnes-recrutement.md.
+
+## MAJ 11/12/2026 (GTM)
+- GTM-5LSGQPSB créé ; 4 balises importées en brouillon, non publiées. Code local non commité : components/consent-gtm.tsx + 2 layouts + landing-inscription.tsx (dataLayer gba_lead à la place de fbq/ttq en dur). tsc OK.
+- Prochaine action : Brahim valide la publication GTM (« Envoyer ») ; test en Aperçu GTM ; Brahim commit/déploie ; retester Meta/TikTok ; compléter la politique de confidentialité (TikTok, GTM, bandeau).
+
+## MAJ 11/12/2026 (GTM publié)
+- GTM publié (v2) et validé en local. Prochaine action : Brahim commit + déploie (components/consent-gtm.tsx, 2 layouts, landing-inscription.tsx) ; Claude retest en ligne ; compléter la politique de confidentialité.
+
+## MAJ FINALE 11/12/2026 (clôture session GTM)
+- Fait et poussé sur origin/main : GTM-5LSGQPSB (conteneur v2 publié ; compte Google amdouy.brahim@gmail.com) + bandeau de consentement FR/AR (refus par défaut) + lien « Gérer mes cookies » ; pixels Meta/TikTok déplacés dans GTM (52e9017) ; RC/IF/ICE retirés des pieds de page, conservés dans mentions légales/JSON-LD/llms.txt (c24603c) ; politique de confidentialité mise à jour (837a1e1). Vérifié EN LIGNE sur /ar/inscription : refus = rien, accepter = Meta PageView + TikTok, clic = Lead LP-AR + Contact.
+- Reste (annule les « prochaine action » GTM plus haut) : Brahim : Meta Events Manager > Test events (PageView/Lead), pastille jaune TikTok, horaires + date de session, budget. Événements de test parasites possibles (LP-FR localhost, LP-AR) à ignorer. Offre Meta « Conversions API with Meta » refusée pour l'instant (touche tout le portefeuille business).
+- Non poussés (commits locaux mémoire/design) : c3f0fba, eaa5bef + modifs mémoire non commitées ; push sélectif code seulement sur « go ».
+- 11/12/2026 : benchmarks consignés ; plus de tâche autonome Claude sur le chemin critique, attente Brahim (horaires/session, profil WhatsApp Business, Test events, budget, 4 décisions site-contenu) et « go » push.
+
+## MAJ 11/12/2026 (soir : alignement, créas du test Meta 70 $)
+- Fait : alignement hubs/PILOTAGE ; synchro automatique (hooks SessionStart/SessionEnd, `pilotage_sync.py --ecrire --notifier`) ; benchmarks consignés ; Meta Test events lancé (non confirmé en direct, à recontrôler Vue d'ensemble) ; pastille TikTok = alerte générique « Missing events », rien à corriger ; pixel GBA site déjà associé au compte CM factory (530350684416382) ; noindex formation en ligne déjà en place ; aucun compte « GBA – Ads » (décision : ne pas en créer).
+- Décisions Brahim : budget test 70 $ (7 j, 5 $/j par variante FR vs darija, validé) ; destination = landings (/inscription, /ar/inscription), bouton = celui de Meta ; horaires matin 10h30-13h, après-midi 15h-17h30/18h ; prix barré 5 500 DH OK ; preuve « Noté 5/5 par nos élèves » (« 100 % satisfaites » refusé) ; Grok Video 1.5 Lite retenu (Seedance Mini écarté) ; clip 10 s.
+- Créas : design/deliverables/ads_test_2026-12/ (clips v5 10 s FR/AR, photos v4). Higgsfield : 20 crédits dépensés (solde ~480). Test = 2 variables : FR vs darija, clip vs photo.
+- Reste : musique (Meta Sound Collection conseillée) ; accord de la personne visible (IMG_1173, hero public) ; relecture darija ; revérifier note Google avant activation ; aligner landing sur « 100 % pratique » (sur accord) ; plan des brouillons de campagne à valider PUIS création dans Ads Manager (action par action) ; profil WhatsApp Business (Brahim, mobile) ; fiche Google à relire ; push seulement 2 commits mémoire/design (sur « go »).
+- Prochaine action : Brahim choisit la musique, puis Claude rédige le plan de campagne (textes principaux/titres, ciblage femmes 18-65 Casablanca +40 km, objectif Leads ou Trafic) pour validation.
+
+## MAJ 11/12/2026 (nuit : test Meta 70 $ LANCÉ)
+- Fait : landings alignées et déployées (a6c38b1) ; blocage MCP Meta levé par Brahim ; campagne 120250525712740641 (Trafic, CM factory 530350684416382) publiée ACTIVE sur « ok demarre » : 2 ensembles (FR 120250525714730641, darija 120250525714800641, 5 $/j chacun, femmes 18-65, Casablanca +40 km, pixel GBA site, vues de la landing), 4 pubs (clip v5 + photo v4 par langue), bouton En savoir plus, UTM. Clips sans musique (décision), case IA non cochée (décision Brahim, image réelle, accord de la personne confirmé), darija validé, note Google revérifiée 5,0 (21 avis). Pubs « IN_PROCESS » (revue Meta).
+- Reste : vérifier approbation des 4 pubs sous 24 h ; remplir campagnes/tracker.csv ; points à J+2 et J+7 (lecture seule, rien modifier sans accord) ; horaires fiche Google (affiche 09:00) ; profil WhatsApp Business (Brahim) ; push sélectif des 2 commits mémoire/design sur « go ».
+- Prochaine action : contrôle d'approbation des pubs (J+1), puis premier bilan à J+2.
+
+## MAJ 11/12/2026 (WhatsApp : textes + liens pré-remplis)
+- Fait : `campagnes/whatsapp-textes.md` (accueil, absence, réponses rapides FR/darija, étiquettes, qualification, relances) d'après messagerie Instagram ; `lib/whatsapp.ts` + 9 fichiers (header, menu, barre, flottant, footer, final-cta, sessions, hero, en-ligne FR/AR) : liens `wa.me` pré-remplis avec code `SITE-<LANG>-<EMPLACEMENT>`. tsc OK, non commité, non déployé.
+- Reste (Brahim) : date de session (horaires validés : lundi-vendredi, matin ou après-midi ; ceux d'Instagram périmés), relire darija, programme des 12 séances ; coller les textes dans l'app Business ; legal-content.ts corrigé (+212 7 08 27 69 86) ; llms.txt et llms-full corrigés aussi ; commit sur « go ».
+
+## MAJ 12/12/2026 (contrôle J+1)
+- Lecture seule Meta : les 4 pubs du test (FR/darija × clip v5/photo v4) sont ACTIVE (effective_status), donc approuvées. Tracker rempli (4 lignes, sans dépense : non relevée). Poussé sur origin/main : 6f167e8 (WhatsApp) puis c6eabbd (mémoire/design). Prochaine action : bilan J+2 (dépense, clics, vues landing, conversations WhatsApp par code LP-* / SITE-*).
