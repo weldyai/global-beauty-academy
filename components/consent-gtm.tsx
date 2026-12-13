@@ -26,9 +26,12 @@ const content = {
   },
 };
 
+const LANDING_REGEX = String.raw`/^\/(ar\/)?inscription(-chignons)?\/?$/`;
+
 const bootstrap = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-try{var c=localStorage.getItem('${STORAGE_KEY}');if(c==='granted'||c==='denied'){gtag('consent','update',{ad_storage:c,ad_user_data:c,ad_personalization:c,analytics_storage:c});}}catch(e){}
+var L=${LANDING_REGEX}.test(location.pathname),d=L?'granted':'denied';
+gtag('consent','default',{ad_storage:d,ad_user_data:d,ad_personalization:d,analytics_storage:d,wait_for_update:500});
+try{var c=localStorage.getItem('${STORAGE_KEY}');if(c==='denied'||(c==='granted'&&!L)){gtag('consent','update',{ad_storage:c,ad_user_data:c,ad_personalization:c,analytics_storage:c});}}catch(e){}
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`;
 
 export function ConsentGtm({ lang = "fr" }: { lang?: Lang }) {
@@ -36,6 +39,7 @@ export function ConsentGtm({ lang = "fr" }: { lang?: Lang }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
+    if (new RegExp(LANDING_REGEX.slice(1, -1)).test(window.location.pathname)) return;
     try {
       const stored = localStorage.getItem(STORAGE_KEY);
       if (stored !== "granted" && stored !== "denied") setVisible(true);
