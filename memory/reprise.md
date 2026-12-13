@@ -335,8 +335,13 @@ Historique ancien ; l'état à jour est dans memory/sujets/PILOTAGE.md.
 - Prochaine action : contrôle d'approbation des pubs (J+1), puis premier bilan à J+2.
 
 ## MAJ 11/12/2026 (WhatsApp : textes + liens pré-remplis)
-- Fait : `campagnes/whatsapp-textes.md` (accueil, absence, réponses rapides FR/darija, étiquettes, qualification, relances) d'après messagerie Instagram ; `lib/whatsapp.ts` + 9 fichiers (header, menu, barre, flottant, footer, final-cta, sessions, hero, en-ligne FR/AR) : liens `wa.me` pré-remplis avec code `SITE-<LANG>-<EMPLACEMENT>`. tsc OK, non commité, non déployé.
-- Reste (Brahim) : date de session (horaires validés : lundi-vendredi, matin ou après-midi ; ceux d'Instagram périmés), relire darija, programme des 12 séances ; coller les textes dans l'app Business ; legal-content.ts corrigé (+212 7 08 27 69 86) ; llms.txt et llms-full corrigés aussi ; commit sur « go ».
+- Fait : `campagnes/whatsapp-textes.md` (accueil, absence, réponses rapides FR/darija, étiquettes, qualification, relances) d'après messagerie Instagram ; `lib/whatsapp.ts` + 9 fichiers (header, menu, barre, flottant, footer, final-cta, sessions, hero, en-ligne FR/AR) : liens `wa.me` pré-remplis avec code `SITE-<LANG>-<EMPLACEMENT>`. tsc OK. Commité et poussé (origin/main 6f167e8, puis 0e8b43c tracker/reprise, 12/12) ; déploiement par le flux habituel de Brahim.
+- Reste (Brahim) : date de session (horaires validés : lundi-vendredi, matin ou après-midi ; ceux d'Instagram périmés), relire darija, programme des 12 séances ; coller les textes dans l'app Business ; legal-content.ts corrigé (+212 7 08 27 69 86) ; llms.txt et llms-full corrigés aussi.
 
 ## MAJ 12/12/2026 (contrôle J+1)
 - Lecture seule Meta : les 4 pubs du test (FR/darija × clip v5/photo v4) sont ACTIVE (effective_status), donc approuvées. Tracker rempli (4 lignes, sans dépense : non relevée). Poussé sur origin/main : 6f167e8 (WhatsApp) puis c6eabbd (mémoire/design). Prochaine action : bilan J+2 (dépense, clics, vues landing, conversations WhatsApp par code LP-* / SITE-*).
+
+## MAJ 12/12/2026 (clôture de session)
+- Fait : WhatsApp (textes + liens codés) poussé ; main local aligné sur origin/main ; worktree et branche de sauvegarde supprimés ; campagne live, 4 pubs approuvées, tracker rempli.
+- En cours : test Meta 70 $ (campagne 120250525712740641).
+- Prochaine action (13/12/2026) : bilan J+2 en lecture seule (dépense, clics, vues landing, conversations WhatsApp par code). Brahim : coller textes dans WhatsApp Business, donner date de session, relire darija, programme des 12 séances.
