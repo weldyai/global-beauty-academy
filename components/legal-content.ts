@@ -39,7 +39,7 @@ export const company = {
 };
 
 const updated = { fr: "Dernière mise à jour : 8 décembre 2026", ar: "آخر تحديث: 8 دجنبر 2026" };
-const updatedPrivacy = { fr: "Dernière mise à jour : 11 décembre 2026", ar: "آخر تحديث: 11 دجنبر 2026" };
+const updatedPrivacy = { fr: "Dernière mise à jour : 13 décembre 2026", ar: "آخر تحديث: 13 دجنبر 2026" };
 
 export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
   "mentions-legales": {
@@ -297,8 +297,8 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "Mesure publicitaire (Meta Pixel, TikTok Pixel, Google Tag Manager)",
           p: [
-            "Le site utilise Google Tag Manager pour charger le Meta Pixel (Meta Platforms) et le TikTok Pixel (TikTok) afin de mesurer l'efficacité de nos annonces Facebook, Instagram et TikTok (visites de page, clics sur le bouton WhatsApp). Ces outils ne sont activés qu'après votre accord : à votre première visite, un bandeau vous permet d'accepter ou de refuser ces cookies publicitaires. En cas de refus, aucun pixel publicitaire n'est chargé.",
-            "Si vous acceptez, Meta et TikTok peuvent déposer des cookies et traiter des données de navigation selon leur propre politique. Pour modifier votre choix à tout moment, cliquez sur « Gérer mes cookies » en bas de page : le bandeau s'affichera de nouveau. Vous pouvez aussi gérer ces cookies depuis votre compte Meta ou TikTok.",
+            "Le site utilise Google Tag Manager pour charger le Meta Pixel (Meta Platforms) et le TikTok Pixel (TikTok) afin de mesurer l'efficacité de nos annonces Facebook, Instagram et TikTok (visites de page, clics sur le bouton WhatsApp). Sur les pages d'information du site, ces outils ne sont activés qu'après votre accord : à votre première visite, un bandeau vous permet d'accepter ou de refuser ces cookies publicitaires. En cas de refus, aucun pixel publicitaire n'est chargé. Sur les pages d'inscription (accessibles depuis nos annonces), ces outils sont actifs dès votre arrivée, sans bandeau, sauf si vous avez déjà refusé ces cookies : vous pouvez vous y opposer à tout moment (voir ci-dessous).",
+            "Si vous acceptez, Meta et TikTok peuvent déposer des cookies et traiter des données de navigation selon leur propre politique. Pour refuser ou modifier votre choix à tout moment, y compris sur les pages d'inscription, cliquez sur « Gérer mes cookies » en bas de page : le bandeau s'affichera. Vous pouvez aussi gérer ces cookies depuis votre compte Meta ou TikTok.",
           ],
         },
         {
@@ -338,8 +338,8 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "القياس الإشهاري (Meta Pixel)",
           p: [
-            "يستعمل الموقع Google Tag Manager لتحميل Meta Pixel (شركة Meta Platforms) وTikTok Pixel (شركة TikTok) بهدف قياس فعالية إعلاناتنا على فيسبوك وإنستغرام وتيك توك (زيارات الصفحة، النقر على زر واتساب). لا تُفعَّل هذه الأدوات إلا بعد موافقتك: عند أول زيارة يتيح لك شريط الكوكيز قبول هذه الكوكيز الإشهارية أو رفضها. في حالة الرفض لا يتم تحميل أي بيكسل إشهاري.",
-            "إذا قبلتِ، قد تضع Meta وTikTok كوكيز وتعالجان معطيات التصفح وفق سياستهما الخاصة. لتغيير اختيارك في أي وقت، اضغطي على « إدارة الكوكيز » أسفل الصفحة وسيظهر الشريط من جديد. يمكنك أيضا إدارة هذه الكوكيز من حسابك في Meta أو TikTok.",
+            "يستعمل الموقع Google Tag Manager لتحميل Meta Pixel (شركة Meta Platforms) وTikTok Pixel (شركة TikTok) بهدف قياس فعالية إعلاناتنا على فيسبوك وإنستغرام وتيك توك (زيارات الصفحة، النقر على زر واتساب). في صفحات المعلومات بالموقع لا تُفعَّل هذه الأدوات إلا بعد موافقتك: عند أول زيارة يتيح لك شريط الكوكيز قبول هذه الكوكيز الإشهارية أو رفضها. في حالة الرفض لا يتم تحميل أي بيكسل إشهاري. أما في صفحات التسجيل (التي تصلين إليها من إعلاناتنا) فتكون هذه الأدوات مفعّلة منذ وصولك دون شريط، ما لم تكوني قد رفضتِ هذه الكوكيز سابقا، ويمكنك الاعتراض في أي وقت (انظري أدناه).",
+            "إذا قبلتِ، قد تضع Meta وTikTok كوكيز وتعالجان معطيات التصفح وفق سياستهما الخاصة. لرفض هذه الكوكيز أو تغيير اختيارك في أي وقت، بما في ذلك في صفحات التسجيل، اضغطي على « إدارة الكوكيز » أسفل الصفحة وسيظهر الشريط. يمكنك أيضا إدارة هذه الكوكيز من حسابك في Meta أو TikTok.",
           ],
         },
         {
