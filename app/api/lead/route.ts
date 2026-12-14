@@ -48,7 +48,9 @@ async function send_meta_event(lead: LeadInput, request: NextRequest): Promise<v
       signal: AbortSignal.timeout(TIMEOUT_MS),
     },
   );
-  if (!response.ok) console.error("meta_capi_error", response.status, await response.text());
+  const body = await response.text();
+  if (!response.ok) console.error("meta_capi_error", response.status, body);
+  else console.log("meta_capi_ok", response.status, body.slice(0, 300));
 }
 
 async function send_to_sheet(lead: LeadInput, qualified: boolean): Promise<void> {
