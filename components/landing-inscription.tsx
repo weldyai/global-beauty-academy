@@ -301,7 +301,7 @@ function CtaButton({ lang, label, className = "", message, code }: { lang: Lang;
         className="absolute inset-[-100%] animate-[spin_2.4s_linear_infinite] bg-[conic-gradient(from_0deg,transparent_0deg,transparent_200deg,#25D366_300deg,#b6ffd2_345deg,transparent_360deg)] motion-reduce:animate-none"
       />
     <ShimmerButton
-      type="button"
+      href={href}
       onClick={() => {
         try {
           if (!sessionStorage.getItem("gba_lead_sent")) {
@@ -311,7 +311,6 @@ function CtaButton({ lang, label, className = "", message, code }: { lang: Lang;
         } catch {
           (window.dataLayer ??= []).push({ event: "gba_lead", content_name: code });
         }
-        setTimeout(() => window.location.assign(href), 200);
       }}
       background="linear-gradient(135deg, #d4af37 0%, #ca8a04 100%)"
       shimmerColor="#25D366"

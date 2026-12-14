@@ -10,6 +10,7 @@ export interface ShimmerButtonProps extends ComponentPropsWithoutRef<"button"> {
   background?: string
   className?: string
   children?: React.ReactNode
+  href?: string
 }
 
 export const ShimmerButton = React.forwardRef<
@@ -25,12 +26,15 @@ export const ShimmerButton = React.forwardRef<
       background = "rgba(0, 0, 0, 1)",
       className,
       children,
+      href,
       ...props
     },
     ref
   ) => {
+    const Comp = (href ? "a" : "button") as "button"
     return (
-      <button
+      <Comp
+        {...(href ? { href } : {})}
         style={
           {
             "--spread": "90deg",
@@ -46,7 +50,7 @@ export const ShimmerButton = React.forwardRef<
           "transform-gpu transition-transform duration-300 ease-in-out active:translate-y-px",
           className
         )}
-        ref={ref}
+        ref={ref as React.Ref<never>}
         {...props}
       >
         {/* spark container */}
@@ -88,7 +92,7 @@ export const ShimmerButton = React.forwardRef<
             "absolute inset-(--cut) -z-20 [border-radius:var(--radius)] [background:var(--bg)]"
           )}
         />
-      </button>
+      </Comp>
     )
   }
 )
