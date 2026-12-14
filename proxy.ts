@@ -14,7 +14,7 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  if (pathname === "/inscription" || pathname === "/ar/inscription") {
+  if (pathname === "/inscription" || pathname === "/ar/inscription" || pathname === "/inscription-form" || pathname === "/ar/inscription-form") {
     return NextResponse.next();
   }
 

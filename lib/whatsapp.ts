@@ -1,4 +1,4 @@
-const NUMBER = "212708276986";
+export const NUMBER = "212708276986";
 
 const messages = {
   fr: "Bonjour, je souhaite des informations sur la formation Makeup Artist",

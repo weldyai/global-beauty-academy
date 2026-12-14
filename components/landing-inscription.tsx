@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Award, GraduationCap, CalendarCheck, CalendarDays, Camera, ChevronDown, ChevronLeft, ChevronRight, ListChecks, Heart, House, Lightbulb, MapPin, Palette, Quote, Sparkles, Star, Sun, TrendingUp, Users, Wallet, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
+import { LeadForm } from "@/components/lead-form";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { LegalLinks } from "@/components/legal-links";
 
@@ -290,8 +291,8 @@ function WhatsAppIcon({ className = "" }: { className?: string }) {
   );
 }
 
-function CtaButton({ lang, label, className = "", message, code }: { lang: Lang; label: string; className?: string; message: string; code: string }) {
-  const href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${message} (${code})`)}`;
+function CtaButton({ lang, label, className = "", message, code, form_mode = false }: { lang: Lang; label: string; className?: string; message: string; code: string; form_mode?: boolean }) {
+  const href = form_mode ? "#formulaire" : `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${message} (${code})`)}`;
   return (
     <span
       className={`relative mx-auto flex overflow-hidden rounded-full p-[3px] shadow-[0_0_26px_rgba(37,211,102,0.55)] ${className.includes("w-full") ? "w-full max-w-md" : "w-fit"}`}
@@ -303,6 +304,7 @@ function CtaButton({ lang, label, className = "", message, code }: { lang: Lang;
     <ShimmerButton
       href={href}
       onClick={() => {
+        if (form_mode) return;
         try {
           if (!sessionStorage.getItem("gba_lead_sent")) {
             (window.dataLayer ??= []).push({ event: "gba_lead", content_name: code });
@@ -387,7 +389,7 @@ function Lightbox({ lang, index, onChange }: { lang: Lang; index: number | null;
   );
 }
 
-function StickyCta({ lang, show, message, code }: { lang: Lang; show: boolean; message: string; code: string }) {
+function StickyCta({ lang, show, message, code, form_mode = false }: { lang: Lang; show: boolean; message: string; code: string; form_mode?: boolean }) {
   const t = content[lang];
   return (
     <div
@@ -395,13 +397,13 @@ function StickyCta({ lang, show, message, code }: { lang: Lang; show: boolean; m
       className={`fixed inset-x-0 bottom-0 z-40 border-t border-primary/20 bg-background/95 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur transition-transform duration-300 ${show ? "translate-y-0" : "translate-y-full"}`}
     >
       <div className={show ? "" : "pointer-events-none invisible"}>
-        <CtaButton lang={lang} label={t.cta} message={message} code={code} className="w-full max-w-md py-3" />
+        <CtaButton lang={lang} label={t.cta} message={message} code={code} form_mode={form_mode} className="w-full max-w-md py-3" />
       </div>
     </div>
   );
 }
 
-export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang; formation?: "makeup" | "chignons" }) {
+export function LandingInscription({ lang, formation = "makeup", form_mode = false }: { lang: Lang; formation?: "makeup" | "chignons"; form_mode?: boolean }) {
   const isChignons = formation === "chignons";
   const base = isChignons ? { ...content[lang], ...chignonsContent[lang] } : content[lang];
   const month = useSyncExternalStore(
@@ -490,7 +492,7 @@ export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang;
               </div>
               {t.perSession && <p className="mt-1 text-sm font-medium text-primary/90">{t.perSession}</p>}
               <div ref={heroCtaRef} className="mt-6">
-                <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
+                <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} form_mode={form_mode} />
               </div>
               <p className="mt-3 text-xs text-muted-foreground">{t.ctaNote}</p>
             </BlurFade>
@@ -664,7 +666,7 @@ export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang;
           </BlurFade>
           <IconCards items={t.benefits} icons={benefitIcons} cols="sm:grid-cols-4" />
           <div ref={midCtaRef} className="mt-10 flex justify-center">
-            <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
+            <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} form_mode={form_mode} />
           </div>
         </section>
 
@@ -723,8 +725,14 @@ export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang;
           <BlurFade>
             <h2 className="font-heading text-2xl font-semibold md:text-3xl">{t.finalTitle}</h2>
             <p className="mx-auto mt-3 max-w-md text-muted-foreground">{t.finalText}</p>
-            <div ref={finalCtaRef} className="mt-8">
-              <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
+            <div ref={finalCtaRef} id={form_mode ? "formulaire" : undefined} className="mt-8 scroll-mt-6">
+              {form_mode ? (
+                <div className="mx-auto max-w-md text-start">
+                  <LeadForm lang={lang} source={`LP-${lang.toUpperCase()}-FORM`} />
+                </div>
+              ) : (
+                <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
+              )}
             </div>
           </BlurFade>
         </section>
@@ -738,7 +746,7 @@ export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang;
       </footer>
 
       <Lightbox lang={lang} index={lightbox} onChange={setLightbox} />
-      <StickyCta lang={lang} show={!ctaVisible && lightbox === null} message={t.message} code={t.code} />
+      <StickyCta lang={lang} show={!ctaVisible && lightbox === null} message={t.message} code={t.code} form_mode={form_mode} />
     </>
   );
 }
