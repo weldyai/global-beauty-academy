@@ -6,6 +6,7 @@ export type LeadGoal = "metier" | "complement" | "renseignement";
 export interface LeadInput {
   first_name: string;
   phone: string;
+  email?: string;
   city: LeadCity;
   slot: LeadSlot;
   goal: LeadGoal;
@@ -30,6 +31,8 @@ export function normalize_phone(raw: string): string | null {
   return /^212[5-7]\d{8}$/.test(digits) ? digits : null;
 }
 
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
 function clean(value: unknown, max: number): string {
   return typeof value === "string" ? value.trim().slice(0, max) : "";
 }
@@ -39,6 +42,8 @@ export function parse_lead(body: unknown): LeadInput | null {
   const raw = body as Record<string, unknown>;
   const first_name = clean(raw.first_name, 60);
   const phone = normalize_phone(clean(raw.phone, 30));
+  const email_raw = clean(raw.email, 120).toLowerCase();
+  const email = EMAIL_PATTERN.test(email_raw) ? email_raw : undefined;
   const city = CITIES.find((c) => c === raw.city);
   const slot = SLOTS.find((s) => s === raw.slot);
   const goal = GOALS.find((g) => g === raw.goal) ?? "renseignement";
@@ -48,6 +53,7 @@ export function parse_lead(body: unknown): LeadInput | null {
   return {
     first_name,
     phone,
+    email,
     city,
     slot,
     goal,

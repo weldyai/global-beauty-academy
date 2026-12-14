@@ -25,6 +25,7 @@ async function send_meta_event(lead: LeadInput, request: NextRequest): Promise<v
         event_source_url: request.headers.get("referer") ?? undefined,
         user_data: {
           ph: [sha256(lead.phone)],
+          em: lead.email ? [sha256(lead.email)] : undefined,
           fn: [sha256(lead.first_name)],
           ct: [sha256("casablanca")],
           country: [sha256("ma")],
@@ -63,6 +64,7 @@ async function send_to_sheet(lead: LeadInput, qualified: boolean): Promise<void>
       lang: lead.lang,
       first_name: lead.first_name,
       phone: lead.phone,
+      email: lead.email ?? "",
       city: lead.city,
       slot: lead.slot,
       goal: lead.goal,

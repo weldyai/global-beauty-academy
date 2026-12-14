@@ -11,6 +11,7 @@ const copy = {
     first_name: "Prénom",
     phone: "Numéro WhatsApp",
     phone_hint: "Ex. 06 12 34 56 78",
+    email: "E-mail (facultatif)",
     city: "Ville",
     cities: { casablanca: "Casablanca", autre: "Autre ville" },
     slot: "Créneau souhaité",
@@ -36,6 +37,7 @@ const copy = {
     first_name: "الاسم الشخصي",
     phone: "رقم الواتساب",
     phone_hint: "مثال 06 12 34 56 78",
+    email: "البريد الإلكتروني (اختياري)",
     city: "المدينة",
     cities: { casablanca: "الدار البيضاء", autre: "مدينة أخرى" },
     slot: "الوقت المناسب ليك",
@@ -83,6 +85,7 @@ export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
         body: JSON.stringify({
           first_name: name,
           phone: form.get("phone"),
+          email: form.get("email"),
           city: form.get("city") as LeadCity,
           slot: form.get("slot") as LeadSlot,
           goal: form.get("goal") as LeadGoal,
@@ -161,6 +164,10 @@ export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
       <div>
         <label htmlFor="lf_phone" className={label}>{t.phone}</label>
         <input id="lf_phone" name="phone" type="tel" inputMode="tel" required autoComplete="tel" placeholder={t.phone_hint} dir="ltr" className={field} />
+      </div>
+      <div>
+        <label htmlFor="lf_email" className={label}>{t.email}</label>
+        <input id="lf_email" name="email" type="email" inputMode="email" maxLength={120} autoComplete="email" dir="ltr" className={field} />
       </div>
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
