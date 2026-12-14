@@ -15,9 +15,9 @@ const pathIcons = [Heart, Sparkles, House, Camera];
 const methodIcons = [Lightbulb, ListChecks, Users];
 
 const googleReviews = [
-  { name: "Yasmine P.", text: "C'était une formation complète et une expérience intéressante à Global Beauty Academy." },
-  { name: "Bouchra E.", text: "L'école est magnifique… elle nous explique toutes les méthodes de travail." },
-  { name: "Farida Z.", text: "Une formation de qualité, pertinente et professionnelle." },
+  { name: "Yasmine P.", text: "C'était une formation complète et une expérience intéressante à Global Beauty Academy.", ar: "كان تكوينا كاملا وتجربة مثيرة للاهتمام فـ Global Beauty Academy." },
+  { name: "Bouchra E.", text: "L'école est magnifique… elle nous explique toutes les méthodes de travail.", ar: "المدرسة رائعة… كتشرح لينا جميع طرق الخدمة." },
+  { name: "Farida Z.", text: "Une formation de qualité, pertinente et professionnelle.", ar: "تكوين ذو جودة، مناسب ومحترف." },
 ];
 
 const gallery = ["IMG_1167", "IMG_1170", "IMG_1175", "IMG_4926", "IMG_4980", "IMG_4932", "IMG_8977", "IMG_8158", "IMG_8156"];
@@ -604,6 +604,11 @@ export function LandingInscription({ lang, formation = "makeup" }: { lang: Lang;
                   <blockquote dir="ltr" lang="fr" className="text-left text-sm leading-relaxed text-foreground/90">
                     « {rv.text} »
                   </blockquote>
+                  {lang === "ar" && (
+                    <p lang="ar" dir="rtl" className="mt-3 border-t border-primary/15 pt-3 text-sm leading-relaxed text-foreground/90">
+                      <span className="text-xs text-muted-foreground">ترجمة : </span>« {rv.ar} »
+                    </p>
+                  )}
                   <figcaption className="mt-4 text-xs text-muted-foreground">
                     <span className="font-semibold text-foreground">{rv.name}</span> · {t.reviewsSource}
                   </figcaption>
