@@ -22,5 +22,5 @@ export const metadata: Metadata = {
 };
 
 export default function InscriptionArPage() {
-  return <LandingInscription lang="ar" />;
+  return <LandingInscription lang="ar" form_mode />;
 }
