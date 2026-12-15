@@ -24,8 +24,10 @@ const CITIES: LeadCity[] = ["casablanca", "autre"];
 const GOALS: LeadGoal[] = ["metier", "complement", "renseignement"];
 
 export function normalize_phone(raw: string): string | null {
-  let digits = raw.replace(/\D/g, "");
+  const latin = raw.replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0));
+  let digits = latin.replace(/\D/g, "");
   if (digits.startsWith("00")) digits = digits.slice(2);
+  if (digits.startsWith("2120") && digits.length === 13) digits = `212${digits.slice(4)}`;
   if (digits.length === 10 && digits.startsWith("0")) digits = `212${digits.slice(1)}`;
   else if (digits.length === 9) digits = `212${digits}`;
   return /^212[5-7]\d{8}$/.test(digits) ? digits : null;

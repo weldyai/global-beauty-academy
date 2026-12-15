@@ -7,7 +7,7 @@ import type { LeadCity, LeadGoal, LeadLang, LeadSlot } from "@/lib/lead";
 const copy = {
   fr: {
     title: "Vérifiez votre place",
-    intro: "4 questions, 30 secondes. Nous vous répondons ensuite sur WhatsApp.",
+    intro: "4 questions, 30 secondes. Nous vous écrivons ensuite sur WhatsApp pour confirmer votre place.",
     first_name: "Prénom",
     phone: "Numéro WhatsApp",
     phone_hint: "Ex. 06 12 34 56 78",
@@ -24,16 +24,17 @@ const copy = {
     submit: "Vérifier ma place",
     sending: "Envoi…",
     error: "Une erreur est survenue. Vérifiez vos informations et réessayez.",
-    ok_title: "Merci, votre demande est enregistrée",
-    ok_text: "Dernière étape : écrivez-nous sur WhatsApp pour réserver votre place.",
-    ok_cta: "Continuer sur WhatsApp",
+    error_phone: "Numéro invalide. Exemple : 06 12 34 56 78 ou +212 6 12 34 56 78.",
+    ok_title: "Merci, votre place est en cours de vérification",
+    ok_text: "nous vous écrivons très vite sur WhatsApp pour confirmer votre place. Pas besoin de nous écrire.",
+    ok_cta: "Écrire à l'académie maintenant (facultatif)",
     out_title: "Merci pour votre intérêt",
     out_text: "Les formations ont lieu à Casablanca. Nous vous écrirons si une session s'ouvre dans votre ville.",
     wa_message: (name: string, code: string) => `Bonjour, je m'appelle ${name} et je souhaite réserver ma place pour la formation Makeup Artist (${code})`,
   },
   ar: {
     title: "تأكدي من بلاصتك",
-    intro: "4 أسئلة، 30 ثانية. من بعد غادي نجاوبوك فواتساب.",
+    intro: "4 أسئلة، 30 ثانية. من بعد غادي نكتبو ليك فواتساب باش نأكدو ليك بلاصتك.",
     first_name: "الاسم الشخصي",
     phone: "رقم الواتساب",
     phone_hint: "مثال 06 12 34 56 78",
@@ -50,9 +51,10 @@ const copy = {
     submit: "تأكدي من بلاصتي",
     sending: "كنصيفطو…",
     error: "وقع مشكل. تأكدي من المعلومات وعاودي.",
-    ok_title: "شكرا، الطلب ديالك تسجل",
-    ok_text: "المرحلة الأخيرة: كتبي لينا فواتساب باش نحجزو ليك بلاصتك.",
-    ok_cta: "كملي فواتساب",
+    error_phone: "الرقم ماشي صحيح. مثال: 06 12 34 56 78 أو +212 6 12 34 56 78.",
+    ok_title: "شكرا، كنتأكدو من بلاصتك",
+    ok_text: "غادي نكتبو ليك فواتساب فأقرب وقت باش نأكدو ليك بلاصتك. ما خاصك تكتبي لينا.",
+    ok_cta: "كتبي للأكاديمية دابا (اختياري)",
     out_title: "شكرا على اهتمامك",
     out_text: "التكوينات كاينة فالدار البيضاء. غادي نكتبو ليك إلا تحلات حصة فمدينتك.",
     wa_message: (name: string, code: string) => `السلام، سميتي ${name} وبغيت نحجز بلاصتي فتكوين Makeup Artist (${code})`,
@@ -63,7 +65,7 @@ function read_cookie(name: string): string | undefined {
   return document.cookie.split("; ").find((row) => row.startsWith(`${name}=`))?.split("=")[1];
 }
 
-type Status = "idle" | "sending" | "error" | "qualified" | "out_of_zone";
+type Status = "idle" | "sending" | "error" | "error_phone" | "qualified" | "out_of_zone";
 
 export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
   const t = copy[lang];
@@ -90,7 +92,7 @@ export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
           slot: form.get("slot") as LeadSlot,
           goal: form.get("goal") as LeadGoal,
           consent: true,
-          website: form.get("website"),
+          website: form.get("hp_url"),
           lang,
           source,
           event_id,
@@ -98,9 +100,9 @@ export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
           fbc: read_cookie("_fbc"),
         }),
       });
-      const result = (await response.json()) as { ok: boolean; qualified?: boolean };
+      const result = (await response.json()) as { ok: boolean; qualified?: boolean; error?: string };
       if (!response.ok || !result.ok) {
-        setStatus("error");
+        setStatus(result.error === "phone" ? "error_phone" : "error");
         return;
       }
       setFirstName(name);
@@ -126,7 +128,7 @@ export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
         <p className="mt-2 text-sm text-foreground/80">{first_name}, {t.ok_text}</p>
         <a
           href={wa_href}
-          className="mt-5 inline-flex w-full items-center justify-center rounded-full bg-[#25D366] px-6 py-4 text-base font-bold text-[#141138]"
+          className="mt-5 inline-flex w-full items-center justify-center rounded-full border border-primary/40 px-6 py-3 text-sm font-semibold text-foreground"
         >
           {t.ok_cta}
         </a>
@@ -155,7 +157,7 @@ export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
         <p className="mt-1 text-sm text-foreground/80">{t.intro}</p>
       </div>
       <div className="hidden" aria-hidden>
-        <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+        <input type="text" name="hp_url" tabIndex={-1} autoComplete="off" />
       </div>
       <div>
         <label htmlFor="lf_first_name" className={label}>{t.first_name}</label>
@@ -197,7 +199,9 @@ export function LeadForm({ lang, source }: { lang: LeadLang; source: string }) {
       <p className="text-xs leading-relaxed text-foreground/80">
         {t.consent} <a href={t.privacy_href} className="underline">{t.privacy}</a>
       </p>
-      {status === "error" && <p role="alert" className="text-sm text-destructive">{t.error}</p>}
+      {(status === "error" || status === "error_phone") && (
+        <p role="alert" className="text-sm text-destructive">{status === "error_phone" ? t.error_phone : t.error}</p>
+      )}
       <button
         type="submit"
         disabled={status === "sending"}

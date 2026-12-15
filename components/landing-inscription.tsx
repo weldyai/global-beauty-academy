@@ -291,7 +291,8 @@ function WhatsAppIcon({ className = "" }: { className?: string }) {
   );
 }
 
-function CtaButton({ lang, label, className = "", message, code, form_mode = false }: { lang: Lang; label: string; className?: string; message: string; code: string; form_mode?: boolean }) {
+function CtaButton({ lang, label: label_prop, className = "", message, code, form_mode = false }: { lang: Lang; label: string; className?: string; message: string; code: string; form_mode?: boolean }) {
+  const label = form_mode ? (lang === "ar" ? "تأكدي من بلاصتك" : "Vérifier ma place") : label_prop;
   const href = form_mode ? "#formulaire" : `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${message} (${code})`)}`;
   return (
     <span
@@ -319,7 +320,7 @@ function CtaButton({ lang, label, className = "", message, code, form_mode = fal
       shimmerSize="0.1em"
       className={`relative w-full gap-2.5 px-8 py-4 text-base font-bold text-[#141138] ${className}`}
     >
-      <WhatsAppIcon className="size-6 shrink-0" />
+      {!form_mode && <WhatsAppIcon className="size-6 shrink-0" />}
       {label}
     </ShimmerButton>
     </span>
@@ -491,10 +492,18 @@ export function LandingInscription({ lang, formation = "makeup", form_mode = fal
                 <span className="whitespace-nowrap text-lg text-muted-foreground line-through">{t.priceBefore}</span>
               </div>
               {t.perSession && <p className="mt-1 text-sm font-medium text-primary/90">{t.perSession}</p>}
-              <div ref={heroCtaRef} className="mt-6">
-                <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} form_mode={form_mode} />
-              </div>
-              <p className="mt-3 text-xs text-muted-foreground">{t.ctaNote}</p>
+              {form_mode ? (
+                <div ref={heroCtaRef} id="formulaire" className="mx-auto mt-6 max-w-md scroll-mt-4 text-start">
+                  <LeadForm lang={lang} source={`LP-${lang.toUpperCase()}-FORM`} />
+                </div>
+              ) : (
+                <>
+                  <div ref={heroCtaRef} className="mt-6">
+                    <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
+                  </div>
+                  <p className="mt-3 text-xs text-muted-foreground">{t.ctaNote}</p>
+                </>
+              )}
             </BlurFade>
             {!isChignons && <BlurFade delay={0.35} className="w-full max-w-xl">
               <div className="relative mt-10 aspect-[4/3] w-full overflow-hidden rounded-2xl border border-primary/10">
@@ -725,14 +734,8 @@ export function LandingInscription({ lang, formation = "makeup", form_mode = fal
           <BlurFade>
             <h2 className="font-heading text-2xl font-semibold md:text-3xl">{t.finalTitle}</h2>
             <p className="mx-auto mt-3 max-w-md text-muted-foreground">{t.finalText}</p>
-            <div ref={finalCtaRef} id={form_mode ? "formulaire" : undefined} className="mt-8 scroll-mt-6">
-              {form_mode ? (
-                <div className="mx-auto max-w-md text-start">
-                  <LeadForm lang={lang} source={`LP-${lang.toUpperCase()}-FORM`} />
-                </div>
-              ) : (
-                <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} />
-              )}
+            <div ref={finalCtaRef} className="mt-8">
+              <CtaButton lang={lang} label={t.cta} message={t.message} code={t.code} form_mode={form_mode} />
             </div>
           </BlurFade>
         </section>
