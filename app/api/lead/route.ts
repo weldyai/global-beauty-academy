@@ -55,7 +55,7 @@ async function send_meta_event(lead: LeadInput, request: NextRequest): Promise<v
 
 async function send_to_sheet(lead: LeadInput, qualified: boolean): Promise<void> {
   const url = process.env.LEADS_SHEET_WEBHOOK_URL;
-  if (!url) return;
+  if (!url) throw new Error(`sheet_webhook_missing event_id=${lead.event_id}`);
   const response = await fetch(url, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -74,7 +74,10 @@ async function send_to_sheet(lead: LeadInput, qualified: boolean): Promise<void>
     }),
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
-  if (!response.ok) console.error("sheet_webhook_error", response.status);
+  const result = (await response.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
+  if (!response.ok || !result?.ok) {
+    throw new Error(`sheet_webhook_error status=${response.status} error=${result?.error ?? "unknown"} event_id=${lead.event_id}`);
+  }
 }
 
 export async function POST(request: NextRequest) {

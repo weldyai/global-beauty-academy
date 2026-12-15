@@ -50,16 +50,26 @@ const DEPOSIT_URL = "https://www.globalbeautyacademy.ma/api/lead/deposit";
 
 function on_edit_deposit(e) {
   const sheet = e.range.getSheet();
-  if (sheet.getIndex() !== 1 || e.range.getRow() < 2) return;
+  if (sheet.getIndex() !== 1) return;
   const headers = ensure_headers_(sheet);
   const amount_col = headers.indexOf("acompte_dh") + 1;
-  if (e.range.getColumn() !== amount_col) return;
+  if (e.range.getColumn() > amount_col || e.range.getLastColumn() < amount_col) return;
 
-  const row = e.range.getRow();
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const first_row = Math.max(e.range.getRow(), 2);
+    for (let row = first_row; row <= e.range.getLastRow(); row++) send_deposit_(sheet, headers, row);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function send_deposit_(sheet, headers, row) {
   const read = (name) => sheet.getRange(row, headers.indexOf(name) + 1).getValue();
   const amount = Number(read("acompte_dh"));
   const sent_cell = sheet.getRange(row, headers.indexOf("meta_acompte") + 1);
-  if (!(amount > 0) || sent_cell.getValue()) return;
+  if (!(amount > 0) || String(sent_cell.getValue()).indexOf("envoye") === 0) return;
 
   const secret = PropertiesService.getScriptProperties().getProperty("DEPOSIT_SECRET");
   if (!secret) return sent_cell.setValue("erreur: DEPOSIT_SECRET absent");
