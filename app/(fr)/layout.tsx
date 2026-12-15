@@ -22,8 +22,8 @@ const siteUrl = "https://www.globalbeautyacademy.ma";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Formation Makeup Artist Casablanca | Global Beauty Academy",
-    template: "%s | Global Beauty Academy",
+    default: "Global Beauty Academy Casablanca | École Maquillage & Chignons",
+    template: "%s | GBA Casablanca",
   },
   description:
     "Formation Makeup Artist à Casablanca (Sidi Maarouf), certificat GBA, 4 500 DH, 12 séances, groupes de 6 élèves. Session chaque mois, du lundi au vendredi. Chignons en option.",
@@ -73,6 +73,7 @@ const webSiteLd = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
+  "@id": `${siteUrl}/#organization`,
   name: "Global Beauty Academy",
   alternateName: "GBA",
   legalName: "Global Beauty Academy SARL",
@@ -95,41 +96,7 @@ const jsonLd = {
     longitude: -7.6495321,
   },
   areaServed: ["Casablanca", "Rabat", "Marrakech", "Maroc"],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Formations Global Beauty Academy",
-    itemListElement: [
-      {
-        "@type": "Course",
-        name: "Maquillage Professionnel (Makeup Artist)",
-        description: "Formation phare, 12 séances, groupes de 6 élèves, session chaque mois du lundi au vendredi, certificat GBA.",
-        offers: {
-          "@type": "Offer",
-          price: "4500",
-          priceCurrency: "MAD",
-          availability: "https://schema.org/LimitedAvailability",
-        },
-      },
-      {
-        "@type": "Course",
-        name: "Hairstyle : chignons",
-        description: "Formation chignons, 10 séances.",
-        offers: {
-          "@type": "Offer",
-          price: "3000",
-          priceCurrency: "MAD",
-          availability: "https://schema.org/LimitedAvailability",
-        },
-      },
-    ],
-  },
   hasMap: "https://www.google.com/maps?cid=8559074135449049401",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    bestRating: "5",
-    ratingCount: "21",
-  },
   telephone: "+212708276986",
   contactPoint: {
     "@type": "ContactPoint",

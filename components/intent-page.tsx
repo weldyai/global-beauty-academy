@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { LegalLinks } from "@/components/legal-links";
+import { orgId, organizationRatingLd } from "@/lib/schema";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import { company } from "@/components/legal-content";
 import { guidePath, guides, type GuideLang } from "@/components/guides-content";
 import { intentDates, intentPath, intents, type IntentSlug } from "@/components/intent-content";
@@ -10,6 +12,7 @@ const mapsUrl = "https://www.google.com/maps?cid=8559074135449049401";
 
 const provider = {
   "@type": "EducationalOrganization",
+  "@id": orgId,
   name: company.name,
   url: siteUrl,
   sameAs: [
@@ -23,10 +26,22 @@ const provider = {
 const otherOf = (slug: IntentSlug): IntentSlug =>
   slug === "formation-maquillage-casablanca" ? "formation-chignons-casablanca" : "formation-maquillage-casablanca";
 
+const metaTitles: Record<IntentSlug, Record<GuideLang, string>> = {
+  "formation-maquillage-casablanca": {
+    fr: "Formation Maquillage Casablanca : 12 séances",
+    ar: "تكوين المكياج الاحترافي بالدار البيضاء (12 حصة)",
+  },
+  "formation-chignons-casablanca": {
+    fr: "Formation Chignons Casablanca : 10 séances",
+    ar: "تكوين الشينيون بالدار البيضاء (10 حصص)",
+  },
+};
+
 export function intentMetadata(slug: IntentSlug, lang: GuideLang): Metadata {
   const c = intents[slug][lang];
+  const metaTitle = metaTitles[slug][lang];
   return {
-    title: c.title,
+    title: metaTitle,
     description: c.description,
     alternates: {
       canonical: intentPath(slug, lang),
@@ -37,7 +52,7 @@ export function intentMetadata(slug: IntentSlug, lang: GuideLang): Metadata {
       locale: lang === "ar" ? "ar_MA" : "fr_MA",
       url: `${siteUrl}${intentPath(slug, lang)}`,
       siteName: company.name,
-      title: c.title,
+      title: metaTitle,
       description: c.description,
       images: [{ url: "/og-image.png", width: 1200, height: 630, alt: company.name }],
     },
@@ -46,7 +61,6 @@ export function intentMetadata(slug: IntentSlug, lang: GuideLang): Metadata {
 
 export function IntentPage({ slug, lang }: { slug: IntentSlug; lang: GuideLang }) {
   const c = intents[slug][lang];
-  const home = lang === "ar" ? "/ar" : "/";
   const url = `${siteUrl}${intentPath(slug, lang)}`;
   const locale = lang === "ar" ? "ar-MA" : "fr-MA";
 
@@ -100,17 +114,9 @@ export function IntentPage({ slug, lang }: { slug: IntentSlug; lang: GuideLang }
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <header className="border-b border-primary/15 px-6 py-4">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
-          <Link href={home} className="font-heading text-base font-semibold text-primary">
-            {lang === "ar" ? "أكاديمية جلوبال بيوتي" : "Global Beauty Academy"}
-          </Link>
-          <Link href={home} className="text-sm text-muted-foreground hover:text-primary">
-            {c.ui.home}
-          </Link>
-        </div>
-      </header>
-      <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-12">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationRatingLd) }} />
+      <SiteHeader lang={lang} />
+      <main className="mx-auto w-full max-w-3xl flex-1 px-6 pb-12 pt-28">
         <article>
           <h1 className="font-heading text-3xl font-semibold text-balance md:text-4xl">{c.h1}</h1>
           <p className="mt-2 text-xs text-muted-foreground">{c.ui.updated}</p>
@@ -187,12 +193,7 @@ export function IntentPage({ slug, lang }: { slug: IntentSlug; lang: GuideLang }
           </ul>
         </section>
       </main>
-      <footer className="border-t border-primary/10 px-6 py-8">
-        <LegalLinks lang={lang} />
-        <p className="mt-4 text-center text-xs text-muted-foreground/70">
-          © {new Date().getFullYear()} {company.name} {company.legalForm}
-        </p>
-      </footer>
+      <SiteFooter lang={lang} />
     </>
   );
 }

@@ -25,7 +25,7 @@ const content = {
       },
       {
         q: "Proposez-vous des cours de maquillage en ligne ?",
-        a: "Oui, certains modules sont disponibles en formation à distance pour les élèves de Casablanca, Rabat, Marrakech et partout au Maroc, en complément des sessions pratiques en présentiel.",
+        a: "Pas pour le moment : les formations ont lieu en présentiel à Sidi Maarouf, Casablanca. Une formule en ligne est prévue ; écrivez-nous sur WhatsApp pour en être informée.",
       },
       {
         q: "Combien de temps dure la formation ?",
@@ -54,7 +54,7 @@ const content = {
       },
       {
         q: "هل تقدمون دروس مكياج عن بعد؟",
-        a: "نعم، بعض الوحدات متاحة بنظام التكوين عن بعد للطالبات من الدار البيضاء والرباط ومراكش وجميع أنحاء المغرب، تكملةً للحصص التطبيقية الحضورية.",
+        a: "ليس حاليًا: التكوينات حضورية بسيدي معروف، الدار البيضاء. صيغة عن بعد مبرمجة؛ راسلينا على واتساب لتكوني على علم بها.",
       },
       {
         q: "كم تدوم مدة التكوين؟",

@@ -1,6 +1,6 @@
-import Link from "next/link";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import type { Metadata } from "next";
-import { LegalLinks } from "@/components/legal-links";
 import { company, legalDocs, legalPath, type LegalLang, type LegalSlug } from "@/components/legal-content";
 
 const siteUrl = "https://www.globalbeautyacademy.ma";
@@ -21,7 +21,6 @@ export function legalMetadata(slug: LegalSlug, lang: LegalLang): Metadata {
 export function LegalPage({ slug, lang }: { slug: LegalSlug; lang: LegalLang }) {
   const doc = legalDocs[slug][lang];
   const isAr = lang === "ar";
-  const home = isAr ? "/ar" : "/";
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -35,17 +34,8 @@ export function LegalPage({ slug, lang }: { slug: LegalSlug; lang: LegalLang }) 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <header className="border-b border-primary/15 px-6 py-4">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
-          <Link href={home} className="font-heading text-base font-semibold text-primary">
-            {isAr ? "أكاديمية جلوبال بيوتي" : "Global Beauty Academy"}
-          </Link>
-          <Link href={home} className="text-sm text-muted-foreground hover:text-primary">
-            {isAr ? "← الرئيسية" : "← Accueil"}
-          </Link>
-        </div>
-      </header>
-      <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-12">
+      <SiteHeader lang={isAr ? "ar" : "fr"} />
+      <main className="mx-auto w-full max-w-3xl flex-1 px-6 pb-12 pt-28">
         <h1 className="font-heading text-3xl font-semibold text-balance md:text-4xl">{doc.title}</h1>
         <p className="mt-2 text-xs text-muted-foreground">{doc.updated}</p>
         <div className="mt-10 space-y-8">
@@ -61,12 +51,7 @@ export function LegalPage({ slug, lang }: { slug: LegalSlug; lang: LegalLang }) 
           ))}
         </div>
       </main>
-      <footer className="border-t border-primary/10 px-6 py-8">
-        <LegalLinks lang={lang} />
-        <p className="mt-4 text-center text-xs text-muted-foreground/70">
-          © {new Date().getFullYear()} {company.name} {company.legalForm}
-        </p>
-      </footer>
+      <SiteFooter lang={isAr ? "ar" : "fr"} />
     </>
   );
 }

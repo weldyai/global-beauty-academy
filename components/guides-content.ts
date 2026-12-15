@@ -887,7 +887,7 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           h: "2. Préparer les cheveux",
           p: [
-            "Les cheveux doivent être propres et sans excès de soin gras. Demandez conseil sur le lavage de la veille : des cheveux trop lisses tiennent parfois moins bien. Évitez toute coupe ou nouveauté capillaire juste avant l'événement.",
+            "Les cheveux doivent être propres et sans excès de soin gras. Demandez conseil sur le lavage de la veille : des cheveux trop lisses tiennent parfois moins bien. Évitez toute nouveauté capillaire juste avant l'événement.",
           ],
         },
         {
@@ -944,7 +944,7 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
         {
           h: "2. تحضير الشعر",
           p: [
-            "يجب أن يكون الشعر نظيفا وخاليا من الزيوت الزائدة. اسألي عن طريقة الغسل في اليوم السابق، فالشعر الأملس جدا قد يثبت أقل. تجنبي أي قص أو تغيير جديد في الشعر قبيل المناسبة.",
+            "يجب أن يكون الشعر نظيفا وخاليا من الزيوت الزائدة. اسألي عن طريقة الغسل في اليوم السابق، فالشعر الأملس جدا قد يثبت أقل. تجنبي أي تغيير جديد في الشعر قبيل المناسبة.",
           ],
         },
         {

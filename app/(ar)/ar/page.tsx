@@ -1,6 +1,7 @@
 import { whatsappHref } from "@/lib/whatsapp";
 import Image from "next/image";
 import Link from "next/link";
+import { organizationRatingLd } from "@/lib/schema";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
@@ -24,6 +25,7 @@ const upsells = [
 export default function HomeAr() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationRatingLd) }} />
       <SiteHeader lang="ar" />
       <main className="flex-1">
         <section className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden px-6 pt-24 text-center">

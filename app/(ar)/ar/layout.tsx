@@ -21,7 +21,10 @@ const siteUrl = "https://www.globalbeautyacademy.ma";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
+  title: {
+    default: "أكاديمية جلوبال بيوتي الدار البيضاء | تكوين المكياج والشينيون",
+    template: "%s | GBA",
+  },
   description:
     "تكوين مكياج احترافي بالدار البيضاء (سيدي معروف)، شهادة GBA، 4500 درهم، 12 حصة، مجموعات من 6 تلميذات. دورة كل شهر، من الاثنين إلى الجمعة. الشينيون كخيار إضافي.",
   alternates: {
@@ -35,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "ar_MA",
-    url: `${siteUrl}/ar`,
+    url: siteUrl,
     siteName: "Global Beauty Academy",
     title: "تكوين Makeup Artist بالدار البيضاء | أكاديمية جلوبال بيوتي",
     description: "كوني Makeup Artist بالدار البيضاء، شهادة GBA، 4500 درهم، 12 حصة.",
@@ -68,6 +71,7 @@ const webSiteLd = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
+  "@id": `${siteUrl}/#organization`,
   name: "أكاديمية جلوبال بيوتي",
   alternateName: "GBA",
   legalName: "Global Beauty Academy SARL",
@@ -89,41 +93,7 @@ const jsonLd = {
     longitude: -7.6495321,
   },
   areaServed: ["الدار البيضاء", "الرباط", "مراكش", "المغرب"],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "تكوينات أكاديمية جلوبال بيوتي",
-    itemListElement: [
-      {
-        "@type": "Course",
-        name: "المكياج الاحترافي (Makeup Artist)",
-        description: "التكوين الرئيسي، 12 حصة، مجموعات من 6 تلميذات، دورة كل شهر من الاثنين إلى الجمعة، شهادة GBA.",
-        offers: {
-          "@type": "Offer",
-          price: "4500",
-          priceCurrency: "MAD",
-          availability: "https://schema.org/LimitedAvailability",
-        },
-      },
-      {
-        "@type": "Course",
-        name: "الهيرستايل: الشينيون",
-        description: "تكوين الشينيون، 10 حصص.",
-        offers: {
-          "@type": "Offer",
-          price: "3000",
-          priceCurrency: "MAD",
-          availability: "https://schema.org/LimitedAvailability",
-        },
-      },
-    ],
-  },
   hasMap: "https://www.google.com/maps?cid=8559074135449049401",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    bestRating: "5",
-    ratingCount: "21",
-  },
   telephone: "+212708276986",
   contactPoint: {
     "@type": "ContactPoint",

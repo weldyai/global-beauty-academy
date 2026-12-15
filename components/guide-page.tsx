@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { orgId } from "@/lib/schema";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import type { Metadata } from "next";
-import { LegalLinks } from "@/components/legal-links";
 import { intentPath } from "@/components/intent-content";
 import { company } from "@/components/legal-content";
 import {
@@ -24,6 +26,7 @@ const socialUrls = {
 
 const publisher = {
   "@type": "EducationalOrganization",
+  "@id": orgId,
   name: company.name,
   url: siteUrl,
   sameAs: [mapsUrl, socialUrls.facebook, socialUrls.instagram, socialUrls.tiktok],
@@ -33,10 +36,22 @@ function localeOf(lang: GuideLang) {
   return lang === "ar" ? "ar-MA" : "fr-MA";
 }
 
+const metaTitlesFr: Record<GuideSlug, string> = {
+  "devenir-makeup-artist-au-maroc": "Devenir makeup artist au Maroc : les étapes",
+  "metier-makeup-artist": "Makeup artist : métier, missions, spécialités",
+  "choisir-formation-makeup-artist-casablanca": "Choisir sa formation makeup artist à Casablanca",
+  "kit-makeup-artist-debutante": "Kit de makeup artist débutante : l'essentiel",
+  "maquillage-mariee-conseils": "Maquillage de mariée : conseils pour tenir",
+  "devenir-specialiste-chignons": "Devenir spécialiste des chignons au Maroc",
+  "chignon-mariee-et-invitee-conseils": "Chignon de mariée et d'invitée : conseils",
+  "maquillage-soiree-conseils": "Maquillage de soirée : conseils qui tiennent",
+};
+
 export function guideMetadata(slug: GuideSlug, lang: GuideLang): Metadata {
   const g = guides[slug][lang];
+  const metaTitle = lang === "fr" ? metaTitlesFr[slug] : g.title;
   return {
-    title: g.title,
+    title: metaTitle,
     description: g.description,
     alternates: {
       canonical: guidePath(slug, lang),
@@ -47,7 +62,7 @@ export function guideMetadata(slug: GuideSlug, lang: GuideLang): Metadata {
       locale: lang === "ar" ? "ar_MA" : "fr_MA",
       url: `${siteUrl}${guidePath(slug, lang)}`,
       siteName: company.name,
-      title: g.title,
+      title: metaTitle,
       description: g.description,
       publishedTime: guideDates.published,
       modifiedTime: guideDates.modified,
@@ -78,21 +93,7 @@ export function guidesIndexMetadata(lang: GuideLang): Metadata {
 }
 
 function PageHeader({ lang }: { lang: GuideLang }) {
-  const isAr = lang === "ar";
-  const home = isAr ? "/ar" : "/";
-  const t = guidesIndex[lang];
-  return (
-    <header className="border-b border-primary/15 px-6 py-4">
-      <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
-        <Link href={home} className="font-heading text-base font-semibold text-primary">
-          {isAr ? "أكاديمية جلوبال بيوتي" : "Global Beauty Academy"}
-        </Link>
-        <Link href={home} className="text-sm text-muted-foreground hover:text-primary">
-          {t.back}
-        </Link>
-      </div>
-    </header>
-  );
+  return <SiteHeader lang={lang} />;
 }
 
 function FindUs({ lang }: { lang: GuideLang }) {
@@ -138,14 +139,7 @@ function Cta({ lang }: { lang: GuideLang }) {
 }
 
 function PageFooter({ lang }: { lang: GuideLang }) {
-  return (
-    <footer className="border-t border-primary/10 px-6 py-8">
-      <LegalLinks lang={lang} />
-      <p className="mt-4 text-center text-xs text-muted-foreground/70">
-        © {new Date().getFullYear()} {company.name} {company.legalForm}
-      </p>
-    </footer>
-  );
+  return <SiteFooter lang={lang} />;
 }
 
 export function GuidePage({ slug, lang }: { slug: GuideSlug; lang: GuideLang }) {
@@ -168,7 +162,12 @@ export function GuidePage({ slug, lang }: { slug: GuideSlug; lang: GuideLang }) 
       image: `${siteUrl}/og-image.png`,
       author: publisher,
       publisher,
-      about: { "@type": "Thing", name: lang === "ar" ? "Makeup Artist" : "Makeup artist" },
+      about: {
+        "@type": "Thing",
+        name: slug.includes("chignon")
+          ? lang === "ar" ? "الشينيون" : "Chignons"
+          : lang === "ar" ? "Makeup Artist" : "Makeup artist",
+      },
     },
     {
       "@context": "https://schema.org",
@@ -195,7 +194,7 @@ export function GuidePage({ slug, lang }: { slug: GuideSlug; lang: GuideLang }) 
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageHeader lang={lang} />
-      <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-12">
+      <main className="mx-auto w-full max-w-3xl flex-1 px-6 pb-12 pt-28">
         <nav aria-label="Breadcrumb" className="mb-4 text-xs text-muted-foreground">
           <Link href={guidesIndexPath(lang)} className="hover:text-primary">
             {t.title}
@@ -296,7 +295,7 @@ export function GuidesIndexPage({ lang }: { lang: GuideLang }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageHeader lang={lang} />
-      <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-12">
+      <main className="mx-auto w-full max-w-3xl flex-1 px-6 pb-12 pt-28">
         <h1 className="font-heading text-3xl font-semibold text-balance md:text-4xl">{t.title}</h1>
         <p className="mt-4 leading-relaxed text-foreground/85">{t.intro}</p>
         <ul className="mt-10 space-y-6">

@@ -284,7 +284,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "Données collectées",
           p: [
-            "Le site ne comporte aucun formulaire ni compte utilisateur. Les seules données que nous recevons sont celles que vous nous envoyez volontairement par WhatsApp (nom, numéro de téléphone, contenu de vos messages).",
+            "Le site ne comporte aucun compte utilisateur. Les seules données que nous recevons sont celles que vous nous envoyez volontairement : par WhatsApp (nom, numéro de téléphone, contenu de vos messages) ou via le formulaire d'inscription (prénom, téléphone, e-mail, ville, créneau souhaité, objectif).",
             "Le site mémorise votre langue (cookie « gba-lang », 12 mois) pour vous afficher la bonne version, et votre choix sur les cookies publicitaires (stockage local « gba-consent »).",
           ],
         },
@@ -327,7 +327,7 @@ export const legalDocs: Record<LegalSlug, Record<LegalLang, LegalDoc>> = {
         {
           h: "المعطيات التي نجمعها",
           p: [
-            "الموقع لا يتضمن أي استمارة ولا حسابات مستخدمين. المعطيات الوحيدة التي نتوصل بها هي التي ترسلينها لنا طوعا عبر واتساب (الاسم، رقم الهاتف، محتوى الرسائل).",
+            "الموقع لا يتضمن حسابات مستخدمين. المعطيات الوحيدة التي نتوصل بها هي التي ترسلينها لنا طوعا: عبر واتساب (الاسم، رقم الهاتف، محتوى الرسائل) أو عبر استمارة التسجيل (الاسم الشخصي، الهاتف، البريد الإلكتروني، المدينة، الموعد المفضل، الهدف).",
             "يحفظ الموقع لغتك (كوكي « gba-lang »، لمدة 12 شهرا) لعرض النسخة المناسبة، وكذلك اختيارك بخصوص الكوكيز الإشهارية (تخزين محلي « gba-consent »).",
           ],
         },

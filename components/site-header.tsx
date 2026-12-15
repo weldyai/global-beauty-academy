@@ -98,12 +98,6 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
               {isAr ? item.ar : item.fr}
             </a>
           ))}
-          <span aria-disabled="true" className="cursor-default select-none text-sm font-medium text-foreground/40">
-            {isAr ? "تكوين عن بعد" : "Formation en ligne"}
-            <span className="ms-1.5 rounded-full border border-foreground/20 px-2 py-0.5 text-[10px] uppercase tracking-wide">
-              {isAr ? "قريبًا" : "Soon"}
-            </span>
-          </span>
         </nav>
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <a
@@ -139,12 +133,6 @@ export function SiteHeader({ lang = "fr" }: { lang?: "fr" | "ar" }) {
               {isAr ? item.ar : item.fr}
             </a>
           ))}
-          <span aria-disabled="true" className="cursor-default select-none rounded-xl px-3 py-2.5 text-sm font-medium text-foreground/40">
-            {isAr ? "تكوين عن بعد" : "Formation en ligne"}
-            <span className="ms-1.5 rounded-full border border-foreground/20 px-2 py-0.5 text-[10px] uppercase tracking-wide">
-              {isAr ? "قريبًا" : "Soon"}
-            </span>
-          </span>
           <a
             href={whatsappHref(isAr ? "ar" : "fr", "MENU")}
             className="mt-2 cursor-pointer rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground transition-colors hover:bg-accent"

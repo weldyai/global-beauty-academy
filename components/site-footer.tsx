@@ -48,7 +48,7 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
             {isAr ? "العنوان" : "Adresse"}
           </p>
           <a
-            href="https://maps.google.com/?q=33.5270154,-7.6495321"
+            href="https://www.google.com/maps?cid=8559074135449049401"
             target="_blank"
             rel="noopener noreferrer"
             className="cursor-pointer hover:text-primary"
@@ -63,7 +63,7 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
             {isAr ? "تواصلي معنا" : "Contact"}
           </p>
           <a href={whatsappHref(isAr ? "ar" : "fr", "FOOTER")} className="cursor-pointer hover:text-primary">
-            WhatsApp
+            WhatsApp : +212 7 08 27 69 86
           </a>
           <div className="mt-4 flex items-center gap-3">
             <a
