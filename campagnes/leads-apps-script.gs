@@ -1,3 +1,4 @@
+const SHEET_ID = "1YxD-Zs3NXzX07m07MYOjk9wHubsgkjfXEsFa3aHsn_s";
 const FIELDS = [
   "received_at", "status", "source", "lang", "first_name", "phone", "email", "city", "slot", "goal", "event_id",
   "groupe", "pipeline", "acompte_dh", "date_acompte", "date_seance_1", "notes", "meta_acompte",
@@ -11,7 +12,7 @@ function doPost(e) {
     if (expected_key && (e.parameter.key || "") !== expected_key) return json_({ ok: false, error: "forbidden" });
 
     const lead = JSON.parse(e.postData.contents);
-    const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+    const sheet = SpreadsheetApp.openById(SHEET_ID).getSheets()[0];
     const headers = ensure_headers_(sheet);
 
     const event_col = headers.indexOf("event_id") + 1;
@@ -78,4 +79,11 @@ function on_edit_deposit(e) {
   });
   const code = response.getResponseCode();
   sent_cell.setValue(code === 200 ? "envoye " + new Date().toISOString() : "erreur " + code);
+}
+
+function install_deposit_trigger() {
+  ScriptApp.getProjectTriggers()
+    .filter((t) => t.getHandlerFunction() === "on_edit_deposit")
+    .forEach((t) => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger("on_edit_deposit").forSpreadsheet(SHEET_ID).onEdit().create();
 }
