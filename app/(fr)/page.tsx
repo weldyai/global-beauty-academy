@@ -100,6 +100,12 @@ export default function Home() {
               Formation chignons à Casablanca
             </Link>
           </p>
+          <p className="mt-4 text-sm leading-relaxed text-foreground/80">
+            Une méthode de professionnelle : l'académie enseigne la méthode de Tyma, makeup artist depuis plus de 11 ans et fondatrice de GBA.{" "}
+            <Link href="/la-methode-tyma" className="underline underline-offset-4 hover:text-primary">
+              Découvrir la méthode Tyma
+            </Link>
+          </p>
         </section>
 
         <section id="formations" className="mx-auto max-w-6xl px-6 py-24">

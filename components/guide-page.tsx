@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { orgId } from "@/lib/schema";
+import { orgId, tymaId } from "@/lib/schema";
+import { methodePath, tymaSameAs } from "@/components/methode-content";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import type { Metadata } from "next";
@@ -23,6 +24,15 @@ const socialUrls = {
   facebook: "https://web.facebook.com/gbaacademy/",
   tiktok: "https://www.tiktok.com/@global.beauty.academy",
 };
+
+const tymaAuthor = (lang: GuideLang) => ({
+  "@type": "Person",
+  "@id": tymaId,
+  name: "Tyma",
+  jobTitle: lang === "ar" ? "خبيرة مكياج ومؤسِّسة أكاديمية جلوبال بيوتي" : "Makeup artist et fondatrice de Global Beauty Academy",
+  url: `${siteUrl}${methodePath(lang)}`,
+  sameAs: tymaSameAs,
+});
 
 const publisher = {
   "@type": "EducationalOrganization",
@@ -160,7 +170,7 @@ export function GuidePage({ slug, lang }: { slug: GuideSlug; lang: GuideLang }) 
       datePublished: guideDates.published,
       dateModified: guideDates.modified,
       image: `${siteUrl}/og-image.png`,
-      author: publisher,
+      author: slug.includes("chignon") ? publisher : tymaAuthor(lang),
       publisher,
       about: {
         "@type": "Thing",

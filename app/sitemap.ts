@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 const siteUrl = "https://www.globalbeautyacademy.ma";
 
 import { guidePath, guideSlugs, guidesIndexPath, guideDates } from "@/components/guides-content";
+import { methodeDates, methodePath } from "@/components/methode-content";
 import { intentDates, intentPath, intentSlugs } from "@/components/intent-content";
 
 const siteDates = { home: "2026-12-09", legal: "2026-12-09" };
@@ -40,6 +41,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
       ];
     }),
+    ...(["fr", "ar"] as const).map((lang) => ({
+      url: `${siteUrl}${methodePath(lang)}`,
+      lastModified: methodeDates.modified,
+      alternates: { languages: { "fr-MA": `${siteUrl}${methodePath("fr")}`, "ar-MA": `${siteUrl}${methodePath("ar")}`, "x-default": `${siteUrl}${methodePath("fr")}` } },
+    })),
     ...legalSlugs.flatMap((slug) => {
       const languages = { "fr-MA": `${siteUrl}/${slug}`, "ar-MA": `${siteUrl}/ar/${slug}`, "x-default": `${siteUrl}/${slug}` };
       return [

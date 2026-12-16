@@ -107,6 +107,9 @@ export function SiteFooter({ lang = "fr" }: { lang?: "fr" | "ar" }) {
           <Link href={isAr ? "/ar/guides" : "/guides"} className="cursor-pointer underline-offset-4 hover:text-primary hover:underline">
             {isAr ? "أدلة الـ Makeup Artist" : "Guides du makeup artist"}
           </Link>
+          <Link href={isAr ? "/ar/la-methode-tyma" : "/la-methode-tyma"} className="cursor-pointer underline-offset-4 hover:text-primary hover:underline">
+            {isAr ? "منهجية Tyma" : "La méthode Tyma"}
+          </Link>
         </nav>
         <LegalLinks lang={lang} className="justify-start" />
         <p>

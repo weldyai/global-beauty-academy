@@ -1,5 +1,6 @@
 export const siteUrl = "https://www.globalbeautyacademy.ma";
 export const orgId = `${siteUrl}/#organization`;
+export const tymaId = `${siteUrl}/#tyma`;
 
 export const organizationRatingLd = {
   "@context": "https://schema.org",

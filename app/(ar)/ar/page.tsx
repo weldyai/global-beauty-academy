@@ -100,6 +100,12 @@ export default function HomeAr() {
               تكوين الشينيون بالدار البيضاء
             </Link>
           </p>
+          <p className="mt-4 text-sm leading-relaxed text-foreground/80">
+            منهجية محترفة: تدرّس الأكاديمية منهجية Tyma، خبيرة المكياج منذ أكثر من 11 سنة ومؤسِّسة GBA.{" "}
+            <Link href="/ar/la-methode-tyma" className="underline underline-offset-4 hover:text-primary">
+              اكتشفي منهجية Tyma
+            </Link>
+          </p>
         </section>
 
         <section id="formations" className="mx-auto max-w-6xl px-6 py-24">

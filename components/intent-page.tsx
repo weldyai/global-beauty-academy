@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { company } from "@/components/legal-content";
 import { guidePath, guides, type GuideLang } from "@/components/guides-content";
 import { intentDates, intentPath, intents, type IntentSlug } from "@/components/intent-content";
+import { methodePath } from "@/components/methode-content";
 
 const siteUrl = "https://www.globalbeautyacademy.ma";
 const mapsUrl = "https://www.google.com/maps?cid=8559074135449049401";
@@ -121,6 +122,12 @@ export function IntentPage({ slug, lang }: { slug: IntentSlug; lang: GuideLang }
           <h1 className="font-heading text-3xl font-semibold text-balance md:text-4xl">{c.h1}</h1>
           <p className="mt-2 text-xs text-muted-foreground">{c.ui.updated}</p>
           <p className="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-6 leading-relaxed text-foreground/90">{c.answer}</p>
+          <p className="mt-4 text-sm leading-relaxed text-foreground/80">
+            {lang === "ar" ? "تكوين مبني على منهجية Tyma، خبيرة المكياج منذ أكثر من 11 سنة. " : "Une formation construite sur la méthode Tyma, makeup artist depuis plus de 11 ans. "}
+            <Link href={methodePath(lang)} className="underline underline-offset-4 hover:text-primary">
+              {lang === "ar" ? "اكتشفي المنهجية" : "Découvrir la méthode Tyma"}
+            </Link>
+          </p>
           <a
             href={company.whatsapp}
             className="mt-6 inline-block cursor-pointer rounded-full border border-primary/40 px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
