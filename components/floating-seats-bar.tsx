@@ -54,7 +54,7 @@ export function FloatingSeatsBar({ lang = "fr" }: { lang?: "fr" | "ar" }) {
 
   const side = isAr ? "left" : "right";
 
-  if (/\/(inscription|inscription-chignons|quiz|formation-maquillage-casablanca|formation-chignons-casablanca)$/.test(pathname)) return null;
+  if (/\/(inscription|inscription-chignons|quiz|formation-maquillage-casablanca|formation-chignons-casablanca|devenir-specialiste-chignons|chignon-mariee-et-invitee-conseils)$/.test(pathname)) return null;
 
   return (
     <>

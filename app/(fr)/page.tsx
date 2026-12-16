@@ -17,7 +17,7 @@ import { FinalCta } from "@/components/final-cta";
 const upsells = [
   {
     title: "Hairstyle : chignons",
-    desc: "Formation chignons, 10 séances, 3 000 DH au lieu de 4 000 DH. En complément de votre formation makeup.",
+    desc: "Formation chignons, 10 séances, 3 000 DH au lieu de 4 000 DH. Accessible aux débutantes, avec ou sans formation makeup.",
   },
 ];
 
@@ -146,7 +146,7 @@ export default function Home() {
 
           <BlurFade delay={0.15}>
             <p className="mb-6 mt-16 text-center text-sm uppercase tracking-widest text-muted-foreground">
-              En complément, une fois makeup maîtrisé
+              Aussi proposé : la formation chignons
             </p>
           </BlurFade>
           <div className="grid gap-6 sm:grid-cols-2">
@@ -157,6 +157,12 @@ export default function Home() {
                     {p.title}
                   </h3>
                   <p className="text-sm text-muted-foreground">{p.desc}</p>
+                  <Link
+                    href="/formation-chignons-casablanca"
+                    className="mt-4 inline-block text-sm font-semibold text-primary underline underline-offset-4"
+                  >
+                    Découvrir la formation chignons
+                  </Link>
                 </div>
               </BlurFade>
             ))}

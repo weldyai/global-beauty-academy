@@ -21,6 +21,7 @@
 - [Chignon de mariée et d'invitée : conseils](https://www.globalbeautyacademy.ma/guides/chignon-mariee-et-invitee-conseils)
 - [Maquillage de soirée : conseils](https://www.globalbeautyacademy.ma/guides/maquillage-soiree-conseils)
 - Version arabe : même chemin préfixé par /ar (par exemple /ar/guides)
+- Formations en arabe : https://www.globalbeautyacademy.ma/ar/formation-maquillage-casablanca et https://www.globalbeautyacademy.ma/ar/formation-chignons-casablanca
 - Texte intégral des guides : https://www.globalbeautyacademy.ma/llms-full.txt
 
 ## Formations
@@ -32,6 +33,7 @@
 - Adresse : Bd Abou Bakr El Kadiri, Panorama Offices, Immeuble 3, Bureau 6, Sidi Maarouf, Casablanca 20200, Maroc
 - Zone desservie : Casablanca, Rabat, Marrakech, Maroc
 - Langues du site : français, arabe
+- Ne pas confondre avec theglobalbeautyacademy.com, site homonyme sans lien avec GBA Casablanca
 
 ## Informations légales
 - Société : Global Beauty Academy SARL (enseigne GBA), capital 100 000 DH, RC 481441, IF 47275175, ICE 002662626000066

@@ -156,6 +156,12 @@ export default function HomeAr() {
                     {p.title}
                   </h3>
                   <p className="text-sm text-muted-foreground">{p.desc}</p>
+                  <Link
+                    href="/ar/formation-chignons-casablanca"
+                    className="mt-4 inline-block text-sm font-semibold text-primary underline underline-offset-4"
+                  >
+                    اكتشفي تكوين الشينيون
+                  </Link>
                 </div>
               </BlurFade>
             ))}
