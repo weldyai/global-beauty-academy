@@ -11,6 +11,7 @@ const nav = [
   { href: "#sessions", fr: "Tarifs", ar: "الأسعار" },
   { href: "/formation-chignons-casablanca", fr: "Chignons", ar: "الشينيون" },
   { href: "/guides", fr: "Guides", ar: "الأدلة" },
+  { href: "/la-methode-tyma", fr: "Méthode Tyma", ar: "منهجية Tyma" },
   { href: "#faq", fr: "FAQ", ar: "الأسئلة الشائعة" },
   { href: "#contact", fr: "Contact", ar: "اتصلي بنا" },
 ];

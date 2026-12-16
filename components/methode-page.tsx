@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { company } from "@/components/legal-content";
 import { orgId, organizationRatingLd, siteUrl, tymaId } from "@/lib/schema";
-import { methode, methodeDates, methodePath, tymaSameAs, tymaSite, type MethodeLang } from "@/components/methode-content";
+import { methode, methodeDates, methodePath, tymaLinks, tymaSameAs, tymaSite, type MethodeLang } from "@/components/methode-content";
 
 export function methodeMetadata(lang: MethodeLang): Metadata {
   const c = methode[lang];
@@ -146,11 +146,18 @@ export function MethodePage({ lang }: { lang: MethodeLang }) {
                   </Link>
                 </li>
               ))}
-              <li>
-                <a href={tymaSite} rel="noopener" className="cursor-pointer underline underline-offset-4 hover:text-primary">
-                  {c.ui.siteLabel}
-                </a>
-              </li>
+            </ul>
+          </section>
+          <section className="mt-8">
+            <h2 className="font-heading text-lg font-semibold text-primary">{c.ui.siteLabel}</h2>
+            <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+              {tymaLinks.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} rel="noopener me" className="cursor-pointer underline underline-offset-4 hover:text-primary">
+                    {isAr ? l.ar : l.fr}
+                  </a>
+                </li>
+              ))}
             </ul>
           </section>
         </article>

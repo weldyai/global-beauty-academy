@@ -12,6 +12,17 @@ export const tymaSameAs = [
   "https://www.facebook.com/tymamakeupartist/",
   "https://www.tiktok.com/@tyma.beauty",
   "https://www.youtube.com/@TymaBeauty",
+  "https://maps.app.goo.gl/zGSM3uYb2D1Eqwiq8",
+  "https://www.linkedin.com/in/tyma-makeup-artist/",
+];
+
+export const tymaLinks: { fr: string; ar: string; href: string }[] = [
+  { fr: "Site de Tyma", ar: "موقع Tyma", href: tymaSite },
+  { fr: "Instagram", ar: "إنستغرام", href: "https://www.instagram.com/tymabeauty/" },
+  { fr: "Facebook", ar: "فيسبوك", href: "https://www.facebook.com/tymamakeupartist/" },
+  { fr: "TikTok", ar: "تيك توك", href: "https://www.tiktok.com/@tyma.beauty" },
+  { fr: "YouTube", ar: "يوتيوب", href: "https://www.youtube.com/@TymaBeauty" },
+  { fr: "Fiche Google", ar: "صفحة Google", href: "https://maps.app.goo.gl/zGSM3uYb2D1Eqwiq8" },
 ];
 
 type Section = { h: string; p?: string[]; list?: string[] };
@@ -38,7 +49,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       "Global Beauty Academy enseigne la méthode de Tyma, makeup artist au Maroc : préparation de la peau, produits professionnels, matériel désinfecté et astuces de terrain.",
     h1: "La méthode Tyma, enseignée à Global Beauty Academy",
     answer:
-      "Global Beauty Academy enseigne la méthode de Tyma, makeup artist professionnelle au Maroc avec plus de 11 ans d'expérience : une préparation de la peau rigoureuse, des produits professionnels choisis pour tenir, un matériel désinfecté après chaque prestation et les astuces de terrain accumulées sur plus de 500 mariées. Cette méthode est transmise en 12 séances pratiques, à Sidi Maarouf, Casablanca.",
+      "Global Beauty Academy enseigne la méthode de Tyma, makeup artist professionnelle au Maroc avec plus de 11 ans d'expérience : une préparation de la peau rigoureuse, des produits professionnels choisis pour tenir, un matériel désinfecté après chaque prestation et les astuces de terrain accumulées sur plus de 500 mariées. Cette méthode est transmise en 12 séances pratiques à Global Beauty Academy, Casablanca.",
     cta: "Réserver ma place sur WhatsApp",
     ui: {
       updated: "Mis à jour le 16 décembre 2026",
@@ -46,7 +57,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       wordBy: "Tyma, makeup artist et fondatrice de Global Beauty Academy",
       factsLabel: "Tyma en chiffres",
       faqLabel: "Questions fréquentes",
-      siteLabel: "Découvrir le travail de Tyma",
+      siteLabel: "Retrouver Tyma",
       formationsLabel: "Les formations",
     },
     word: [
@@ -113,7 +124,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       {
         h: "Comment la méthode est transmise à l'académie",
         p: [
-          "La formation Makeup Artist de Global Beauty Academy dure 12 séances et coûte 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi, à Sidi Maarouf. C'est une formation pratique. Le matériel et les produits sont disponibles à l'académie, et un certificat GBA est remis en fin de formation.",
+          "La formation Makeup Artist de Global Beauty Academy dure 12 séances et coûte 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi, à l'académie. C'est une formation pratique. Le matériel et les produits sont disponibles à l'académie, et un certificat GBA est remis en fin de formation.",
           "La formation chignons, de 10 séances à 3 000 DH, suit la même logique : de la préparation des cheveux à la finition.",
         ],
       },
@@ -146,7 +157,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       "تدرّس أكاديمية جلوبال بيوتي منهجية Tyma، خبيرة المكياج بالمغرب: تحضير البشرة، منتجات احترافية، أدوات معقّمة ونصائح من الميدان.",
     h1: "منهجية Tyma، تُدرَّس في أكاديمية جلوبال بيوتي",
     answer:
-      "تدرّس أكاديمية جلوبال بيوتي منهجية Tyma، خبيرة مكياج محترفة بالمغرب بخبرة تفوق 11 سنة: تحضير دقيق للبشرة، منتجات احترافية تدوم طويلاً، أدوات معقّمة بعد كل جلسة، ونصائح ميدانية اكتسبتها مع أكثر من 500 عروس. تُنقل هذه المنهجية في 12 حصة تطبيقية بسيدي معروف، الدار البيضاء.",
+      "تدرّس أكاديمية جلوبال بيوتي منهجية Tyma، خبيرة مكياج محترفة بالمغرب بخبرة تفوق 11 سنة: تحضير دقيق للبشرة، منتجات احترافية تدوم طويلاً، أدوات معقّمة بعد كل جلسة، ونصائح ميدانية اكتسبتها مع أكثر من 500 عروس. تُنقل هذه المنهجية في 12 حصة تطبيقية في أكاديمية جلوبال بيوتي، الدار البيضاء.",
     cta: "احجزي مكانك عبر واتساب",
     ui: {
       updated: "آخر تحديث: 16 دجنبر 2026",
@@ -154,7 +165,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       wordBy: "Tyma، خبيرة مكياج ومؤسِّسة أكاديمية جلوبال بيوتي",
       factsLabel: "Tyma بالأرقام",
       faqLabel: "أسئلة شائعة",
-      siteLabel: "اكتشفي عمل Tyma",
+      siteLabel: "تابعي Tyma",
       formationsLabel: "التكوينات",
     },
     word: [
@@ -221,7 +232,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       {
         h: "كيف تُنقل المنهجية في الأكاديمية",
         p: [
-          "يدوم تكوين Makeup Artist بأكاديمية جلوبال بيوتي 12 حصة بثمن 4 500 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة، بسيدي معروف. التكوين تطبيقي. الأدوات والمنتجات متوفرة بالأكاديمية، وتُسلَّم شهادة GBA في نهاية التكوين.",
+          "يدوم تكوين Makeup Artist بأكاديمية جلوبال بيوتي 12 حصة بثمن 4 500 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة، في الأكاديمية. التكوين تطبيقي. الأدوات والمنتجات متوفرة بالأكاديمية، وتُسلَّم شهادة GBA في نهاية التكوين.",
           "تكوين الشينيون، 10 حصص بثمن 3 000 درهم، يتبع المنطق نفسه: من تحضير الشعر إلى اللمسة الأخيرة.",
         ],
       },
