@@ -51,10 +51,10 @@ const metaTitlesFr: Record<GuideSlug, string> = {
   "metier-makeup-artist": "Makeup artist : métier, missions, spécialités",
   "choisir-formation-makeup-artist-casablanca": "Choisir sa formation makeup artist à Casablanca",
   "kit-makeup-artist-debutante": "Kit de makeup artist débutante : l'essentiel",
-  "maquillage-mariee-conseils": "Maquillage de mariée : conseils pour tenir",
+  "maquillage-mariee-conseils": "Maquillage de mariée : conseils de pro",
   "devenir-specialiste-chignons": "Devenir spécialiste des chignons au Maroc",
   "chignon-mariee-et-invitee-conseils": "Chignon de mariée et d'invitée : conseils",
-  "maquillage-soiree-conseils": "Maquillage de soirée : conseils qui tiennent",
+  "maquillage-soiree-conseils": "Maquillage de soirée : conseils de pro",
 };
 
 export function guideMetadata(slug: GuideSlug, lang: GuideLang): Metadata {

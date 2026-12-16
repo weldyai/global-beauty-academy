@@ -72,7 +72,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       },
       {
         h: "La préparation : ce qui distingue une professionnelle",
-        p: ["Un maquillage réussi commence avant le premier produit. À l'académie, vous apprenez à travailler comme sur une vraie prestation, avec l'ordre des gestes et la rigueur d'une professionnelle. Ce savoir-faire, Tyma l'a construit sur le terrain pendant plus de 11 ans : vous le pratiquez dès les premières séances, en pratique, pour repartir autonome."],
+        p: ["Un maquillage réussi commence avant le premier produit. À l'académie, vous apprenez à travailler comme sur une vraie prestation, avec l'ordre des gestes et la rigueur d'une professionnelle. Ce savoir-faire, Tyma l'a construit sur le terrain pendant plus de 11 ans : vous le pratiquez dès les premières séances, pour repartir autonome."],
         list: [
           "Préparer la peau et choisir la base adaptée à chaque cliente.",
           "Observer la carnation et le sous-ton avant de choisir les teintes (colorimétrie).",
@@ -113,7 +113,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       {
         h: "Comment la méthode est transmise à l'académie",
         p: [
-          "La formation Makeup Artist de Global Beauty Academy dure 12 séances et coûte 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi, à Sidi Maarouf. Elle est 100 % pratique. Le matériel et les produits sont disponibles à l'académie, et un certificat GBA est remis en fin de formation.",
+          "La formation Makeup Artist de Global Beauty Academy dure 12 séances et coûte 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi, à Sidi Maarouf. C'est une formation pratique. Le matériel et les produits sont disponibles à l'académie, et un certificat GBA est remis en fin de formation.",
           "La formation chignons, de 10 séances à 3 000 DH, suit la même logique : de la préparation des cheveux à la finition.",
         ],
       },
@@ -160,7 +160,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
     word: [
       "منذ أكثر من 11 سنة وأنا أضع المكياج للعرائس ولزبونات السهرات وفي جلسات التصوير بالمغرب. كوّنت أكثر من 100 خبيرة مكياج.",
       "في أكاديمية جلوبال بيوتي، أنقل ما أطبّقه كل يوم في الميدان: تحضير البشرة، اختيار المنتجات، نظافة الأدوات، والحركات الصغيرة التي تجعل المكياج يدوم طوال اليوم.",
-      "ترافَق كل متدرّبة خطوة بخطوة، حتى لو كانت مبتدئة. هدفي أن تخرجي من التكوين بمنهجية محترفة، وليس فقط بتقنيات.",
+      "ترافَق كل طالبة خطوة بخطوة، حتى لو كانت مبتدئة. هدفي أن تخرجي من التكوين بمنهجية محترفة، وليس فقط بتقنيات.",
     ],
     facts: [
       { label: "الخبرة", value: "أكثر من 11 سنة" },
@@ -201,9 +201,9 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       },
       {
         h: "الأدوات والنظافة",
-        p: ["النظافة قاعدة المحترفات وليست اختياراً. تتعلم المتدرّبات العمل كما في جلسة حقيقية:"],
+        p: ["النظافة قاعدة المحترفات وليست اختياراً. تتعلم الطالبات العمل كما في جلسة حقيقية:"],
         list: [
-          "فرشاة وإسفنج وأدوات تطبيق معقّمة بعد كل زبونة.",
+          "فرش وإسفنج وأدوات تطبيق معقّمة بعد كل زبونة.",
           "تجديد الأدوات عند الحاجة.",
           "حقيبة منظّمة لربح الوقت والحفاظ على النظافة أثناء الجلسة.",
         ],
@@ -213,7 +213,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
         p: ["هي حركات اكتُسبت عبر السنين، مع مئات العرائس، ولا توجد في أي كتاب:"],
         list: [
           "التجربة المسبقة لتعديل اللوك مع الزبونة قبل يوم الزفاف.",
-          "تنسيق المكياج مع اللباس (قفطان، تكشيطة، قسوة، فستان) ومع التسريحة.",
+          "تنسيق المكياج مع اللباس (قفطان، تكشيطة، كسوة، فستان) ومع التسريحة.",
           "تدبير وقت جلسة العروس، التي تستغرق بين ساعتين ونصف وثلاث ساعات ونصف.",
           "توقّع الرتوشات وثبات المكياج طوال اليوم.",
         ],
@@ -221,7 +221,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       {
         h: "كيف تُنقل المنهجية في الأكاديمية",
         p: [
-          "يدوم تكوين Makeup Artist بأكاديمية جلوبال بيوتي 12 حصة بثمن 4 500 درهم، في مجموعات من 6 متدرّبات كحد أقصى، من الاثنين إلى الجمعة، بسيدي معروف. التكوين تطبيقي 100%. الأدوات والمنتجات متوفرة بالأكاديمية، وتُسلَّم شهادة GBA في نهاية التكوين.",
+          "يدوم تكوين Makeup Artist بأكاديمية جلوبال بيوتي 12 حصة بثمن 4 500 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة، بسيدي معروف. التكوين تطبيقي. الأدوات والمنتجات متوفرة بالأكاديمية، وتُسلَّم شهادة GBA في نهاية التكوين.",
           "تكوين الشينيون، 10 حصص بثمن 3 000 درهم، يتبع المنطق نفسه: من تحضير الشعر إلى اللمسة الأخيرة.",
         ],
       },
@@ -237,7 +237,7 @@ export const methode: Record<MethodeLang, MethodeContent> = {
       },
       {
         q: "هل يجب أن تكون لدي خبرة لمتابعة التكوين؟",
-        a: "لا. التكوين مفتوح للمبتدئات، وترافَق كل متدرّبة خطوة بخطوة في مجموعة من 6 كحد أقصى.",
+        a: "لا. التكوين مفتوح للمبتدئات، وترافَق كل طالبة خطوة بخطوة في مجموعة من 6 كحد أقصى.",
       },
       {
         q: "ما المنتجات المستعملة أثناء التكوين؟",

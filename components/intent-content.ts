@@ -36,12 +36,12 @@ export interface Intent {
 export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
   "formation-maquillage-casablanca": {
     fr: {
-      title: "Formation Maquillage Professionnel à Casablanca : Makeup Artist, 12 séances",
+      title: "Formation Makeup Artist à Casablanca : maquillage professionnel, 12 séances",
       description:
-        "Formation Makeup Artist à Sidi Maarouf, Casablanca : 12 séances, groupes de 6 élèves, 4 500 DH, certificat GBA. Aucun niveau requis, nouvelle session chaque mois.",
-      h1: "Formation de maquillage professionnel à Casablanca",
+        "Formation makeup (Makeup Artist) à Sidi Maarouf, Casablanca : 12 séances pratiques, groupes de 6 élèves, 4 500 DH, certificat GBA. Aucun niveau requis, nouvelle session chaque mois.",
+      h1: "Formation makeup et maquillage professionnel à Casablanca",
       answer:
-        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation Makeup Artist de 12 séances à 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel et les produits sont disponibles à l'académie et un certificat GBA est remis à la fin. Une nouvelle session démarre chaque mois.",
+        "Global Beauty Academy propose à Sidi Maarouf, Casablanca, une formation makeup (Makeup Artist) de 12 séances pratiques à 4 500 DH, en groupes de 6 élèves maximum, du lundi au vendredi. Aucun niveau n'est requis, le matériel et les produits sont disponibles à l'académie et un certificat GBA est remis à la fin. Une nouvelle session démarre chaque mois.",
       courseName: "Maquillage professionnel (Makeup Artist)",
       courseDescription:
         "Formation Makeup Artist en 12 séances : du teint au maquillage de mariée, de soirée et éditorial, avec pratique dès la formation et certificat Global Beauty Academy.",
@@ -136,7 +136,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         "تقترح أكاديمية جلوبال بيوتي بسيدي معروف في الدار البيضاء تكوين Makeup Artist من 12 حصة بثمن 4500 درهم، في مجموعات من 6 طالبات كحد أقصى، من الاثنين إلى الجمعة. لا يُشترط أي مستوى والعتاد والمنتجات متوفرة في الأكاديمية وتُسلَّم شهادة GBA في النهاية. وتنطلق دورة جديدة كل شهر.",
       courseName: "المكياج الاحترافي (Makeup Artist)",
       courseDescription:
-        "تكوين Makeup Artist في 12 حصة: من التيّنت إلى مكياج العروس والسهرة والإديتوريال، مع التطبيق منذ بداية التكوين وشهادة أكاديمية جلوبال بيوتي.",
+        "تكوين Makeup Artist في 12 حصة: من اللون بشرة إلى مكياج العروس والسهرة والإديتوريال، مع التطبيق منذ بداية التكوين وشهادة أكاديمية جلوبال بيوتي.",
       price: "4500",
       facts: [
         { label: "الثمن", value: "4500 درهم" },
@@ -152,7 +152,7 @@ export const intents: Record<IntentSlug, Record<GuideLang, Intent>> = {
         {
           h: "ماذا ستتعلمين",
           list: [
-            "الأساسيات: تحضير البشرة والتيّنت والعيون والحواجب والشفاه.",
+            "الأساسيات: تحضير البشرة واللون بشرة والعيون والحواجب والشفاه.",
             "مكياج العروس والسهرة والإديتوريال.",
             "حيل منهجية Tyma Makeup Artist خطوة بخطوة.",
             "تنظيم خدمة حقيقية: تحضير العدة وتدبير الوقت.",

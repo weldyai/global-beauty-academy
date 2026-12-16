@@ -22,7 +22,7 @@ const siteUrl = "https://www.globalbeautyacademy.ma";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Global Beauty Academy Casablanca | École Maquillage & Chignons",
+    default: "Formation Makeup Artist Casablanca | Global Beauty Academy (GBA)",
     template: "%s | GBA Casablanca",
   },
   description:

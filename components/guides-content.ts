@@ -33,7 +33,7 @@ export const guidesIndex = {
   fr: {
     title: "Guides du makeup artist",
     description:
-      "Guides pratiques de Global Beauty Academy : devenir makeup artist au Maroc, le métier, bien choisir sa formation à Casablanca, le kit de départ et le maquillage de mariée.",
+      "Guides pratiques de Global Beauty Academy : devenir makeup artist au Maroc, le métier, bien choisir sa formation à Casablanca, le kit de départ, le maquillage de mariée et de soirée, et les chignons.",
     intro:
       "Des guides pratiques écrits par l'équipe de Global Beauty Academy, école de maquillage et de chignons à Sidi Maarouf, Casablanca, pour comprendre le métier de makeup artist et bien démarrer.",
     back: "← Accueil",
@@ -226,12 +226,12 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
       description:
         "Que fait un makeup artist ? Missions, spécialités (mariée, soirée, éditorial, shooting), compétences clés et lieux d'exercice : le point complet sur le métier.",
       summary:
-        "Un makeup artist (maquilleuse professionnelle) sublime le visage de ses clientes selon l'occasion, la lumière et la personnalité de chacune. Il peut se spécialiser en mariée, soirée, éditorial ou shooting, et travailler en freelance, en institut ou pour des agences événementielles.",
+        "Un makeup artist (maquilleuse professionnelle) sublime le visage de ses clientes selon l'occasion, la lumière et la personnalité de chacune. Elle peut se spécialiser en mariée, soirée, éditorial ou shooting, et travailler en freelance, en institut ou pour des agences événementielles.",
       sections: [
         {
           h: "Ce que fait un makeup artist",
           p: [
-            "Le makeup artist prépare la peau, réalise le teint, structure le visage, maquille les yeux et les lèvres, puis fixe le résultat pour qu'il tienne dans le temps. Sa mission ne se limite pas à la technique : il écoute la demande de la cliente, conseille et adapte le maquillage à l'événement, à la tenue et à l'éclairage.",
+            "Le makeup artist prépare la peau, réalise le teint, structure le visage, maquille les yeux et les lèvres, puis fixe le résultat pour qu'il tienne dans le temps. Sa mission ne se limite pas à la technique : elle écoute la demande de la cliente, conseille et adapte le maquillage à l'événement, à la tenue et à l'éclairage.",
           ],
         },
         {
@@ -1047,9 +1047,9 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
     ar: {
       title: "مكياج السهرة: نصائح لنتيجة تدوم وتلفت الأنظار",
       description:
-        "نصائح لإنجاح مكياج السهرة: تحضير البشرة والتيّنت والعيون والشفاه واللباس والتعديلات خلال المناسبة.",
+        "نصائح لإنجاح مكياج السهرة: تحضير البشرة واللون بشرة والعيون والشفاه واللباس والتعديلات خلال المناسبة.",
       summary:
-        "يعتمد مكياج السهرة الناجح على بشرة محضّرة جيدا وتيّنت موحد وثابت ونقطة قوة واحدة (العيون أو الشفاه) وتثبيت متقن. احتفظي أيضا ببعض المنتجات للتعديل خلال السهرة.",
+        "يعتمد مكياج السهرة الناجح على بشرة محضّرة جيدا ولون بشرة موحد وثابت ونقطة قوة واحدة (العيون أو الشفاه) وتثبيت متقن. احتفظي أيضا ببعض المنتجات للتعديل خلال السهرة.",
       sections: [
         {
           h: "1. تحضير البشرة",
@@ -1058,9 +1058,9 @@ export const guides: Record<GuideSlug, Record<GuideLang, Guide>> = {
           ],
         },
         {
-          h: "2. تحقيق تيّنت موحد",
+          h: "2. تحقيق لون بشرة موحد",
           p: [
-            "اختاري فوندوتان قريبا من لون بشرتك واشتغلي بطبقات رقيقة. في السهرة، الإضاءة الاصطناعية والصور تتطلب تيّنت منتظما مع مناطق إضاءة موضوعة جيدا.",
+            "اختاري فوندوتان قريبا من لون بشرتك واشتغلي بطبقات رقيقة. في السهرة، الإضاءة الاصطناعية والصور تتطلب لون بشرة منتظما مع مناطق إضاءة موضوعة جيدا.",
           ],
         },
         {

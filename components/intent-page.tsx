@@ -29,11 +29,11 @@ const otherOf = (slug: IntentSlug): IntentSlug =>
 
 const metaTitles: Record<IntentSlug, Record<GuideLang, string>> = {
   "formation-maquillage-casablanca": {
-    fr: "Formation Maquillage Casablanca : 12 séances",
+    fr: "Formation Makeup & Maquillage : 12 séances",
     ar: "تكوين المكياج الاحترافي بالدار البيضاء (12 حصة)",
   },
   "formation-chignons-casablanca": {
-    fr: "Formation Chignons Casablanca : 10 séances",
+    fr: "Formation Chignons : 10 séances",
     ar: "تكوين الشينيون بالدار البيضاء (10 حصص)",
   },
 };
