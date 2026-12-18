@@ -1,4 +1,5 @@
 export const NUMBER = "212708276986";
+export const AGENT_NUMBER = "212663018114";
 
 const messages = {
   fr: "Bonjour, je souhaite des informations sur la formation Makeup Artist",
