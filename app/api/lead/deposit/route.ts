@@ -11,6 +11,7 @@ type DepositInput = {
   first_name: string;
   email?: string;
   amount_dh: number;
+  source?: string;
 };
 
 function sha256(value: string): string {
@@ -32,8 +33,9 @@ function parse_deposit(raw: unknown): DepositInput | null {
   const first_name = String(data.first_name ?? "").trim().slice(0, 60);
   const email = String(data.email ?? "").trim().slice(0, 120);
   const amount_dh = Number(data.amount_dh);
+  const source = String(data.source ?? "").trim().slice(0, 40);
   if (!event_id || phone.length < 9 || !first_name || !Number.isFinite(amount_dh) || amount_dh <= 0) return null;
-  return { event_id, phone, first_name, email: email || undefined, amount_dh };
+  return { event_id, phone, first_name, email: email || undefined, amount_dh, source: source || undefined };
 }
 
 export async function POST(request: NextRequest) {
@@ -59,7 +61,7 @@ export async function POST(request: NextRequest) {
           ct: [sha256("casablanca")],
           country: [sha256("ma")],
         },
-        custom_data: { value: deposit.amount_dh, currency: "MAD", content_name: "acompte_formation" },
+        custom_data: { value: deposit.amount_dh, currency: "MAD", content_name: "acompte_formation", lead_source: deposit.source },
       },
     ],
   };
